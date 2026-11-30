@@ -2981,7 +2981,7 @@ html.dict-on .nav{display:none !important;}
    ===================================================================== */
 :root.neon.ttlsp:not(.zq):not(.zz) #ttl{display:inline-block;background:linear-gradient(90deg,#FFB3D1,#FF4F8B 50%,#D28BFF) !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent;color:#FF6FA3 !important;font-size:21px !important;}
 /* Dilobar keng kartasi */
-.dilc{position:relative;overflow:hidden;display:flex;align-items:center;gap:16px;width:100%;margin:14px 0 0;padding:18px 16px;border:0;border-radius:28px;font:inherit;color:#fff;text-align:left;cursor:pointer;
+.dilc{position:relative;overflow:hidden;display:flex;align-items:center;gap:16px;width:100%;margin:6px 0 0;padding:18px 16px;border:0;border-radius:28px;font:inherit;color:#fff;text-align:left;cursor:pointer;
   background:radial-gradient(120% 140% at 100% 0%,#FF6FB0 0%,#C2185B 42%,#3A0A24 100%);box-shadow:0 0 0 1px rgba(255,170,205,.25),0 26px 48px -26px rgba(255,79,139,.95);-webkit-tap-highlight-color:transparent;transition:transform .15s;}
 .dilc:active{transform:scale(.98);}
 .dilc-glow{position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent 0 70%,rgba(255,255,255,.22) 80%,transparent 90%);animation:dilspin 7s linear infinite;pointer-events:none;}
@@ -5881,18 +5881,6 @@ function renderHome(){
   ];
   const done = [!md, !c.due, !c.fresh || xpToday() >= goal].filter(Boolean).length;
   $("#v-home").innerHTML = `
-    <section class="nh">
-      <span class="nh-wm" lang="zh" aria-hidden="true">学</span>
-      <div class="nh-k">${greetWord()}${u&&u.first_name?", "+esc(u.first_name):""} · <em>bugungi maqsad</em></div>
-      <div class="nh-n"><b>${xpToday()}</b><span>/ ${goal} XP</span></div>
-      <div class="nh-ch">
-        <button class="c1" data-go="rank">${IC.flame}${st} kun</button>
-        <button class="c2" data-go="rank">${IC.star}${XL.l}-daraja</button>
-        <button class="c3" data-go="words">${IC.bolt}${solid} / ${list.length}</button>
-      </div>
-      <div class="nh-bar" title="Kunlik maqsad: ${goal} XP"><i style="width:${f*100}%"></i></div>
-      <button class="nh-go" data-go="due" ${n?"":"disabled"}>${IC.play}${c.due ? "Takrorni boshlash" : c.fresh ? "Yangi soʻzlar" : "Hammasi takrorlangan"}${n ? `<em>${n}</em>` : ""}</button>
-    </section>
     ${stuCards()}
     <h3 class="sect pl-sect">Bugungi reja <span>${done} / 3</span></h3>
     <div class="ntiles">${T.join("")}</div>
@@ -7053,7 +7041,7 @@ $("#cloudSt").addEventListener("click", () => {
 if (TG) { try { TG.ready(); TG.expand(); if (TG.disableVerticalSwipes) TG.disableVerticalSwipes(); document.documentElement.dataset.theme = "dark"; if (TG.setHeaderColor) TG.setHeaderColor("#0C0B16"); if (TG.setBackgroundColor) TG.setBackgroundColor("#0C0B16"); if (TG.setBottomBarColor) try { TG.setBottomBarColor("#0C0B16"); } catch(_) {} } catch(_) {} }
 try {
   if (TG && TG.addToHomeScreen && TG.checkHomeScreenStatus && (!TG.isVersionAtLeast || TG.isVersionAtLeast("8.0"))) {
-    TG.checkHomeScreenStatus(s => { if (s==="missed" || s==="unknown") $("#homeBar").hidden = false; });
+    // 2026-11-30: egasi so'radi — "Ekranga qo'shish" paneli avtomatik chiqmaydi (Profil → Sozlamalar'da tugma bor)
     $("#homeBtn").addEventListener("click", () => { try { TG.addToHomeScreen(); } catch(_) { toast("Telegram menyusidan (⋯) “Add to Home Screen”ni tanla."); } });
     TG.onEvent && TG.onEvent("homeScreenAdded", () => { $("#homeBar").hidden = true; toast("Ilova telefon ekraniga qoʻshildi."); });
   }
