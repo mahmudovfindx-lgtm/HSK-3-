@@ -4655,6 +4655,103 @@ html.lg-on{overflow:hidden}
 @keyframes mqFab{0%,100%{transform:translateY(0) rotate(0)}15%{transform:rotate(-12deg)}30%{transform:rotate(10deg)}45%{transform:rotate(0)}70%{transform:translateY(-6px)}}
 html.lg-on .mq-fab,html.dqi-on .mq-fab,html.fun-on .mq-fab{display:none}
 .dqc.s2 .dqc-dot{animation:none;opacity:0;transition:opacity .3s}
+.mq-row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:12px 0;padding:2px 2px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.mq-row::-webkit-scrollbar{display:none}
+.mq-row .mq-ad{flex:0 0 88%;margin:0;scroll-snap-align:start;min-height:150px}
+.mq-ad.im{background:linear-gradient(135deg,#7C5CFF,#C86DD7 55%,#FF8FB8);box-shadow:0 10px 28px rgba(124,92,255,.4)}
+.mq-ad.kr{background:linear-gradient(135deg,#12B886,#40C057 50%,#A9E34B);box-shadow:0 10px 28px rgba(18,184,134,.4)}
+.mq-ad.kr.dn{filter:saturate(.8)}
+.mq-ad.im .mq-r b,.mq-ad.im .mq-r em{color:#7C5CFF}.mq-ad.kr .mq-r b{color:#12814F}
+.mq-hc{display:flex;align-items:center;gap:12px;width:100%;margin-bottom:10px;padding:14px;border-radius:18px;border:0;background:#fff;text-align:left;box-shadow:0 4px 14px rgba(180,100,30,.15);color:#3b2412}
+.mq-hc>span{font-size:30px;width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,#FFE0C2,#FFD1DC)}
+.mq-hc b{flex:1;font-size:15px}.mq-hc small{display:block;font-size:12px;font-weight:500;color:#8a5a2b;margin-top:2px}
+.mq-hc em{font-style:normal;font-weight:800;color:#fff;background:#E8590C;width:26px;height:26px;border-radius:50%;display:grid;place-items:center}
+.im-t{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:8px}.im-ref{font-size:74px;line-height:1;color:#E8590C;font-family:"Noto Sans SC","PingFang SC",sans-serif}.im-t small{font-size:11px;color:#8a5a2b}
+.im-box{position:relative;width:260px;height:260px;margin:0 auto;border-radius:14px;background:#fff;border:2px solid #E8590C;box-shadow:0 6px 18px rgba(180,100,30,.2);touch-action:none}
+.im-box canvas{position:relative;z-index:1;width:100%;height:100%;touch-action:none;display:block}
+.im-g{position:absolute;inset:0;background:linear-gradient(#0000 49.4%,#e8590c40 49.4% 50.6%,#0000 50.6%),linear-gradient(90deg,#0000 49.4%,#e8590c40 49.4% 50.6%,#0000 50.6%),linear-gradient(45deg,#0000 49.6%,#e8590c26 49.6% 50.4%,#0000 50.4%),linear-gradient(-45deg,#0000 49.6%,#e8590c26 49.6% 50.4%,#0000 50.4%)}
+.im-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#msc{position:fixed;left:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 96px);z-index:340;display:flex;align-items:flex-end;gap:6px}
+#msc .msc-i{width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:5px;box-shadow:0 4px 14px rgba(255,90,160,.35);animation:mscBob 3.2s ease-in-out infinite}
+#msc .msc-i img{width:100%;display:block;filter:drop-shadow(0 0 6px rgba(255,120,190,.8))}
+#msc.hop .msc-i{animation:mscHop .6s}
+@keyframes mscBob{50%{transform:translateY(-5px)}}@keyframes mscHop{40%{transform:translateY(-22px) rotate(-10deg)}70%{transform:translateY(0) rotate(8deg)}}
+#msc .msc-b{max-width:190px;padding:8px 12px;border-radius:16px 16px 16px 4px;background:rgba(255,255,255,.96);color:#4A1F3D;font-size:12.5px;font-weight:600;line-height:1.3;opacity:0;transform:translateY(6px) scale(.9);transform-origin:left bottom;transition:.35s;pointer-events:none;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+#msc .msc-b.on{opacity:1;transform:none}
+html.lg-on #msc,html.dqi-on #msc,html.fun-on #msc{display:none}
+.tap-sp{position:fixed;z-index:500;pointer-events:none;font-size:18px;transform:translate(-50%,-50%);animation:tapSp .9s ease-out forwards}
+@keyframes tapSp{0%{opacity:1;transform:translate(-50%,-50%) scale(.6)}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),-90px) scale(1.3) rotate(18deg)}}
+.mq-col{display:flex;flex-direction:column;gap:14px;margin:12px 0}
+.mqa{position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:150px;padding:18px 16px 18px 14px;border-radius:26px;border:0;text-align:left;color:#fff;overflow:hidden;box-shadow:0 14px 34px var(--sh);background:var(--bg);animation:mqaIdle 5s ease-in-out infinite}
+.mqa.m{--bg:linear-gradient(135deg,#FF6B35,#FF9F1C 55%,#FFD60A);--sh:rgba(255,120,30,.45)}
+.mqa.i{--bg:linear-gradient(135deg,#4C2FD6,#8B5CF6 50%,#EC6CD8);--sh:rgba(110,70,230,.5)}
+.mqa.k{--bg:linear-gradient(135deg,#087F5B,#20C997 55%,#94D82D);--sh:rgba(20,180,130,.45)}
+.mqa.dn{filter:saturate(.75)}
+.mqa:nth-child(2){animation-delay:.8s}.mqa:nth-child(3){animation-delay:1.6s}
+@keyframes mqaIdle{0%,88%,100%{transform:none}91%{transform:rotate(-1.2deg) scale(1.02)}94%{transform:rotate(1.2deg) scale(1.02)}97%{transform:rotate(-.6deg)}}
+.mqa.new{animation:mqaIn .8s cubic-bezier(.2,1.5,.4,1) calc(var(--n)*.22s) both,mqaIdle 5s ease-in-out 2s infinite}
+@keyframes mqaIn{0%{opacity:0;transform:translateX(-120%) rotate(-12deg) scale(.7)}100%{opacity:1;transform:none}}
+.mqa-bg i{position:absolute;bottom:-24px;left:var(--x);font-style:normal;font-size:var(--s);font-weight:800;color:rgba(255,255,255,.3);animation:mqUp 5.5s linear var(--d) infinite}
+.mqa-big{position:relative;flex:0 0 auto;font-size:62px;line-height:1;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25));animation:mqaBig 2.6s ease-in-out infinite}
+.mqa.i .mqa-big{animation-name:mqaPen}.mqa.k .mqa-big{animation-name:mqaTick}
+@keyframes mqaBig{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-8px) rotate(8deg) scale(1.08)}}
+@keyframes mqaPen{0%,100%{transform:rotate(-14deg) translate(-4px,2px)}50%{transform:rotate(10deg) translate(6px,-6px)}}
+@keyframes mqaTick{0%,100%{transform:rotate(0)}10%{transform:rotate(-14deg)}20%{transform:rotate(12deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(0)}}
+.mqa-say{position:absolute;right:12px;top:10px;max-width:46%;padding:6px 11px;border-radius:14px 14px 4px 14px;background:#fff;color:#3b2412;font-size:11.5px;font-weight:800;line-height:1.25;box-shadow:0 4px 12px rgba(0,0,0,.25);animation:mqaSay 3.4s ease-in-out infinite;transform-origin:right top}
+@keyframes mqaSay{0%,100%{transform:scale(1) rotate(2deg)}50%{transform:scale(1.07) rotate(-2deg)}}
+.mqa-b{position:relative;display:flex;flex-direction:column;gap:4px;min-width:0;padding-top:26px}
+.mqa-t{font-size:21px;line-height:1.1;text-shadow:0 2px 8px rgba(0,0,0,.25)}.mqa-sm{font-size:12px;font-weight:700;opacity:.95}.mqa-s{font-size:12.5px;font-weight:600;opacity:.95;line-height:1.3}
+.mqa .mq-tag{align-self:flex-start;position:absolute;left:0;top:0}.mqa .mq-r{font-size:12px;margin-top:3px}
+.mqa .mq-r em{color:#FFF3A0}.mqa .mq-r b{background:#fff;padding:1px 8px;border-radius:99px}
+.mqa.m .mq-r b{color:#D9480F}.mqa.i .mq-r b{color:#6741D9}.mqa.k .mq-r b{color:#087F5B}
+.mqa .mq-go{position:absolute;right:12px;bottom:10px;font-weight:800;font-size:12.5px;background:rgba(0,0,0,.28);padding:5px 12px;border-radius:99px}
+#mqz{--a:#E8590C;--a2:#FF6B6B;--a3:#F7A23B;--t:#3b2412;--t2:#8a5a2b}
+#mqz.th-i{--a:#6741D9;--a2:#7C5CFF;--a3:#C86DD7;--t:#2B1B5E;--t2:#6a5aa8;background:linear-gradient(180deg,#F3ECFF,#E0D2FF)}
+#mqz.th-k{--a:#099268;--a2:#12B886;--a3:#51CF66;--t:#103B2C;--t2:#3d7a62;background:linear-gradient(180deg,#E9FCF3,#CDF5DE)}
+#mqz.th-h{background:linear-gradient(180deg,#FFF1F7,#FFE3D0)}
+#mqz{color:var(--t)}#mqz .mq-x{color:var(--t)}
+#mqz .mq-q,#mqz .im-ref,#mqz .mq-pl b,#mqz .mq-cert strong,#mqz .mq-cert small{color:var(--a)}
+#mqz .mq-b.yes{background:linear-gradient(90deg,var(--a2),var(--a3));box-shadow:0 8px 20px color-mix(in srgb,var(--a2) 45%,transparent)}
+#mqz .mq-b.no,#mqz .mq-hd p,#mqz .mq-qn,#mqz .mq-pl small,#mqz .mq-note,#mqz .mq-cert span{color:var(--t2)}
+#mqz .mq-pr i{background:linear-gradient(90deg,var(--a2),var(--a3))}#mqz .mq-cert{border-color:var(--a3)}#mqz .im-box{border-color:var(--a)}
+#mqz .mq-hd{animation:hdPop .7s cubic-bezier(.2,1.5,.4,1) both}@keyframes hdPop{0%{transform:scale(.3) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+.mq-hc.m>span{background:linear-gradient(135deg,#FFD8A8,#FFA94D)}.mq-hc.i>span{background:linear-gradient(135deg,#D0BFFF,#B197FC)}.mq-hc.k>span{background:linear-gradient(135deg,#B2F2BB,#63E6BE)}
+.mqa .mq-r{padding-right:80px;line-height:1.5}.mqa .mqa-b{padding-bottom:26px}
+.mq-say{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 40px);transform:translate(-50%,16px) scale(.8);max-width:86%;padding:12px 16px;border-radius:18px;background:var(--a,#E8590C);color:#fff;font-weight:800;font-size:14px;text-align:center;opacity:0;pointer-events:none;box-shadow:0 10px 26px rgba(0,0,0,.3);z-index:6}
+.mq-say.on{animation:mqSay 3s ease both}
+@keyframes mqSay{0%{opacity:0;transform:translate(-50%,16px) scale(.8)}12%{opacity:1;transform:translate(-50%,0) scale(1.06)}20%{transform:translate(-50%,0) scale(1)}85%{opacity:1}100%{opacity:0;transform:translate(-50%,-10px)}}
+#mqNo{transition:left .22s cubic-bezier(.2,1.4,.4,1),top .22s cubic-bezier(.2,1.4,.4,1),transform .22s;touch-action:none}
+.mq-teach{display:flex;align-items:center;gap:10px;margin-bottom:6px}.mq-teach>span{font-size:34px;width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.15);flex:0 0 auto}
+.mq-teach p{margin:0;padding:10px 14px;border-radius:16px 16px 16px 4px;background:#fff;font-size:13.5px;font-weight:700;color:var(--t);box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.mq-b.alt{background:#fff;color:var(--a);border:2px solid var(--a);font-weight:800;font-size:14px}.mq-b.alt2{background:#fff;color:var(--a);border:2px solid var(--a);box-shadow:none}
+#mqz .mq-b.alt2{background:#fff}
+.mq-tm{height:10px;border-radius:9px;background:rgba(0,0,0,.1);overflow:hidden;margin-top:10px}.mq-tm i{display:block;height:100%;background:linear-gradient(90deg,var(--a2),var(--a3));transition:width .15s linear}
+.mq-tm.slow i{width:100%;animation:mqTm 8s linear forwards}@keyframes mqTm{to{width:0}}
+.mq-zg{position:fixed;left:50%;top:34%;z-index:20;transform:translate(-50%,0);font-size:44px;font-weight:900;white-space:nowrap;background:linear-gradient(180deg,#FFF4A8,#FFB300 55%,#FF5C8A);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35));pointer-events:none;animation:mqZG 1.3s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes mqZG{0%{opacity:0;transform:translate(-50%,30px) scale(.3) rotate(-10deg)}25%{opacity:1;transform:translate(-50%,0) scale(1.15) rotate(3deg)}70%{opacity:1;transform:translate(-50%,-8px) scale(1)}100%{opacity:0;transform:translate(-50%,-50px) scale(1.1)}}
+.kf{margin:12px 0;padding:12px;border-radius:18px;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.1);text-align:center}
+.kf-row{display:grid;grid-template-columns:repeat(10,1fr);gap:3px}
+.kf-f{display:flex;flex-direction:column;align-items:center;gap:2px;padding:0;border:0;background:none;color:var(--t)}
+.kf-f i{width:100%;height:34px;border-radius:12px 12px 4px 4px;background:linear-gradient(180deg,#FFD8A8,#FFB27A);transition:height .25s}
+.kf-f.fold i{height:12px;background:#adb5bd}.kf-f b{font-size:11px}
+.kf p{margin:10px 0 0;font-size:14px;font-weight:700}.kf-r{color:var(--a);font-size:22px}
+.km{display:grid;grid-template-columns:22px repeat(8,1fr);gap:3px;margin:10px 0}.km>b,.km>span{display:grid;place-items:center;font-size:11px;color:var(--t2)}
+.km-c{aspect-ratio:1;border:0;border-radius:8px;background:rgba(0,0,0,.08);font-size:11px;font-weight:700;color:var(--t)}
+.km-c.g1{background:#B2F2BB}.km-c.g2{background:#69DB7C}.km-c.g3{background:#2F9E44;color:#fff}.km-c.wk{background:#FFC078}
+.mqa.x{--bg:linear-gradient(135deg,#9C1A2E,#D6336C 50%,#F59F00);--sh:rgba(200,40,80,.5)}.mqa.x .mq-r b{color:#C2255C}
+#mqz.th-x{--a:#C2255C;--a2:#E03131;--a3:#F59F00;--t:#4A1020;--t2:#9a4a62;background:linear-gradient(180deg,#FFF0F3,#FFE0E6)}
+.mq-hc.x>span{background:linear-gradient(135deg,#FFC9D4,#FFA8C0)}
+.xt-env{position:relative;width:120px;height:78px;margin:0 auto 6px;border-radius:8px;background:linear-gradient(135deg,#fff,#ffe3e8);box-shadow:0 8px 20px rgba(194,37,92,.3)}
+.xt-flap{position:absolute;left:0;right:0;top:0;height:46px;background:linear-gradient(180deg,#ffd0da,#ffb9c8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;animation:xtFlap 2.4s ease-in-out infinite}
+@keyframes xtFlap{0%,100%{transform:rotateX(0)}50%{transform:rotateX(160deg)}}
+.xt-seal{position:absolute;left:50%;top:30px;transform:translateX(-50%);font-size:22px;animation:mscBob 2s ease-in-out infinite}
+.xt-lock{margin:8px 0;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.75);font-size:12.5px;line-height:1.35;color:var(--t)}
+.xt-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.xt-chips button{padding:6px 10px;border-radius:99px;border:1.5px solid var(--a);background:#fff;color:var(--a);font-size:12px;font-weight:700}
+.xt-ta{width:100%;box-sizing:border-box;padding:12px;border-radius:16px;border:2px solid var(--a3);background:#fffdf8;color:#3b1020;font-family:inherit;line-height:1.5;resize:vertical;min-height:170px;font-size:16px}
+.xt-cnt{font-size:11px;color:var(--t2);text-align:right;margin-top:4px}
+.mqa.lk{filter:grayscale(.55) brightness(.88)}.mqa.lk .mqa-big{animation:mqaLk 2.2s ease-in-out infinite}
+@keyframes mqaLk{0%,100%{transform:rotate(0)}10%{transform:rotate(-12deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-6deg)}40%{transform:rotate(0)}}
+.shk{animation:shk .45s}@keyframes shk{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 </style>
 </head>
 <body>
@@ -9562,12 +9659,13 @@ $("#v-mock").addEventListener("click", e => {
 /* ================= O'YIN MARKAZI (莲花): lotus bog'i, kunlik sovg'a, nishonlar, 成语, hikoyalar, HSK 5 mock, duel =================
    Holat: S.fun (body/mergeIn → funMerge). Ekran: #fun (to'liq oyna, z 290 — lug'at undan yuqorida). Ochish: data-fun="hub|garden|…". */
 const FUN = (typeof D !== "undefined" && D.fun) || {cy:[], rd:[]};
-function funDef(){ return {g:{seen:0, wd:"", lk:0}, gift:{d:"", n:0, r:null}, bd:{}, cy:{}, rd:{}, du:{}, fl:{}, ng:"", ch:{}, kl:"", wn:{a:{}, ib:0, ny:""}}; }
-function funNorm(){ const F = Object.assign(funDef(), S.fun || {}); ["g","gift","bd","cy","rd","du","fl","ch","wn"].forEach(k => { if (!F[k] || typeof F[k] !== "object") F[k] = funDef()[k]; }); S.fun = F; return F; }
+function funDef(){ return {kr:{d:"", s:0, b:0, t:{}}, g:{seen:0, wd:"", lk:0}, gift:{d:"", n:0, r:null}, bd:{}, cy:{}, rd:{}, du:{}, fl:{}, ng:"", ch:{}, kl:"", wn:{a:{}, ib:0, ny:""}}; }
+function funNorm(){ const F = Object.assign(funDef(), S.fun || {}); ["g","gift","bd","cy","rd","du","fl","ch","wn","kr"].forEach(k => { if (!F[k] || typeof F[k] !== "object") F[k] = funDef()[k]; }); S.fun = F; return F; }
 funNorm();
 function funMerge(r){
   if (!r || typeof r !== "object") return; const F = funNorm();
   F.g.seen = Math.max(F.g.seen||0, (r.g||{}).seen||0);
+  { const rk = r.kr || {}, K = krS(); if ((rk.d||"") > (K.d||"")) K.d = rk.d; K.s = Math.max(K.s||0, rk.s||0); K.b = Math.max(K.b||0, rk.b||0); K.z = Math.max(K.z||0, rk.z||0); K.sb = Math.max(K.sb||0, rk.sb||0); if ((rk.rd||"") > (K.rd||"")) K.rd = rk.rd; ["p","w"].forEach(m => { if (!K[m]) K[m] = {}; for (const x in (rk[m]||{})) K[m][x] = Math.max(K[m][x]||0, rk[m][x]||0); }); for (const x in (rk.t||{})) K.t[x] = Math.max(K.t[x]||0, rk.t[x]||0); }
   if (((r.g||{}).wd||"") > (F.g.wd||"")) F.g.wd = r.g.wd; F.g.lk = Math.max(F.g.lk||0, (r.g||{}).lk||0);
   const rg = r.gift || {}, gn = Math.max(F.gift.n||0, rg.n||0);
   if ((rg.d||"") > (F.gift.d||"")) F.gift = Object.assign({}, rg); F.gift.n = gn;
@@ -9900,56 +9998,221 @@ function lgFrame(now){
   const vg = cx.createRadialGradient(W / 2, H * .55, Math.min(W, H) * .3, W / 2, H * .55, Math.max(W, H) * .8); vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,20,.35)"); cx.fillStyle = vg; cx.fillRect(0, 0, W, H);
 }
 
-/* ===== 🧮 MATEMATIKA KURSI (hazil, faqat Dilobar/egasi uchun) ===== */
-const MQ_PRAISE = ["Barakalla! Hisobchi ham sizdan o'rgansa bo'ladi 🧮", "To'g'ri! Sonlar sizdan qo'rqa boshladi 😎", "Ofarin! Bu yerda matematika emas, sehr 🪄", "Ajoyib! Kalkulyator ishsiz qoldi 🎉"];
-const MQ_TEASE = ["Yo'q-yo'q 😅 Sonlar sizni kutib turibdi, yana bir urinib ko'ring!", "Deyarli! (aslida yo'q 🙈) Yana bir marta?", "Hmm... Azizbek buni eshitsa kuladi 😂 Qayta urinib ko'ring!", "Sonlar xafa bo'ldi 🥲 Lekin ular kechirimli, yana urining!"];
+/* ===== 🧮 KURSLAR (hazil, Dilobar/egasi): MATEMATIKA · IMLO · KARRA ===== */
+const MQ_PRAISE = ["Barakalla! Hisobchi ham sizdan o'rgansa bo'ladi 🧮", "To'g'ri! Sonlar sizdan qo'rqa boshladi 😎", "Ofarin! Bu yerda matematika emas, sehr 🪄", "Ajoyib! Kalkulyator ishsiz qoldi 🎉", "Mana bu karra! Maktab o'qituvchingiz faxrlanardi 🥹"];
+const MQ_TEASE = ["Yo'q-yo'q 😅 Sonlar sizni kutib turibdi, yana bir urinib ko'ring!", "Deyarli! (aslida yo'q 🙈) Yana bir marta?", "Hmm... Azizbek buni eshitsa kuladi 😂", "Sonlar xafa bo'ldi 🥲 Lekin ular kechirimli.", "Karra jadvali sizni emas, siz uni yutishingiz kerak 😤"];
+const NO_TX = ["Yo'q, rahmat", "Aniq yo'qmi? 🥺", "Ikkilanyapsiz-ku 😏", "Qochma-ya 😂", "Ushlab olaman hozir! 🏃", "Sonlar yig'layapti 😭", "Mayli, ko'ndingiz! 😈"];
 let MQ = null;
+const mqRand = n => (Math.random() * 2 - 1) * n;
+function krS(){ const F = funNorm(); if (!F.kr || typeof F.kr !== "object") F.kr = {d:"", s:0, b:0, t:{}}; if (!F.kr.t) F.kr.t = {}; if (!F.kr.p) F.kr.p = {}; if (!F.kr.w) F.kr.w = {}; return F.kr; }
+const krDoneToday = () => krS().d === isoDay(Date.now());
+function mqAds(){
+  const K = krS(), dn = krDoneToday();
+  return [
+    {k:"open", c:"", tag:"🔥 YANGI KURS · FAQAT SIZ UCHUN", t:"Boshlang'ich matematika", sm:"(ko'paytirish jadvali bilan 😈)", s:"Sonlarni yomon ko'radiganlar uchun maxsus ishlab chiqilgan!", r:`<em>★★★★★</em> 1 ta o'quvchi · <s>199 000</s> <b>BEPUL</b>`, g:["+", "−", "×", "÷", "=", "7", "3", "9", "5", "%"]},
+    {k:"imlo", c:"im", tag:"✍️ YANGI · IMLO DARSLARI", t:"Chiroyli ierogif yozish", sm:"(qo'l titramasligi kafolatlanadi*)", s:"Ierogif qurbaqa izi emas, 汉字 bo'lishi uchun!", r:`<em>★★★★☆</em> *kafolat berilmaydi · <b>BEPUL</b>`, g:["人", "大", "水", "火", "山", "月", "爱", "花", "中", "好"]},
+    {k:"xat", c:"xt", tag:"🎄 YANGI YIL · MAXFIY XAT", t:"Anonim odamga xat", sm:"(kim ekanini o'zingiz bilasiz 😉)", s:"Niyat va dil so'zlarini chin dildan yozing. Xat faqat ilova egasiga yetadi 🔒", r:`<em>🎭</em> yozish bepul · <b>MAXFIY</b>`, g:["🎭", "🎄", "❄️", "💗", "✨", "🌟", "🎁", "🕯", "💫", "🤍"]},
+    {k:"kr", c:"kr" + (dn ? " dn" : ""), tag: dn ? "✅ BUGUN BAJARILDI" : "⚠️ MAJBURIY · HAR KUNI", t:"Kunlik karra", sm: dn ? `(seriya: ${K.s} kun 🔥)` : "(ha, ha, ko'paytirish jadvali 😈)", s: dn ? "Ertaga yana so'raymiz. Qochib qutulolmaysiz!" : "Bugungi karra bajarilmaguncha ilova xafa bo'lib turadi.", r: dn ? `<em>🔥 ${K.s}</em> kun ketma-ket · rekord ${K.b}` : `<em>⏰</em> hali bajarilmagan · <b>+10 XP</b>`, g:["2×2", "3×4", "6×7", "8×9", "5×5", "7×8", "9×9", "4×6", "3×3", "2×9"]}
+  ];
+}
 function mqAd(){
-  if (!dqFor()) return "";
-  return `<button class="mq-ad" data-mq="open" aria-label="Matematika kursi"><span class="mq-bg" aria-hidden="true">${["+","−","×","÷","=","7","3","9","5","%"].map((c, i) => `<i style="--x:${(i * 37) % 100}%;--d:${(i % 5) * .7}s;--s:${14 + (i % 4) * 6}px">${c}</i>`).join("")}</span>
-    <span class="mq-tag">🔥 YANGI KURS · FAQAT SIZ UCHUN</span>
-    <b class="mq-t">Boshlang'ich matematika<small>(ko'paytirish jadvali bilan 😈)</small></b>
-    <span class="mq-s">Sonlarni yomon ko'radiganlar uchun maxsus ishlab chiqilgan!</span>
-    <span class="mq-r"><em>★★★★★</em> 1 ta o'quvchi · <s>199 000</s> <b>BEPUL</b></span>
-    <span class="mq-go">Batafsil ›</span></button>`;
+  if (!dqFor()) return ""; const fresh = !mqAd.seen; if (fresh) setTimeout(() => { mqAd.seen = 1; try { FX.confetti(70, innerWidth / 2, innerHeight * .38, .9); bdSfx("pop"); hap("ok"); } catch (_) {} }, 1200);
+  const X = {xat:["x", XT_LOCK ? "🔒" : "🎭", XT_LOCK ? "Hozircha qulf… 🤫" : "Sir saqlayman 🤫"], open:["m", "🧮", "Sonlar seni kutyapti 😈"], imlo:["i", "✍️", "Qurbaqa izi emas, ierogif! 🐸"], kr:["k", "⏰", krDoneToday() ? "Zo'r! Ertagacha dam 😎" : "Majburiy-ku! 😂"]};
+  return `<div class="mq-col">${mqAds().map((a, n) => { const x = X[a.k]; return `<button class="mqa ${x[0]}${a.k === "xat" && XT_LOCK ? " lk" : ""}${fresh ? " new" : ""}${a.c.includes("dn") ? " dn" : ""}" data-mq="${a.k}" style="--n:${n}"><span class="mqa-bg" aria-hidden="true">${a.g.map((c, i) => `<i style="--x:${(i * 37 + 8) % 92}%;--d:${(i % 5) * .7}s;--s:${16 + (i % 4) * 7}px">${c}</i>`).join("")}</span>
+    <span class="mqa-big">${x[1]}</span><span class="mqa-say">${x[2]}</span>
+    <span class="mqa-b"><span class="mq-tag">${a.tag}</span><b class="mqa-t">${a.t}</b><small class="mqa-sm">${a.sm}</small><span class="mqa-s">${a.s}</span><span class="mq-r">${a.r}</span></span><span class="mq-go">${a.k === "xat" && XT_LOCK ? "🔒 Qulf" : a.k === "kr" && !krDoneToday() ? "Boshlash ›" : "Ochish ›"}</span></button>`; }).join("")}</div>`;
 }
-function mqOpen(){
-  if ($("#mqz")) return; MQ = {step:"info", q:0, ok:0, run:0};
-  const v = document.createElement("div"); v.id = "mqz"; document.body.appendChild(v); document.documentElement.classList.add("lg-on"); mqRender();
+function mqOpen(step){
+  if ($("#mqz")) return; MQ = {step: step || "info", q:0, ok:0, run:0, seed:0, xc:0, kr:0};
+  const v = document.createElement("div"); v.id = "mqz"; document.body.appendChild(v); document.documentElement.classList.add("lg-on");
+  if (MQ.step === "kr") { MQ.kr = 1; MQ.step = "krin"; }
+  if (MQ.step === "imlo") { MQ.ci = fday() % IM_CH.length; }
+  mqRender();
 }
-function mqClose(){ const v = $("#mqz"); if (v) v.remove(); document.documentElement.classList.remove("lg-on"); MQ = null; }
-function mqQs(){ const r = frng(fhash(isoDay(Date.now()) + "mq")), o = []; while (o.length < 5) { const a = 2 + Math.floor(r() * 8), b = 2 + Math.floor(r() * 8); if (!o.some(q => q.a === a && q.b === b)) { const c = a * b, w = new Set([c]); while (w.size < 4) w.add(c + [-10, -2, -1, 1, 2, 10, a, -a, b][Math.floor(r() * 9)]); o.push({a, b, c, opts: [...w].sort(() => r() - .5)}); } } return o; }
+function mqClose(force){
+  if (!force && MQ && MQ.kr && !krDoneToday()) { MQ.xc++; if (MQ.xc < 2) { toast("Karra majburiy! 😈 Yana bossangiz, ertagacha qoldiraman… lekin eslab turaman"); hap("bad"); return; } }
+  const v = $("#mqz"); if (v) v.remove(); document.documentElement.classList.remove("lg-on"); MQ = null;
+}
+function mqQs(n, focus){
+  const r = frng(fhash(isoDay(Date.now()) + "mq" + (MQ ? MQ.seed : 0) + Math.floor(Math.random() * 1e6))), o = [];
+  while (o.length < (n || 5)) { let a = 2 + Math.floor(r() * 8), b = 2 + Math.floor(r() * 8); if (focus && o.length < 3) a = focus; if (o.some(q => (q.a === a && q.b === b) || (q.a === b && q.b === a))) continue;
+    const c = a * b, w = new Set([c]); while (w.size < 4) w.add(Math.max(1, c + [-10, -2, -1, 1, 2, 10, a, -a, b][Math.floor(r() * 9)])); o.push({a, b, c, opts: [...w].sort(() => r() - .5)}); }
+  return o;
+}
+const IM_CH = ["一", "二", "三", "人", "大", "小", "口", "日", "月", "山", "木", "水", "火", "中", "我", "你", "好", "爱", "花", "莲"];
 function mqRender(){
-  const v = $("#mqz"); if (!v || !MQ) return; const x = `<button class="mq-x" data-mq="close" aria-label="Yopish">✕</button>`;
-  if (MQ.step === "info") v.innerHTML = `${x}<div class="mq-sh"><div class="mq-hd">🧮<h2>Boshlang'ich matematika</h2><p>Dilobar 老师 uchun maxsus kurs</p></div>
+  const v = $("#mqz"); if (!v || !MQ) return; v.className = "th-" + (MQ.step === "xat" || MQ.step === "xsent" ? "x" : MQ.step === "hub" ? "h" : MQ.step === "imlo" ? "i" : MQ.kr || MQ.mode === "rush" || ["krin", "trick", "map", "rushend", "rush"].includes(MQ.step) ? "k" : "m"); const x = `<button class="mq-x" data-mq="close" aria-label="Yopish">✕</button>`, K = krS();
+  if (MQ.step === "hub") v.innerHTML = `${x}<div class="mq-sh"><div class="mq-hd">🎓<h2>Dilobar akademiyasi</h2><p>Faqat bitta o'quvchi uchun 3 ta kurs</p></div>
+    ${[["open", "🧮", "Boshlang'ich matematika", "Sonlar bilan yarashish kursi", ""], ["imlo", "✍️", "Imlo darslari", "Ierogifni chiroyli yozish", ""], ["xat", XT_LOCK ? "🔒" : "🎭", "Anonim odamga xat", XT_LOCK ? "Hozircha qulflangan · tez orada" : "Yangi yil niyatlari · maxfiy", ""], ["kr", "✖️", "Kunlik karra", krDoneToday() ? `Bugun bajarildi · seriya ${K.s} 🔥` : "Majburiy! Hali bajarilmagan", krDoneToday() ? "✓" : "!"]].map(c => `<button class="mq-hc ${({open:"m", imlo:"i", kr:"k", xat:"x"})[c[0]]}" data-mq="${c[0]}"><span>${c[1]}</span><b>${c[2]}<small>${c[3]}</small></b>${c[4] ? `<em>${c[4]}</em>` : ""}</button>`).join("")}</div>`;
+  else if (MQ.step === "info") v.innerHTML = `${x}<div class="mq-sh"><div class="mq-hd">🧮<h2>Boshlang'ich matematika</h2><p>Dilobar 老师 uchun maxsus kurs</p></div>
     <div class="mq-pl">${[["1-dars", "Sonlar sizga dushman emas", "tanishuv, choy va dilga yaqin bo'lish"], ["2-dars", "2 × 2 = ? (juda qiyin)", "bu yerda hamma yig'laydi"], ["3-dars", "Ko'paytirish jadvali", "9 × 9 ga qadar, nafas rostlab"], ["4-dars", "Qo'shish va ayirish", "do'konda sizni aldamasliklari uchun"], ["Bonus", "Kasrlar: pitsani teng bo'lish", "faqat pitsa bilan o'qitiladi 🍕"]].map(r => `<div><b>${r[0]}</b><span><strong>${r[1]}</strong><small>${r[2]}</small></span></div>`).join("")}</div>
     <p class="mq-note">📌 O'qituvchi: Azizbek. Natija: kafolatlanmaydi, lekin kulgi kafolatlanadi.</p>
-    <button class="mq-b yes" data-mq="start">Yozilaman! 🚀</button><button class="mq-b no" data-mq="no" style="transform:translate(${MQ.run * 6}px,0)">Yo'q, rahmat</button></div>`;
-  else if (MQ.step === "quiz") { const q = MQ.qs[MQ.q]; v.innerHTML = `${x}<div class="mq-sh"><div class="mq-pr"><i style="width:${MQ.q / MQ.qs.length * 100}%"></i></div><p class="mq-qn">Savol ${MQ.q + 1} / ${MQ.qs.length}</p><div class="mq-q">${q.a} × ${q.b} = ?</div><div class="mq-o">${q.opts.map(o => `<button data-mqa="${o}">${o}</button>`).join("")}</div><p class="mq-fb" id="mqFb">${MQ.fb || "Hozir sonlar bilan oshna bo'lamiz 😉"}</p></div>`; }
-  else v.innerHTML = `${x}<div class="mq-sh mq-end"><div class="mq-cert"><small>SERTIFIKAT</small><b>Dilobar 老师</b><p>Boshlang'ich matematika kursini tugatdi</p><strong>${MQ.ok} / ${MQ.qs.length}</strong><em>${MQ.ok >= 4 ? "Matematika dahosi 🧠" : MQ.ok >= 2 ? "Sonlar bilan yarashdi 🤝" : "Sonlar bilan hali janjal… lekin ular sizni sevadi 💗"}</em><span>— Azizbek, bosh o'qituvchi (va yagona)</span></div>
-    <button class="mq-b yes" data-mq="again">Yana urinib ko'raman</button><button class="mq-b no" data-mq="close">Yopish</button></div>`;
+    <button class="mq-b yes" data-mq="start">Yozilaman! 🚀</button><button class="mq-b no" id="mqNo" data-mq="no">${NO_TX[Math.min(MQ.run, NO_TX.length - 1)]}</button></div><div class="mq-say" id="mqSay"></div>`;
+  else if (MQ.step === "xat") v.innerHTML = `${x}<div class="mq-sh"><div class="xt-env" aria-hidden="true"><i class="xt-flap"></i><b class="xt-seal">🎭</b></div><div class="mq-hd" style="margin-top:4px"><h2>Anonim odamga xat 🎭</h2><p>Yangi yil niyatlari va dil so'zlari — chin dildan 🎄</p></div>
+    <div class="xt-lock">🔒 <b>Maxfiy xat.</b> Xat faqat ilova egasiga yetkaziladi (ismingiz bilan, shuning uchun u kim yozganini biladi). Bizning serverda saqlanmaydi, ilovada boshqa hech kim ko'rmaydi.</div>
+    <div class="xt-chips">${XT_HINTS.map((h, i) => `<button data-xh="${i}">${h.replace(/: $/, "…")}</button>`).join("")}</div>
+    <textarea id="xtTa" class="xt-ta" maxlength="3500" rows="9" placeholder="Yangi yilda aytmoqchi bo'lganim…">${esc(xtDraft())}</textarea><div class="xt-cnt"><span id="xtN">${xtDraft().length}</span> / 3500 · qoralama o'zi saqlanadi</div>
+    <p class="mq-fb" id="xtSt" style="min-height:22px"></p><button class="mq-b yes" id="xtGo" data-mq="xsend">Yuborish 💌</button></div>`;
+  else if (MQ.step === "xsent") v.innerHTML = `${x}<div class="mq-sh mq-end"><div class="mq-cert"><small>YANGI YIL XATI</small><b>Yuborildi 💌</b><strong>🎄</strong><em>Xat egasiga yetkazildi</em><span>Boshqa hech kim ko'rmaydi. Rahmat, Dilobar 💗</span></div><button class="mq-b yes" data-mq="close">Yopish</button></div>`;
+  else if (MQ.step === "krin") v.innerHTML = `${x}<div class="mq-sh mq-end"><div class="mq-teach"><span>🎓</span><p>${KR_SAY[fday() % KR_SAY.length]}</p></div><div class="mq-hd" style="margin-top:6px"><h2>Kunlik karra</h2><p>${krDoneToday() ? "Bugun bajarilgan, lekin yana mashq qilish mumkin 😉" : "Majburiy! Bugungi 5 savoldan kamida 4 tasi to'g'ri bo'lsin 😈"}</p></div>
+    <div class="mq-cert"><small>SERIYA · ZEHN GUT</small><strong>🔥 ${K.s} · ⭐ ${K.z || 0}</strong><em>kun ketma-ket · «zehn gut» soni</em><span>Qiyin tomonlar: ${[2, 3, 4, 5, 6, 7, 8, 9].sort((a, b) => (K.t[a] || 0) - (K.t[b] || 0) || a - b).slice(0, 3).map(n => n + "-karra").join(", ")}</span></div>
+    <button class="mq-b yes" data-mq="krtrick">📖 Bugungi sir (30 soniya)</button><button class="mq-b yes alt2" data-mq="krgo">${krDoneToday() ? "Yana mashq" : "Boshlaymiz!"} ✖️</button>
+    <div class="im-b"><button class="mq-b no alt" data-mq="krmap">🗺 Jadval xaritasi</button><button class="mq-b no alt" data-mq="krrush">⚡ 60 soniya</button></div></div>`;
+  else if (MQ.step === "trick") { const n = MQ.tn || krTrickN(), T = KR_TR[n]; MQ.tn = n; v.innerHTML = `${x}<div class="mq-sh"><div class="mq-teach"><span>🎓</span><p>${["Mana sir! Buni bilgan odam ustoz bo'ladi 😎", "Diqqat! Shu sirni bilsangiz — zehn gut sizniki 🔥", "Bir marta o'qing, umr bo'yi eslab qolasiz 🧠"][n % 3]}</p></div><div class="mq-hd" style="margin-top:6px"><h2>${T.t}</h2></div>
+    <div class="mq-pl">${T.b.map(l => `<div><b>•</b><span><strong>${l}</strong></span></div>`).join("")}</div>${T.f ? krFingers(MQ.fn || 7) : ""}
+    <div class="im-b"><button class="mq-b no alt" data-mq="krnext">Boshqa sir ›</button><button class="mq-b yes" data-mq="krgo2">Tushundim → mashq</button></div></div>`; }
+  else if (MQ.step === "map") v.innerHTML = `${x}<div class="mq-sh"><div class="mq-hd"><h2>Karra xaritasi 🗺</h2><p>Yashil — bilasiz, to'q sariq — adashgansiz, kulrang — hali yo'q. Katakni bossangiz sir chiqadi.</p></div>${krMap()}<p class="mq-fb" id="mqFb">Zaif joylarni toping 😏</p><button class="mq-b yes" data-mq="krgo">Mashq qilamiz ✖️</button></div>`;
+  else if (MQ.step === "rush") { const q = MQ.qs[MQ.q]; MQ.t0 = Date.now(); v.innerHTML = `${x}<div class="mq-sh"><div class="mq-tm"><i id="mqTm" style="width:${Math.max(0, (MQ.end - Date.now()) / 600)}%"></i></div><p class="mq-qn">⚡ 60 soniya · to'g'ri: <b id="mqSc">${MQ.ok}</b>${MQ.combo > 2 ? ` · 🔥 ${MQ.combo}` : ""}</p><div class="mq-q">${q.a} × ${q.b} = ?</div><div class="mq-o">${q.opts.map(o => `<button data-mqa="${o}">${o}</button>`).join("")}</div></div>`; }
+  else if (MQ.step === "rushend") v.innerHTML = `${x}<div class="mq-sh mq-end"><div class="mq-cert"><small>⚡ 60 SONIYA</small><b>${MQ.ok >= 15 ? "ZEHN GUT!!! 🚀" : MQ.ok >= 8 ? "Gut! 💪" : "Boshlanishi yomon emas 😅"}</b><strong>${MQ.ok}</strong><em>${MQ.newBest ? "🏆 Yangi rekord!" : `Rekord: ${K.sb || 0}`}${MQ.xp ? ` · +${MQ.xp} XP` : ""}</em><span>⭐ zehn gut jami: ${K.z || 0}</span></div><button class="mq-b yes" data-mq="krrush">Yana 60 soniya ⚡</button><button class="mq-b no" data-mq="krin">‹ Orqaga</button></div>`;
+  else if (MQ.step === "quiz") { const q = MQ.qs[MQ.q]; MQ.t0 = Date.now(); v.innerHTML = `${x}<div class="mq-sh"><div class="mq-pr"><i style="width:${MQ.q / MQ.qs.length * 100}%"></i></div>${MQ.kr ? `<div class="mq-tm slow"><i></i></div>` : ""}<p class="mq-qn">${MQ.kr ? "Karra · " : ""}Savol ${MQ.q + 1} / ${MQ.qs.length}</p><div class="mq-q">${q.a} × ${q.b} = ?</div><div class="mq-o">${q.opts.map(o => `<button data-mqa="${o}">${o}</button>`).join("")}</div><p class="mq-fb" id="mqFb">${MQ.fb || (MQ.kr ? "Karra — har kun, majburiy! 😎" : "Hozir sonlar bilan oshna bo'lamiz 😉")}</p></div>`; }
+  else if (MQ.step === "imlo") { const ch = IM_CH[MQ.ci % IM_CH.length]; v.innerHTML = `${x}<div class="mq-sh"><div class="mq-hd">✍️<h2>Imlo darsi</h2><p>Mana bu ierogifni chiz — murabbiy baholaydi 🧐</p></div>
+    <div class="im-t"><span class="im-ref" lang="zh">${ch}</span><small>namuna</small></div>
+    <div class="im-box"><canvas id="imCv" width="260" height="260"></canvas><span class="im-g" aria-hidden="true"></span></div>
+    <p class="mq-fb" id="mqFb">${MQ.fb || "Barmoq bilan chiz. Shoshilma — qo'l titramasin 😅"}</p>
+    <div class="im-b"><button class="mq-b no" data-mq="imclear">Tozalash</button><button class="mq-b yes" data-mq="imcheck">Tekshir ✓</button></div><button class="mq-b no" data-mq="imnew">Boshqa ierogif ›</button></div>`; imWire(); }
+  else v.innerHTML = `${x}<div class="mq-sh mq-end">${MQ.kr ? (MQ.ok >= 4 ? `<div class="mq-cert"><small>KARRA · BUGUN</small><b>Bajarildi ✅</b><strong>${MQ.ok} / ${MQ.qs.length}</strong><em>🔥 Seriya: ${K.s} kun · +10 XP · ⭐ zehn gut: ${K.z || 0}</em><span>Ertaga yana so'raymiz, qochib qutulolmaysiz 😈</span></div><button class="mq-b yes" data-mq="close">Zo'r! Yopish</button>` : `<div class="mq-cert"><small>KARRA</small><b>Hali yetmaydi 😅</b><strong>${MQ.ok} / ${MQ.qs.length}</strong><em>Kamida 4 ta to'g'ri bo'lishi kerak. Majburiy!</em><span>Sonlar sizni kutyapti…</span></div><button class="mq-b yes" data-mq="krgo">Qayta urinish 😈</button>`)
+    : `<div class="mq-cert"><small>SERTIFIKAT</small><b>Dilobar 老师</b><p>Boshlang'ich matematika kursini tugatdi</p><strong>${MQ.ok} / ${MQ.qs.length}</strong><em>${MQ.ok >= 4 ? "Matematika dahosi 🧠" : MQ.ok >= 2 ? "Sonlar bilan yarashdi 🤝" : "Sonlar bilan hali janjal… lekin ular sizni sevadi 💗"}</em><span>— Azizbek, bosh o'qituvchi (va yagona)</span></div><button class="mq-b yes" data-mq="again">Yana urinib ko'raman</button><button class="mq-b no" data-mq="close">Yopish</button>`}</div>`;
 }
-function mqFab(){ if (!dqFor() || $("#mqFab")) return; const b = document.createElement("button"); b.id = "mqFab"; b.className = "mq-fab"; b.setAttribute("aria-label", "Matematika kursi"); b.innerHTML = `🧮<em>1</em>`; b.addEventListener("click", () => { hap("tap"); mqOpen(); }); document.body.appendChild(b); }
+/* ---- imlo: chizish + baholash ---- */
+function imWire(){
+  const cv = $("#imCv"); if (!cv) return; const cx = cv.getContext("2d"); cx.lineCap = cx.lineJoin = "round"; cx.lineWidth = 11; cx.strokeStyle = "#3b2412"; let d = false, lx = 0, ly = 0; MQ.dr = 0;
+  const pt = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; };
+  cv.addEventListener("pointerdown", e => { e.preventDefault(); d = true; [lx, ly] = pt(e); cx.beginPath(); cx.arc(lx, ly, 5.5, 0, 6.3); cx.fillStyle = "#3b2412"; cx.fill(); MQ.dr++; try { cv.setPointerCapture(e.pointerId); } catch (_) {} });
+  cv.addEventListener("pointermove", e => { if (!d) return; e.preventDefault(); const [x, y] = pt(e); cx.beginPath(); cx.moveTo(lx, ly); cx.lineTo(x, y); cx.stroke(); lx = x; ly = y; });
+  const up = () => { d = false; }; cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up);
+}
+function imMask(cv, dil){ const w = 40, cell = cv.width / w, cx = cv.getContext("2d"), dt = cx.getImageData(0, 0, cv.width, cv.height).data, m = new Uint8Array(w * w);
+  for (let gy = 0; gy < w; gy++) for (let gx = 0; gx < w; gx++) { let on = 0; for (let y = 0; y < cell && !on; y += 2) for (let x = 0; x < cell; x += 2) { if (dt[(((gy * cell + y) | 0) * cv.width + ((gx * cell + x) | 0)) * 4 + 3] > 90) { on = 1; break; } } m[gy * w + gx] = on; }
+  if (!dil) return m; const o = new Uint8Array(w * w); for (let y = 0; y < w; y++) for (let x = 0; x < w; x++) if (m[y * w + x]) for (let dy = -dil; dy <= dil; dy++) for (let dx = -dil; dx <= dil; dx++) { const yy = y + dy, xx = x + dx; if (yy >= 0 && yy < w && xx >= 0 && xx < w) o[yy * w + xx] = 1; } return o; }
+function imCheck(){
+  const cv = $("#imCv"), fb = $("#mqFb"); if (!cv || !fb) return; if (!MQ.dr) { fb.textContent = "Qog'oz bo'sh… bu zamonaviy san'atmi? 🎨 Biror narsa chiz!"; hap("bad"); return; }
+  const ref = document.createElement("canvas"); ref.width = ref.height = cv.width; const rx = ref.getContext("2d"); rx.fillStyle = "#000"; rx.textAlign = "center"; rx.textBaseline = "middle"; rx.font = `bold ${cv.width * .82}px "Noto Sans SC","PingFang SC",sans-serif`; rx.fillText(IM_CH[MQ.ci % IM_CH.length], cv.width / 2, cv.height * .53);
+  const A = imMask(cv, 0), Ad = imMask(cv, 2), B = imMask(ref, 0), Bd = imMask(ref, 2); let ac = 0, ap = 0, bc = 0, br = 0;
+  for (let i = 0; i < A.length; i++) { if (A[i]) { ac++; if (Bd[i]) ap++; } if (B[i]) { bc++; if (Ad[i]) br++; } }
+  const p = ac ? ap / ac : 0, r = bc ? br / bc : 0, sc = Math.max(1, Math.min(10, Math.round(((p + r) / 2) * 10 + 1.5))), V = {
+    lo: ["Bu ierogif emas, bu qurbaqa izi 🐸 Lekin chiroyli qurbaqa!", "Hmm… tushunmadim, lekin o'zingiz tushundingizmi? 😅", "Ierogifning ruhi bor, shakli sal sayohatga chiqib ketibdi ✈️"],
+    mid: ["Yomon emas! Yarmi ierogifga o'xshadi, yarmi — hissiyot 🙂", "Bir oz titradi, lekin tanib bo'ladi. Yana bir marta?", "Qaysidir ustoz «hmm, yaxshi» deyishi mumkin edi 😄"],
+    hi: ["Vaaa! Xitoylik ham tan oladi 🇨🇳", "Mana bu qo'l! Kalligraf bo'lib ketibsiz ✨", "Ajoyib! Shu darajada yozsangiz, ierogiflar xursand 🥹"]};
+  const L = sc <= 4 ? V.lo : sc <= 7 ? V.mid : V.hi; fb.textContent = `${sc} / 10 — ${L[(MQ.dr + sc) % L.length]}`; if (sc >= 8) { fConf(80); hap("ok"); } else hap("tap");
+}
+document.addEventListener("click", e => {
+  const xh = e.target.closest("[data-xh]"); if (xh && MQ) { e.stopPropagation(); const ta = $("#xtTa"); if (ta) { ta.value += (ta.value && !/\n$/.test(ta.value) ? "\n\n" : "") + XT_HINTS[+xh.dataset.xh]; ta.focus(); ta.dispatchEvent(new Event("input", {bubbles:true})); } return; }
+  const kf = e.target.closest("[data-kf]"), kp = e.target.closest("[data-kp]");
+  if (kf && MQ) { e.stopPropagation(); MQ.fn = +kf.dataset.kf; hap("tap"); mqRender(); return; }
+  if (kp && MQ) { e.stopPropagation(); const [r, c] = kp.dataset.kp.split(",").map(Number), fb = $("#mqFb"), hi = Math.max(r, c), T = KR_TR[hi]; hap("tap"); if (fb) fb.textContent = `${r} × ${c} = ${r * c}${T ? " 💡 " + T.b[0] : ""}`; return; }
+  const b = e.target.closest("[data-mq],[data-mqa]"); if (!b) return; e.stopPropagation(); const k = b.dataset.mq;
+  if (b.dataset.mqa != null) { if (!MQ || MQ.fb === "…") return; const q = MQ.qs[MQ.q], ok = +b.dataset.mqa === q.c, dt = (Date.now() - (MQ.t0 || Date.now())) / 1000, K = krS(), key = Math.min(q.a, q.b) + "x" + Math.max(q.a, q.b), tr = MQ.kr || MQ.mode === "rush";
+    if (tr) { if (ok) { K.t[q.a] = (K.t[q.a] || 0) + 1; K.t[q.b] = (K.t[q.b] || 0) + 1; K.p[key] = Math.min(9, (K.p[key] || 0) + 1); } else K.w[key] = Math.min(9, (K.w[key] || 0) + 1); }
+    if (ok) { MQ.ok++; MQ.combo = (MQ.combo || 0) + 1; hap("ok"); fConf(50); } else { MQ.combo = 0; hap("bad"); }
+    const fast = ok && dt < 3; if (fast && tr) { K.z = (K.z || 0) + 1; mqZG(); }
+    b.classList.add(ok ? "good" : "bad");
+    if (MQ.mode === "rush") { if (MQ.end - Date.now() <= 0) return; MQ.qs.push(...mqQs(1)); MQ.q++; setTimeout(() => { if (MQ && MQ.step === "rush") mqRender(); }, 260); return; }
+    const fb = $("#mqFb"), tip = KR_TR[q.a > q.b ? q.a : q.b] ? KR_TR[q.a > q.b ? q.a : q.b].b[0] : "";
+    if (fb) fb.textContent = ok ? (tr ? (fast ? KR_ZG[(MQ.q + fday()) % KR_ZG.length] : dt < 6 ? KR_OK[MQ.q % KR_OK.length] : KR_SLOW[MQ.q % KR_SLOW.length]) : MQ_PRAISE[(MQ.q + fday()) % MQ_PRAISE.length]) : `${q.a} × ${q.b} = ${q.c}. ${MQ_TEASE[(MQ.q + fday()) % MQ_TEASE.length]}${tr && tip ? " 💡 " + tip : ""}`; MQ.fb = "…";
+    setTimeout(() => { if (!MQ) return; MQ.fb = ""; MQ.q++; if (MQ.q >= MQ.qs.length) { MQ.step = "end"; if (MQ.kr && MQ.ok >= 4) krFinish(); fConf(120); } else save(); mqRender(); }, ok ? 1100 : 2800); return; }
+  hap("tap");
+  if (k === "open") { if (!MQ) mqOpen("info"); else { MQ.step = "info"; mqRender(); } }
+  else if (k === "hub") mqOpen("hub");
+  else if (k === "imlo") { if (!MQ) mqOpen("imlo"); else { MQ.step = "imlo"; MQ.ci = fday() % IM_CH.length; MQ.fb = ""; mqRender(); } }
+  else if (k === "kr") { if (!MQ) mqOpen("kr"); else { MQ.kr = 1; MQ.step = "krin"; mqRender(); } }
+  else if (k === "xat") { if (XT_LOCK) { toast("🔒 Hozircha qulflangan… sirli xat tez orada ochiladi 🤫"); hap("bad"); const el = b.closest(".mqa,.mq-hc"); if (el) { el.classList.remove("shk"); void el.offsetWidth; el.classList.add("shk"); } return; } if (!MQ) mqOpen("xat"); else { MQ.step = "xat"; mqRender(); } }
+  else if (k === "xsend") xtSend();
+  else if (k === "krin") { MQ.mode = ""; MQ.kr = 1; MQ.step = "krin"; mqRender(); }
+  else if (k === "krtrick") { MQ.tn = krTrickN(MQ.ts || 0); MQ.step = "trick"; mqRender(); }
+  else if (k === "krnext") { MQ.ts = (MQ.ts || 0) + 1; MQ.tn = krTrickN(MQ.ts); mqRender(); }
+  else if (k === "krgo2") { MQ.kr = 1; MQ.focus = MQ.tn; MQ.seed++; MQ.qs = mqQs(5, MQ.tn); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; mqRender(); }
+  else if (k === "krmap") { MQ.step = "map"; mqRender(); }
+  else if (k === "krrush") { MQ.mode = "rush"; MQ.kr = 0; MQ.qs = mqQs(3); MQ.q = 0; MQ.ok = 0; MQ.combo = 0; MQ.end = Date.now() + 60000; MQ.step = "rush"; mqRender(); setTimeout(krRushTick, 150); }
+  else if (k === "close") mqClose(MQ && MQ.step === "end");
+  else if (k === "start") { MQ.kr = 0; MQ.qs = mqQs(); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; mqRender(); }
+  else if (k === "again") { MQ.seed++; MQ.qs = mqQs(); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; mqRender(); }
+  else if (k === "krgo") { MQ.kr = 1; MQ.seed++; MQ.qs = mqQs(); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; mqRender(); }
+  else if (k === "imclear") { const cv = $("#imCv"); if (cv) { cv.getContext("2d").clearRect(0, 0, cv.width, cv.height); MQ.dr = 0; } }
+  else if (k === "imcheck") imCheck();
+  else if (k === "imnew") { MQ.ci = (MQ.ci || 0) + 1 + Math.floor(Math.random() * 5); MQ.fb = ""; mqRender(); }
+  else if (k === "no") { MQ.run++; const nb = $("#mqz .mq-b.no");
+    if (MQ.run >= 6) { toast("Mayli, ko'ndingiz 😈 Sonlar sevinib ketdi!"); fConf(100); MQ.kr = 0; MQ.qs = mqQs(); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; setTimeout(mqRender, 700); return; }
+    if (nb) { nb.textContent = NO_TX[MQ.run]; nb.style.transform = `translate(${mqRand(90)}px,${mqRand(60) - 20}px) rotate(${mqRand(8)}deg)`; if (MQ.run > 2) nb.style.fontSize = Math.max(11, 16 - MQ.run * 1.3) + "px"; } }
+}, true);
+const NO_SAY = ["Qayoqqa ketyapsiz? Dars hali boshlanmadi 😤", "Matematika sizni yaxshi ko'radi, bildirmasa ham 🥹", "Hech kim «yo'q» deb matematikadan qochib qutulmagan!", "Azizbek: «Yo'q» tugmasini men olib qo'yaman 😎", "Bu tugma sonlardan qo'rqadi — xuddi o'zingiz kabi 🙈", "Ierogifni eplaysiz, 7 × 8 ni ham eplaysiz!", "Shu tugmani ushlay olsangiz — ozod qilaman 😏", "Pitsa bor, kasr bor, nega qochasiz? 🍕", "Chapga qochdi! Tutib oling! 🏃", "Hisobchilar sizga havas qilishadi 😌", "Karra jadvali 9×9 gacha, kosmosga uchish emas 🚀", "Qo'rqmang, sonlar tishlamaydi 🦷", "Bir marta urinib ko'ring, bitta 2×2 xolos", "Tugma ham sizdan qochishni o'rgandi 😂"];
+function mqDodge(){
+  const nb = $("#mqNo"), sy = $("#mqSay"); if (!nb || !MQ || MQ.step !== "info") return false; MQ.run++;
+  if (MQ.run > 9) { toast("Ushlab oldingiz! 😱 Endi shartnoma imzolandi 😈"); fConf(130); hap("ok"); MQ.kr = 0; MQ.qs = mqQs(); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; setTimeout(mqRender, 900); return true; }
+  const w = innerWidth, h = innerHeight, bw = nb.offsetWidth || 120, bh = nb.offsetHeight || 44;
+  nb.style.position = "fixed"; nb.style.zIndex = 5; nb.style.width = "auto"; nb.style.margin = 0; nb.style.padding = "10px 16px"; nb.style.left = Math.max(8, Math.random() * (w - bw - 16)) + "px"; nb.style.top = Math.max(70, Math.random() * (h - bh - 140)) + "px";
+  nb.style.transform = `rotate(${mqRand(14)}deg) scale(${Math.max(.55, 1 - MQ.run * .05)})`; nb.textContent = NO_TX[Math.min(MQ.run, NO_TX.length - 2)]; hap("tap");
+  if (sy) { sy.textContent = NO_SAY[(MQ.run * 5 + fday()) % NO_SAY.length]; sy.classList.remove("on"); void sy.offsetWidth; sy.classList.add("on"); clearTimeout(mqDodge.t); mqDodge.t = setTimeout(() => sy.classList.remove("on"), 3000); }
+  return true;
+}
+["pointerdown", "mouseover"].forEach(ev => document.addEventListener(ev, e => { const nb = e.target.closest && e.target.closest("#mqNo"); if (!nb || !MQ || MQ.step !== "info") return; if (ev === "mouseover" && e.pointerType === "touch") return; if (mqDodge()) { MQ.sw = Date.now(); if (ev === "pointerdown") { e.preventDefault(); e.stopPropagation(); } } }, true));
+document.addEventListener("click", e => { if (MQ && MQ.sw && Date.now() - MQ.sw < 500) { e.stopPropagation(); e.preventDefault(); } }, true);
+const MQA_SAY = {open:["Sonlar seni kutyapti 😈", "2 × 2 = ? Bilasanmi? 😏", "Pitsa bilan kasr o'rganamiz 🍕", "Birinchi dars — choy bilan ☕", "Ko'paytirishdan qochib bo'lmaydi!"], imlo:["Qurbaqa izi emas, ierogif! 🐸", "Qalam titrasa — nafas ol ✍️", "Murabbiy ko'ryapti 🧐", "Bugun 一 ni chiroyli yozamiz!", "Chizig'ing to'g'ri bo'lsin 📏"], kr:["Majburiy-ku! 😂", "Bugun 7 × 8 so'raymiz 😈", "Seriyani uzma, 🔥!", "Eslab qol: 9 × 9 = 81", "Besh savol, besh daqiqa ⏱"]};
+setInterval(() => { document.querySelectorAll(".mqa").forEach(a => { const k = a.dataset.mq, el = a.querySelector(".mqa-say"); if (!el || (k === "kr" && a.classList.contains("dn"))) return; const L = MQA_SAY[k]; if (L) el.textContent = L[Math.floor(Math.random() * L.length)]; }); }, 6000);
+const KR_TR = {
+  2:{t:"2-karra: ikkilantir", b:["Istalgan son × 2 — shu sonni o'ziga qo'sh.", "7 × 2 → 7 + 7 = 14", "9 × 2 = 18, 8 × 2 = 16 — buni uxlab ham aytasiz!"]},
+  3:{t:"3-karra: ikkilantir va bittasini qo'sh", b:["6 × 3 → 6 × 2 = 12, yana 6 → 18", "8 × 3 → 16 + 8 = 24", "Oxirgi raqamlar: 3-6-9-2-5-8-1-4-7 — aylanib yuradi."]},
+  4:{t:"4-karra: ikki marta ikkilantir", b:["7 × 4 → 7×2 = 14 → 14×2 = 28", "6 × 4 → 12 → 24", "Ikkilantirishni ikki marta — hammasi shu."]},
+  5:{t:"5-karra: oxiri 0 yoki 5", b:["Juft son bilan: yarmini ol, oxiriga 0 qo'y. 6 × 5 → 3 → 30", "Toq son bilan: oxiri 5. 7 × 5 = 35", "8 × 5 = 40 (8 ning yarmi 4 → 40). Bo'ldi!"]},
+  6:{t:"6-karra: juft son bilan oxirgi raqam o'zi", b:["6 × 4 = 24 (oxiri 4), 6 × 8 = 48 (oxiri 8)", "6 × 6 = 36 — «olti olti, o'ttiz olti» (ohangdosh!)", "6 × 7 = 42: 6 × 6 = 36 ga yana 6 qo'sh."]},
+  7:{t:"7-karra: eng qiyini — 56 sirini bil", b:["7 × 8 = 56 → 5, 6, 7, 8 ketma-ket!", "7 × 7 = 49, 7 × 6 = 42, 7 × 9 = 63", "Faqat bitta 56 ni eslasang — yetti karraning yarmi yutildi."]},
+  8:{t:"8-karra: oxirgi raqamlar kamayadi", b:["8, 16, 24, 32, 40, 48, 56, 64, 72", "Oxirgi raqamlar: 8-6-4-2-0-8-6-4-2", "8 × 8 = 64: «sakkiz sakkiz — oltmish to'rt»."]},
+  9:{t:"9-karra: barmoq sehri 🖐", b:["9 × n: n-barmoqni buk. Chapdagilar — o'nlik, o'ngdagilar — birlik.", "Raqamlar yig'indisi doim 9: 9×7 = 63 → 6 + 3 = 9", "Pastdagi barmoqlardan birini bos — o'zing ko'r!"], f:1}
+};
+const KR_SAY = ["Zehn gut bo'lishga tayyormisiz? 😎", "Ustoz ko'zi sizda! 👀", "Karrani sevmasangiz ham, u sizni sevadi 💗", "Bugun «zehn gut» eshitishni xohlaysizmi? 😏", "Eslab qoling: tez va to'g'ri javob = zehn gut!"];
+const KR_ZG = ["ZEHN GUT!", "ZEHN GUT! 🔥", "Zehn gut, zehn gut!", "ZEHN GUT! Ustoz faxrlanadi 🥹", "ZEHN GUT!!! 🚀"];
+const KR_OK = ["Gut! 👍", "Gut-gut, davom! 💪", "Mana bu karra! ✅"];
+const KR_SLOW = ["Gut… lekin zehn gut uchun tezroq! ⏱", "To'g'ri, ammo ustoz uxlab qoldi 😴 Tezroq!", "Gut. Zehn gut — keyingisida bo'ladi 😏"];
+function krTrickN(shift){ const t = krS().t, w = [2, 3, 4, 5, 6, 7, 8, 9].sort((a, b) => (t[a] || 0) - (t[b] || 0) || a - b).slice(0, 3); return w[(fday() + (shift || 0)) % 3]; }
+function krFingers(n){ n = n || 7; return `<div class="kf"><div class="kf-row">${Array.from({length:10}, (_, i) => `<button class="kf-f${i + 1 === n ? " fold" : ""}" data-kf="${i + 1}"><i></i><b>${i + 1}</b></button>`).join("")}</div><p>9 × <b>${n}</b> = <b>${n - 1}</b> o'nlik + <b>${10 - n}</b> birlik = <b class="kf-r">${9 * n}</b></p></div>`; }
+function krMap(){ const K = krS(); let h = `<div class="km"><span></span>${[2,3,4,5,6,7,8,9].map(c => `<b>${c}</b>`).join("")}`; for (let r = 2; r <= 9; r++) { h += `<b>${r}</b>`; for (let c = 2; c <= 9; c++) { const k = Math.min(r, c) + "x" + Math.max(r, c), p = K.p[k] || 0, w = K.w[k] || 0, cl = p >= 3 ? "g3" : p === 2 ? "g2" : p === 1 ? "g1" : w ? "wk" : ""; h += `<button class="km-c ${cl}" data-kp="${r},${c}">${r * c}</button>`; } } return h + "</div>"; }
+function mqZG(txt){ const v = $("#mqz"); if (!v) return; const z = document.createElement("div"); z.className = "mq-zg"; z.textContent = txt || KR_ZG[Math.floor(Math.random() * KR_ZG.length)]; v.appendChild(z); setTimeout(() => z.remove(), 1300); try { bdSfx("ding"); } catch (_) {} }
+function krRushTick(){ if (!MQ || MQ.mode !== "rush" || MQ.step !== "rush") return; const left = MQ.end - Date.now(), bar = $("#mqTm"), sc = $("#mqSc"); if (bar) bar.style.width = Math.max(0, left / 600) + "%"; if (sc) sc.textContent = MQ.ok; if (left <= 0) krRushEnd(); else setTimeout(krRushTick, 150); }
+function krRushEnd(){ const K = krS(), today = isoDay(Date.now()); MQ.step = "rushend"; MQ.newBest = MQ.ok > (K.sb || 0); K.sb = Math.max(K.sb || 0, MQ.ok); let xp = 0; if (K.rd !== today) { K.rd = today; xp = Math.min(10, Math.floor(MQ.ok / 2)); if (xp) xpAdd(xp, "h5"); } MQ.xp = xp; save(); fConf(100); hap("ok"); mqRender(); }
+const XT_LOCK = true; /* hozircha qulf: ochish uchun false qiling */
+const XT_HINTS = ["Yangi yilda orzuim: ", "Senga aytmoqchi edim: ", "Sendan rahmat, chunki: ", "Yangi yilda senga tilayman: "], XT_KEY = "hsk3-xat-draft";
+function xtDraft(){ try { return localStorage.getItem(XT_KEY) || ""; } catch (_) { return ""; } }
+async function xtSend(){
+  const ta = $("#xtTa"), st = $("#xtSt"), go = $("#xtGo"); if (!ta || !st) return; const text = (ta.value || "").trim();
+  if (text.length < 5) { st.textContent = "Avval biror narsa yozing 🙂"; hap("bad"); return; }
+  if (!TG || !TG.initData || !STATS_URL) { st.textContent = "Xatni Telegram ichida (bot orqali) oching — shundagina yuboriladi. Qoralama saqlandi."; hap("bad"); return; }
+  st.textContent = "Yuborilmoqda…"; if (go) go.disabled = true;
+  try { const r = await fetch(STATS_URL + "/letter", {method:"POST", body: JSON.stringify({init: TG.initData, text})}), j = await r.json().catch(() => ({}));
+    if (r.ok && j.ok) { try { localStorage.removeItem(XT_KEY); } catch (_) {} if (MQ) { MQ.step = "xsent"; mqRender(); } fConf(120); hap("ok"); try { FX.burst(innerWidth / 2, innerHeight * .4, {heart:true}); bdSfx("ding"); } catch (_) {} return; }
+    st.textContent = r.status === 403 ? "Bu xat faqat Dilobardan yuboriladi 🙂" : "Yuborilmadi, birozdan keyin urinib ko'ring. Qoralama saqlandi."; }
+  catch (_) { st.textContent = "Internet yo'q. Qoralama saqlandi, keyin yuborasiz."; }
+  if (go) go.disabled = false; hap("bad");
+}
+document.addEventListener("input", e => { if (e.target.id !== "xtTa") return; try { localStorage.setItem(XT_KEY, e.target.value); } catch (_) {} const n = $("#xtN"); if (n) n.textContent = e.target.value.length; });
+function krFinish(){
+  const K = krS(), today = isoDay(Date.now()), yest = isoDay(Date.now() - DAY); if (K.d === today) return;
+  K.s = K.d === yest ? (K.s || 0) + 1 : 1; K.b = Math.max(K.b || 0, K.s); K.d = today; xpAdd(10, "h5"); save(); try { renderHome(); } catch (_) {}
+}
+function krGate(){
+  if (!dqFor() || MQ || krDoneToday()) return; try { if (sessionStorage.getItem("krG")) return; } catch (_) {}
+  if (document.querySelector(".dqi,.dqc,.dqo,#mqz,#lgz,#mqNote") || /\b(dqi-on|lg-on|fun-on)\b/.test(document.documentElement.className)) return;
+  try { sessionStorage.setItem("krG", "1"); } catch (_) {} mqOpen("kr"); toast("Bugungi karra hali bajarilmagan! 😈");
+}
+if (dqFor()) setInterval(krGate, 6000);
+/* ---- suzuvchi ikonka, bildirishnoma, maskot, bosish chaqnashlari ---- */
+function mqFab(){ if (!dqFor() || $("#mqFab")) return; const b = document.createElement("button"); b.id = "mqFab"; b.className = "mq-fab"; b.setAttribute("aria-label", "Dilobar akademiyasi"); b.innerHTML = `🎓<em>${krDoneToday() ? 2 : 3}</em>`; b.addEventListener("click", () => { hap("tap"); mqOpen("hub"); }); document.body.appendChild(b); }
 if (dqFor()) setTimeout(mqFab, 1200);
-const MQ_NOTE = ["Matematika kursiga yozilish ochiq! Joylar cheklangan (1 ta) 🧮", "Sonlar sizni sog'indi 🥺 Kursga qaytasizmi?", "Eslatma: bugun 7 × 8 = ? dars bor 😈", "Azizbek: «Darsga kechikmang!» 📐", "Yangi: kasrlar bo'limi, pitsa bilan 🍕"];
+const MQ_NOTE = [["Matematika kursiga yozilish ochiq! Joylar cheklangan (1 ta) 🧮", "open"], ["Sonlar sizni sog'indi 🥺 Kursga qaytasizmi?", "open"], ["Eslatma: bugun 7 × 8 = ? dars bor 😈", "kr"], ["Yangi: imlo darslari! Ierogiflarni chiroyli yozamiz ✍️", "imlo"], ["Karra majburiy! Bugun bajardingizmi? 😏", "kr"], ["Murabbiy: «Bu ierogifni kim yozdi?!» 🧐 Imlo darsiga keling", "imlo"], ["Yangi: kasrlar bo'limi, pitsa bilan 🍕", "open"], ["Anonim odamga Yangi yil xati: niyatlaringizni yozing 🎄", "xat"]].filter(n => !(XT_LOCK && n[1] === "xat"));
 function mqNote(){
-  if (!dqFor() || $("#mqNote") || $("#mqz")) return; const n = document.createElement("button"); n.id = "mqNote";
-  n.innerHTML = `<span class="mqn-i">🧮</span><span class="mqn-t"><small>Matematika kursi · hozir</small><b>${MQ_NOTE[Math.floor(Math.random() * MQ_NOTE.length)]}</b></span><i class="mqn-x" data-mqnx="1">✕</i>`;
-  n.addEventListener("click", e => { if (e.target.closest("[data-mqnx]")) { n.remove(); return; } n.remove(); hap("tap"); mqOpen(); });
+  if (!dqFor() || $("#mqNote") || $("#mqz")) return; const it = MQ_NOTE[Math.floor(Math.random() * MQ_NOTE.length)], n = document.createElement("button"); n.id = "mqNote";
+  n.innerHTML = `<span class="mqn-i">${it[1] === "xat" ? "🎭" : it[1] === "imlo" ? "✍️" : it[1] === "kr" ? "✖️" : "🧮"}</span><span class="mqn-t"><small>Dilobar akademiyasi · hozir</small><b>${it[0]}</b></span><i class="mqn-x" data-mqnx="1">✕</i>`;
+  n.addEventListener("click", e => { if (e.target.closest("[data-mqnx]")) { n.remove(); return; } n.remove(); hap("tap"); mqOpen(it[1]); });
   document.body.appendChild(n); try { bdSfx("ding"); } catch (_) {} hap("ok"); setTimeout(() => n.classList.add("on"), 30); setTimeout(() => { n.classList.remove("on"); setTimeout(() => n.remove(), 500); }, 9000);
 }
 if (dqFor()) { setTimeout(mqNote, 4500); setInterval(() => { if (!document.hidden) mqNote(); }, 7 * 60 * 1000); }
-document.addEventListener("click", e => {
-  const b = e.target.closest("[data-mq],[data-mqa]"); if (!b) return; e.stopPropagation(); const k = b.dataset.mq;
-  if (b.dataset.mqa != null) { if (!MQ || MQ.fb === "…") return; const q = MQ.qs[MQ.q], ok = +b.dataset.mqa === q.c;
-    if (ok) { MQ.ok++; hap("ok"); fConf(50); } else { hap("bad"); }
-    b.classList.add(ok ? "good" : "bad"); const fb = $("#mqFb"); if (fb) fb.textContent = ok ? MQ_PRAISE[fday() % MQ_PRAISE.length] : `${q.a} × ${q.b} = ${q.c}. ${MQ_TEASE[(MQ.q + fday()) % MQ_TEASE.length]}`; MQ.fb = "…";
-    setTimeout(() => { if (!MQ) return; MQ.fb = ""; MQ.q++; if (MQ.q >= MQ.qs.length) { MQ.step = "end"; fConf(120); } mqRender(); }, ok ? 1100 : 2300); return; }
-  hap("tap");
-  if (k === "open") mqOpen(); else if (k === "close") mqClose(); else if (k === "start") { MQ.qs = mqQs(); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; mqRender(); }
-  else if (k === "again") { MQ.qs = mqQs().reverse(); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; mqRender(); }
-  else if (k === "no") { MQ.run++; const nb = $("#mqz .mq-b.no"); if (MQ.run >= 4) { toast("Boldi, boldi, kulgim keldi 😄 Majburlamayman… lekin baribir yozilasiz!"); MQ.run = 0; } else if (nb) { nb.textContent = ["Yo'q, rahmat", "Aniq yo'qmi? 🥺", "Ikkilanyapsiz-ku 😏", "Qochma-ya 😂"][MQ.run % 4]; nb.style.transform = `translate(${(MQ.run % 2 ? 1 : -1) * 70}px,0)`; } }
-}, true);
+const MS_LINES = ["Bugun karra qildingmi? 😏", "Ierogifni chiroyli yoz — ustozlar ham qaraydi ✍️", "Suv ich, Dilobar 💧", "Ko'zingga dam ber, biroz uzoqqa qara 👀", "Sonlar sendan xafa emas. Deyarli 😅", "Bir so'z o'rgansang — bitta gul ochiladi 🪷", "Bugun o'zingdan o'zing xursand bo'l 💗", "Azizbek: «Darsmi yoki hazilmi?» 😂", "Cho'zilib ol, yelkangni bo'shat 🧘", "Bog'ingga bir kirib chiq, gullar kutyapti 🌸"];
+function mqMascot(){
+  if (!dqFor() || $("#msc")) return; const m = document.createElement("div"); m.id = "msc"; m.innerHTML = `<div class="msc-b" id="mscB"></div><button class="msc-i" aria-label="Lotus do'st">${LOTUSI ? `<img src="${LOTUSI}" alt="">` : "🪷"}</button>`; document.body.appendChild(m);
+  const say = t => { const b = $("#mscB"); if (!b) return; b.textContent = t || MS_LINES[Math.floor(Math.random() * MS_LINES.length)]; b.classList.add("on"); clearTimeout(say.t); say.t = setTimeout(() => b.classList.remove("on"), 5200); };
+  m.querySelector(".msc-i").addEventListener("click", () => { hap("tap"); m.classList.add("hop"); setTimeout(() => m.classList.remove("hop"), 600); say(); try { FX.burst(60, innerHeight - 140, {heart:true}); } catch (_) {} });
+  setTimeout(() => say("Salom, Dilobar! 🪷"), 9000); setInterval(() => { if (!document.hidden && !/\b(dqi-on|lg-on|fun-on)\b/.test(document.documentElement.className)) say(); }, 80000);
+}
+if (dqFor()) setTimeout(mqMascot, 2500);
+if (dqFor()) document.addEventListener("pointerdown", e => { if (e.target.closest("canvas,input,textarea")) return; const s = document.createElement("span"); s.className = "tap-sp"; s.textContent = ["💗", "✨", "🪷", "🌸"][Math.floor(Math.random() * 4)]; s.style.left = e.clientX + "px"; s.style.top = e.clientY + "px"; s.style.setProperty("--dx", mqRand(26) + "px"); document.body.appendChild(s); setTimeout(() => s.remove(), 900); }, true);
 
 /* ---------- kunlik sovg'a ---------- */
 const giftToday = () => S.fun.gift.d === isoDay(Date.now());
