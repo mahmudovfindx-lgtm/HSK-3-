@@ -4542,6 +4542,119 @@ html.dqi-on .nav{visibility:hidden}
 .sx-self button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;color:var(--ink-2)}
 .sx-self button[aria-pressed="true"]:first-of-type{background:#2E9E6B;border-color:#2E9E6B;color:#fff}
 .sx-self button[aria-pressed="true"]:last-of-type{background:#E5484D;border-color:#E5484D;color:#fff}
+/* ===== LOTUS BOGʻI O'YIN ===== */
+html.lg-on{overflow:hidden}
+#lgz{position:fixed;inset:0;z-index:420;background:#0A0A22;animation:lgIn .6s ease both;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+@keyframes lgIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+#lgz canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#lgz .lg-top{position:absolute;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top,0px) + 12px) 14px 0;display:flex;align-items:center;gap:10px;pointer-events:none}
+#lgz .lg-x{pointer-events:auto;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(20,16,50,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-size:16px;font-weight:700}
+#lgz .lg-ttl{display:flex;align-items:center;gap:9px;padding:6px 14px 6px 8px;border-radius:99px;background:rgba(20,16,50,.45);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff}
+#lgz .lg-em{font-size:24px;filter:drop-shadow(0 0 8px #ff9ccb)}
+#lgz .lg-ttl b{display:block;font-size:14px;line-height:1.15}
+#lgz .lg-ttl small{display:block;font-size:11px;opacity:.8}
+#lgz .lg-prog{position:absolute;left:14px;right:14px;top:calc(env(safe-area-inset-top,0px) + 64px);height:20px;border-radius:99px;background:rgba(20,16,50,.45);border:1px solid rgba(255,255,255,.22);overflow:hidden;pointer-events:none}
+#lgz .lg-prog i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#FF8FB8,#FFD66B);border-radius:99px;transition:width 1s ease;box-shadow:0 0 12px #ff8fb8}
+#lgz .lg-prog span{position:relative;display:block;text-align:center;font-size:11px;font-weight:700;color:#fff;line-height:20px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+#lgz .lg-msg{position:absolute;left:50%;top:calc(env(safe-area-inset-top,0px) + 98px);transform:translate(-50%,-8px);max-width:88%;padding:10px 16px;border-radius:18px;background:rgba(255,255,255,.93);color:#4A1F3D;font-size:13.5px;font-weight:600;text-align:center;opacity:0;pointer-events:none;transition:.4s;box-shadow:0 8px 28px rgba(0,0,0,.3)}
+#lgz .lg-msg.on{opacity:1;transform:translate(-50%,0)}
+#lgz .lg-bot{position:absolute;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#lgz .lg-bot button{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 4px 7px;border-radius:18px;border:1px solid rgba(255,255,255,.3);background:rgba(20,16,50,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;transition:transform .15s}
+#lgz .lg-bot button:active{transform:scale(.94)}
+#lgz .lg-bot b{font-size:22px;line-height:1.1}
+#lgz .lg-bot span{font-size:12px;font-weight:700}
+#lgz .lg-bot em{font-style:normal;font-size:10px;opacity:.75}
+#lgz .lg-bot button.done{opacity:.6}
+#lgz .lg-card{position:absolute;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 92px);max-height:46vh;overflow:auto;padding:14px;border-radius:22px;background:rgba(255,255,255,.96);color:#3A1B33;box-shadow:0 14px 44px rgba(0,0,0,.45);animation:lgUp .35s cubic-bezier(.2,1.2,.4,1) both}
+@keyframes lgUp{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+#lgz .lgc-x{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;border:0;background:#f1e3ec;color:#7A3A5E;font-weight:700}
+#lgz .lgc-h{display:flex;gap:10px;align-items:center;margin-bottom:10px;padding-right:34px}
+#lgz .lgc-h>span{font-size:30px}
+#lgz .lgc-h b{display:block;font-size:15px}
+#lgz .lgc-h small{font-size:11.5px;color:#8A5A78}
+#lgz .lgc-w{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}
+#lgz .lgc-c{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:8px 10px;border-radius:14px;border:1px solid #f0d3e3;background:linear-gradient(180deg,#fff,#fff3f9);text-align:left;color:inherit}
+#lgz .lgc-c b{font-size:20px;color:#B02566}
+#lgz .lgc-c i{font-style:normal;font-size:11.5px;color:#8A5A78}
+#lgz .lgc-c small{font-size:11.5px;color:#3A1B33}
+#lgz .lgc-e{grid-column:1/-1;font-size:12px;color:#8A5A78}
+@media (prefers-reduced-motion:reduce){#lgz{animation:none}}
+.gf-three{display:flex;gap:10px;justify-content:center;align-items:flex-end;width:100%;padding:0 8px}
+.gf-three .gf-btn{position:relative;width:30%;max-width:116px;background:none;border:0;padding:0;animation:gf3 2.6s ease-in-out calc(var(--bi)*.35s) infinite}
+.gf-three .gf-btn em{position:absolute;right:2px;top:-4px;font-style:normal;font-size:20px;filter:drop-shadow(0 0 6px #ffd66b)}
+.gf-three .gf-btn .gbox{width:100%;height:auto}
+.gf-three .gf-btn.gf-out{opacity:0;transform:scale(.6);transition:.5s;animation:none}
+@keyframes gf3{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+.gf-three~.gf-tap{text-align:center;width:100%;margin:14px 0 0;padding:0 14px}
+.mq-ad{position:relative;display:block;width:100%;margin:12px 0;padding:14px 16px;border-radius:22px;border:0;text-align:left;color:#fff;overflow:hidden;background:linear-gradient(135deg,#FF6B6B,#F7A23B 50%,#FFD93D);box-shadow:0 10px 28px rgba(255,120,60,.35);animation:mqPulse 3s ease-in-out infinite}
+@keyframes mqPulse{50%{transform:scale(1.015)}}
+.mq-ad .mq-bg i{position:absolute;bottom:-20px;left:var(--x);font-style:normal;font-size:var(--s);font-weight:800;color:rgba(255,255,255,.35);animation:mqUp 5s linear var(--d) infinite}
+@keyframes mqUp{to{transform:translateY(-130px) rotate(40deg);opacity:0}}
+.mq-ad>*:not(.mq-bg){position:relative}
+.mq-tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.04em;padding:3px 9px;border-radius:99px;background:rgba(0,0,0,.25)}
+.mq-t{display:block;margin-top:7px;font-size:20px;line-height:1.15;text-shadow:0 2px 6px rgba(0,0,0,.2)}
+.mq-t small{display:block;font-size:12px;font-weight:700;opacity:.95}
+.mq-s{display:block;margin-top:5px;font-size:12.5px;font-weight:600}
+.mq-r{display:block;margin-top:8px;font-size:12px}.mq-r em{font-style:normal;color:#fff3a0}.mq-r s{opacity:.8}.mq-r b{background:#fff;color:#D9480F;padding:1px 8px;border-radius:99px;font-weight:800}
+.mq-go{position:absolute!important;right:14px;bottom:12px;font-weight:800;font-size:13px;background:rgba(0,0,0,.25);padding:4px 11px;border-radius:99px}
+#mqz{position:fixed;inset:0;z-index:430;background:linear-gradient(180deg,#FFF4E0,#FFE0C2);overflow:auto;padding:calc(env(safe-area-inset-top,0px) + 56px) 16px 30px;color:#3b2412;animation:lgUp .3s ease both}
+#mqz .mq-x{position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 12px);width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.12);font-size:16px;font-weight:700;color:#3b2412;z-index:2}
+.mq-hd{text-align:center;font-size:44px}.mq-hd h2{margin:4px 0 0;font-size:22px}.mq-hd p{margin:2px 0 14px;font-size:13px;color:#8a5a2b}
+.mq-pl>div{display:flex;gap:10px;padding:10px 12px;margin-bottom:8px;border-radius:16px;background:#fff;box-shadow:0 3px 10px rgba(180,100,30,.12)}
+.mq-pl b{min-width:52px;color:#E8590C;font-size:12px;padding-top:2px}.mq-pl strong{display:block;font-size:14px}.mq-pl small{display:block;font-size:12px;color:#8a5a2b}
+.mq-note{font-size:12.5px;margin:12px 4px;color:#7a4a1b}
+.mq-b{display:block;width:100%;margin-top:10px;padding:14px;border-radius:16px;border:0;font-size:16px;font-weight:800;transition:transform .25s}
+.mq-b.yes{background:linear-gradient(90deg,#FF6B6B,#F7A23B);color:#fff;box-shadow:0 8px 20px rgba(255,107,107,.4)}.mq-b.no{background:transparent;color:#8a5a2b;font-weight:600}
+.mq-pr{height:8px;border-radius:9px;background:rgba(0,0,0,.1);overflow:hidden}.mq-pr i{display:block;height:100%;background:linear-gradient(90deg,#FF6B6B,#FFD93D);transition:width .4s}
+.mq-qn{text-align:center;font-size:12px;color:#8a5a2b;margin:10px 0 0}
+.mq-q{text-align:center;font-size:54px;font-weight:900;margin:18px 0;color:#E8590C}
+.mq-o{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mq-o button{padding:18px;border-radius:18px;border:0;background:#fff;font-size:24px;font-weight:800;color:#3b2412;box-shadow:0 4px 12px rgba(180,100,30,.18)}
+.mq-o button.good{background:#51CF66;color:#fff}.mq-o button.bad{background:#FF6B6B;color:#fff;animation:mqSh .4s}
+@keyframes mqSh{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.mq-fb{text-align:center;min-height:44px;margin-top:18px;font-weight:700;font-size:14px}
+.mq-cert{text-align:center;padding:26px 18px;border-radius:22px;background:#fff;border:3px double #F7A23B;box-shadow:0 10px 28px rgba(180,100,30,.2)}
+.mq-cert small{letter-spacing:.2em;color:#E8590C;font-weight:800}.mq-cert b{display:block;font-size:26px;margin:8px 0}.mq-cert strong{display:block;font-size:44px;color:#E8590C;margin:10px 0 4px}.mq-cert em{display:block;font-style:normal;font-weight:700}.mq-cert span{display:block;margin-top:14px;font-size:12px;color:#8a5a2b}
+#mqNote{position:fixed;left:10px;right:10px;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:440;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:18px;border:0;text-align:left;color:#3b2412;background:rgba(255,248,235,.97);box-shadow:0 10px 30px rgba(0,0,0,.35);transform:translateY(-140%);transition:transform .5s cubic-bezier(.2,1.2,.4,1)}
+#mqNote.on{transform:none}
+#mqNote .mqn-i{font-size:26px;width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,#FF6B6B,#FFD93D)}
+#mqNote .mqn-t{flex:1;min-width:0}#mqNote small{display:block;font-size:10.5px;color:#9a6b3a;font-weight:700}#mqNote b{display:block;font-size:13px;line-height:1.25}
+#mqNote .mqn-x{font-style:normal;padding:6px;color:#9a6b3a;font-size:13px}
+.dqc{position:fixed;inset:0;z-index:460;background:#000;display:grid;place-items:center;overflow:hidden;color:#fff;text-align:center;transition:opacity .55s}
+.dqc.out{opacity:0}
+.dqc .dqc-fl{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.dqc.s2 .dqc-fl{animation:dqcFl .9s ease-out}
+@keyframes dqcFl{0%{opacity:1}100%{opacity:0}}
+.dqc.s2{animation:dqcSh .5s}
+@keyframes dqcSh{15%{transform:translate(-7px,4px)}35%{transform:translate(6px,-5px)}55%{transform:translate(-4px,3px)}80%{transform:translate(2px,-2px)}}
+.dqc .dqc-rays{position:absolute;left:50%;top:42%;width:170vmax;height:170vmax;margin:-85vmax;background:repeating-conic-gradient(from 0deg,rgba(255,200,120,.22) 0 6deg,transparent 6deg 18deg);-webkit-mask:radial-gradient(circle,#000 0,transparent 55%);mask:radial-gradient(circle,#000 0,transparent 55%);opacity:0;transition:opacity 1s;animation:dqcSpin 40s linear infinite}
+.dqc.s2 .dqc-rays{opacity:1}
+@keyframes dqcSpin{to{transform:rotate(360deg)}}
+.dqc .dqc-dot{position:absolute;left:50%;top:42%;width:8px;height:8px;margin:-4px;border-radius:50%;background:#fff;box-shadow:0 0 30px 14px rgba(255,170,220,.9),0 0 90px 40px rgba(255,90,170,.6);animation:dqcDot 2.6s ease-in forwards}
+@keyframes dqcDot{0%{transform:scale(.2);opacity:0}25%{opacity:1}100%{transform:scale(5)}}
+.dqc .dqc-r{position:absolute;left:50%;top:42%;width:40px;height:40px;margin:-20px;border-radius:50%;border:3px solid rgba(255,200,230,.9);opacity:0}
+.dqc.s2 .dqc-r{animation:dqcRing 1.6s ease-out}.dqc.s2 .dqc-r.r2{animation-delay:.18s}.dqc.s2 .dqc-r.r3{animation-delay:.36s}
+@keyframes dqcRing{0%{opacity:1;transform:scale(.4)}100%{opacity:0;transform:scale(26)}}
+.dqc .dqc-lt{position:absolute;left:50%;top:42%;width:150px;margin:-60px 0 0 -75px;opacity:0;transform:scale(.1);filter:drop-shadow(0 0 22px rgba(255,120,190,.9))}
+.dqc .dqc-lt img{width:100%;display:block}
+.dqc.s1 .dqc-lt{opacity:1;transform:scale(1);transition:transform 1.5s cubic-bezier(.2,1.3,.4,1),opacity .8s}
+.dqc.s2 .dqc-lt{transform:scale(1.25) translateY(-110px);transition:transform 1.1s cubic-bezier(.2,1,.3,1)}
+.dqc .dqc-tx{position:relative;z-index:2;margin-top:70px;padding:0 10px}
+.dqc .dqc-sf,.dqc .dqc-nm{margin:0;display:flex;justify-content:center;flex-wrap:nowrap}
+.dqc .dqc-sf i{font-style:normal;font-size:15px;font-weight:700;letter-spacing:.28em;color:#FFD9EC;opacity:0;transform:translateY(-30px) scale(1.6);display:inline-block}
+.dqc.s2 .dqc-sf i{animation:dqcDrop .5s cubic-bezier(.2,1.2,.3,1) calc(var(--i)*.05s) forwards}
+.dqc .dqc-nm i{font-style:normal;font-size:clamp(38px,13.5vw,64px);font-weight:900;letter-spacing:.04em;display:inline-block;opacity:0;transform:scale(3.4) translateY(-60px);background:linear-gradient(180deg,#FFF6C8 10%,#FFC93C 48%,#FF7BB5 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(255,120,190,.7))}
+.dqc.s3 .dqc-nm i{animation:dqcSlam .55s cubic-bezier(.2,1.4,.3,1) calc(var(--i)*.11s) forwards}
+@keyframes dqcDrop{to{opacity:1;transform:none}}
+@keyframes dqcSlam{60%{transform:scale(.88)}100%{opacity:1;transform:none}}
+.dqc .dqc-zh{margin:8px 0 0;font-size:22px;letter-spacing:.5em;color:#FFE08A;opacity:0;text-shadow:0 0 18px rgba(255,200,90,.9)}
+.dqc .dqc-sub{margin:12px 0 0;font-size:14px;font-weight:600;color:#FFD9EC;opacity:0;transform:translateY(10px)}
+.dqc.s4 .dqc-zh,.dqc.s4 .dqc-sub{opacity:1;transform:none;transition:opacity 1s,transform 1s}
+.dqc .dqc-skip{position:absolute;right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);z-index:3;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:12px;padding:7px 13px;border-radius:99px}
+.mq-fab{position:fixed;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 96px);z-index:350;width:54px;height:54px;border-radius:18px;border:0;font-size:28px;background:linear-gradient(135deg,#FF6B6B,#FFD93D);box-shadow:0 8px 22px rgba(255,120,60,.5);animation:mqFab 2.4s ease-in-out infinite}
+.mq-fab em{position:absolute;right:-5px;top:-5px;min-width:20px;height:20px;border-radius:10px;background:#e03131;color:#fff;font-style:normal;font-size:11px;font-weight:800;display:grid;place-items:center;border:2px solid #fff}
+@keyframes mqFab{0%,100%{transform:translateY(0) rotate(0)}15%{transform:rotate(-12deg)}30%{transform:rotate(10deg)}45%{transform:rotate(0)}70%{transform:translateY(-6px)}}
+html.lg-on .mq-fab,html.dqi-on .mq-fab,html.fun-on .mq-fab{display:none}
+.dqc.s2 .dqc-dot{animation:none;opacity:0;transition:opacity .3s}
 </style>
 </head>
 <body>
@@ -6770,11 +6883,17 @@ function h5log(mode, ok){
   const ks = Object.keys(H.days); if (ks.length > 120) ks.slice(0, ks.length-120).forEach(x => delete H.days[x]);
   if (!S.first) S.first = Date.now(); touchDay();
 }
+function h5Seed(w){ /* so'z mustahkamlandi: lotus urug'i bonusi + har 10-sida yangi gul */
+  try { const dil = dqFor(), n = solidCount(); xpAdd(dil ? 8 : 5, "h5");
+    if (n % 10 === 0) { const fl = n / 10, gold = fl % 10 === 0; setTimeout(() => { try { fConf(gold ? 120 : 70); hap("ok"); bdSfx("ding"); } catch (_) {} toast(gold ? `🌟 OLTIN LOTUS! ${fl}-gul ochildi${dil ? ", Dilobar" : ""} — bogʻga qara!` : `🪷 ${fl}-lotus ochildi! ${dil ? "Dilobar, bogʻing gullayapti" : "Bogʻing gullayapti"}`); }, 500); }
+    else setTimeout(() => toast(`🌱 ${w.hz} — lotus urugʻi +${dil ? 8 : 5} XP · gulgacha ${10 - n % 10} ta`), 400);
+  } catch (_) {}
+}
 function h5mark(w, ok, kind, mode){
   const H = S.h5, k = H.k[w.id]||0, prev = {k, wr:H.wr[w.id]||0};
   if (ok) H.k[w.id] = kind==="mc" ? Math.max(k,2) : (k>=2 ? 3 : 2);
   else { H.k[w.id] = 1; H.wr[w.id] = (H.wr[w.id]||0) + 1; mbWrong(w.id); }
-  h5log(mode, ok); xpAdd(xpGain("h5", ok, w), P.book === "hsk4" ? "h4" : "h5"); hap(ok ? "ok" : "bad"); return prev;
+  h5log(mode, ok); xpAdd(xpGain("h5", ok, w), P.book === "hsk4" ? "h4" : "h5"); hap(ok ? "ok" : "bad"); if (ok && prev.k < 3 && H.k[w.id] === 3) h5Seed(w); return prev;
 }
 function h5override(w, prev, mode){
   const H = S.h5; H.wr[w.id] = prev.wr; if (!prev.wr) delete H.wr[w.id];
@@ -7586,6 +7705,7 @@ function renderHome(){
   ];
   const done = [!md, !c.due, !c.fresh || xpToday() >= goal].filter(Boolean).length;
   $("#v-home").innerHTML = `
+    ${mqAd()}
     ${wnHome()}
     ${stuCards()}
     ${h4Lessons()}
@@ -8291,7 +8411,29 @@ function dqBoom(){
   const x = r.left + r.width/2, y = r.top + Math.min(r.height/2, 90);
   try { FX.burst(x, y, {heart:true}); FX.confetti(60, x, y, .8); [0,1,2].forEach(i => setTimeout(() => FX.rocket(innerWidth*(.2 + i*.3), innerHeight*(.18 + (i%2)*.08)), 250 + i*320)); } catch (_) {}
 }
+/* ===== 🎬 SPECIAL FOR DILOBAR — kinematografik intro ===== */
+function dqRiser(){ try { const c = audCtx(); if (!c) return; const t0 = c.currentTime, g = c.createGain(); g.connect(c.destination); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(.28, t0 + 2.4); g.gain.exponentialRampToValueAtTime(.0001, t0 + 2.7);
+  [[110, 880], [165, 1320], [220, 1760]].forEach(f => { const o = c.createOscillator(); o.type = "sawtooth"; o.frequency.setValueAtTime(f[0], t0); o.frequency.exponentialRampToValueAtTime(f[1], t0 + 2.5); const lp = c.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.setValueAtTime(300, t0); lp.frequency.exponentialRampToValueAtTime(5000, t0 + 2.5); o.connect(lp); lp.connect(g); o.start(t0); o.stop(t0 + 2.8); });
+  for (let i = 0; i < 9; i++) { const o = c.createOscillator(), gg = c.createGain(), tt = t0 + .2 + i * .27 * (1 - i * .05); o.frequency.value = 60; o.type = "sine"; gg.gain.setValueAtTime(.0001, tt); gg.gain.exponentialRampToValueAtTime(.6, tt + .02); gg.gain.exponentialRampToValueAtTime(.0001, tt + .22); o.connect(gg); gg.connect(c.destination); o.start(tt); o.stop(tt + .25); }
+  [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((fr, i) => { const o = c.createOscillator(), gg = c.createGain(), tt = t0 + 2.55 + i * .07; o.type = "triangle"; o.frequency.value = fr; gg.gain.setValueAtTime(.0001, tt); gg.gain.exponentialRampToValueAtTime(.22, tt + .03); gg.gain.exponentialRampToValueAtTime(.0001, tt + 2.2); o.connect(gg); gg.connect(c.destination); o.start(tt); o.stop(tt + 2.3); }); } catch (_) {} }
 function dilIntro(force){
+  if (!dqFor() || document.querySelector(".dqi,.dqc")) return;
+  if (!force) { try { if (sessionStorage.getItem("dqI")) return; sessionStorage.setItem("dqI", "1"); } catch (_) {} }
+  if (RM()) { dilIntroMain(true); return; }
+  const ov = document.createElement("div"); ov.className = "dqc"; const L = (s, c) => s.split("").map((ch, i) => `<i style="--i:${i}">${ch === " " ? "&nbsp;" : ch}</i>`).join("");
+  ov.innerHTML = `<div class="dqc-fl"></div><div class="dqc-rays"></div>${rkStars(40)}<div class="dqc-dot"></div><span class="dqc-r"></span><span class="dqc-r r2"></span><span class="dqc-r r3"></span>
+    <div class="dqc-lt">${LOTUSI ? `<img src="${LOTUSI}" alt="">` : "🪷"}</div>
+    <div class="dqc-tx"><p class="dqc-sf">${L("SPECIAL FOR")}</p><h1 class="dqc-nm">${L("DILOBAR")}</h1><p class="dqc-zh" lang="zh">莲 花</p><p class="dqc-sub">Bu ilova — faqat sen uchun 💗</p></div><button class="dqc-skip" type="button">oʻtkazish ›</button>`;
+  document.body.appendChild(ov); document.documentElement.classList.add("dqi-on"); const T = [], at = (ms, fn) => T.push(setTimeout(() => { try { fn(); } catch (_) {} }, ms)); let done = false;
+  try { audUnlock && audUnlock(); } catch (_) {} dqRiser(); hap("tap");
+  const mid = () => { const r = ov.querySelector(".dqc-lt").getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+  at(1000, () => ov.classList.add("s1")); at(2600, () => { ov.classList.add("s2"); hap("ok"); try { bdSfx("boom"); } catch (_) {} const m = mid(); FX.burst(m[0], m[1], {heart:true}); FX.confetti(110, innerWidth / 2, innerHeight * .4, 1.1); });
+  at(3000, () => ov.classList.add("s3")); at(3300, () => [0, 1, 2, 3, 4].forEach(i => at(i * 260, () => FX.rocket(innerWidth * (.12 + ((i * 41) % 76) / 100), innerHeight * (.12 + (i % 3) * .08)))));
+  at(4300, () => { ov.classList.add("s4"); const m = mid(); FX.burst(m[0], innerHeight * .5, {heart:true}); FX.confetti(70, innerWidth * .15, innerHeight * .7, .8); FX.confetti(70, innerWidth * .85, innerHeight * .7, .8); });
+  const fin = () => { if (done) return; done = true; T.forEach(clearTimeout); ov.classList.add("out"); setTimeout(() => { ov.remove(); document.documentElement.classList.remove("dqi-on"); dilIntroMain(true); }, 550); };
+  at(7000, fin); ov.querySelector(".dqc-skip").addEventListener("click", e => { e.stopPropagation(); fin(); });
+}
+function dilIntroMain(force){
   if (!dqFor() || document.querySelector(".dqi")) return;
   if (!force) { try { if (sessionStorage.getItem("dqI")) return; sessionStorage.setItem("dqI", "1"); } catch (_) {} }
   const x = xpTotal(), nm = "Dilobar".split("").map((c, i) => `<i style="--i:${i}">${c}</i>`).join("");
@@ -9420,12 +9562,13 @@ $("#v-mock").addEventListener("click", e => {
 /* ================= O'YIN MARKAZI (莲花): lotus bog'i, kunlik sovg'a, nishonlar, 成语, hikoyalar, HSK 5 mock, duel =================
    Holat: S.fun (body/mergeIn → funMerge). Ekran: #fun (to'liq oyna, z 290 — lug'at undan yuqorida). Ochish: data-fun="hub|garden|…". */
 const FUN = (typeof D !== "undefined" && D.fun) || {cy:[], rd:[]};
-function funDef(){ return {g:{seen:0}, gift:{d:"", n:0, r:null}, bd:{}, cy:{}, rd:{}, du:{}, fl:{}, ng:"", ch:{}, kl:"", wn:{a:{}, ib:0, ny:""}}; }
+function funDef(){ return {g:{seen:0, wd:"", lk:0}, gift:{d:"", n:0, r:null}, bd:{}, cy:{}, rd:{}, du:{}, fl:{}, ng:"", ch:{}, kl:"", wn:{a:{}, ib:0, ny:""}}; }
 function funNorm(){ const F = Object.assign(funDef(), S.fun || {}); ["g","gift","bd","cy","rd","du","fl","ch","wn"].forEach(k => { if (!F[k] || typeof F[k] !== "object") F[k] = funDef()[k]; }); S.fun = F; return F; }
 funNorm();
 function funMerge(r){
   if (!r || typeof r !== "object") return; const F = funNorm();
   F.g.seen = Math.max(F.g.seen||0, (r.g||{}).seen||0);
+  if (((r.g||{}).wd||"") > (F.g.wd||"")) F.g.wd = r.g.wd; F.g.lk = Math.max(F.g.lk||0, (r.g||{}).lk||0);
   const rg = r.gift || {}, gn = Math.max(F.gift.n||0, rg.n||0);
   if ((rg.d||"") > (F.gift.d||"")) F.gift = Object.assign({}, rg); F.gift.n = gn;
   ["bd","cy"].forEach(k => { const o = r[k] || {}; for (const x in o) if (!F[k][x]) F[k][x] = o[x]; });
@@ -9579,6 +9722,235 @@ function funGoal(){
   try { fetch(STATS_URL + "/notify", {method:"POST", body: JSON.stringify({init: TG.initData, kind:"goal", n: done, goal, xp: xpToday()})}).catch(() => {}); } catch (_) {}
 }
 
+/* ===== LOTUS BOGʻI · O'YIN (canvas) ===== */
+const LG = {on:false, raf:0, cv:null, cx:null, W:0, H:0, dpr:1, last:0, t:0, ph:"day", rip:[], pet:[], koi:[], bf:[], ff:[], lan:[], dew:[], rain:0, food:null, pos:null, g:null, words:[], star:[], cloud:[], msgT:0};
+const LG_PAL = {
+  dawn:{sky:["#2B2A5C","#8E5C9B","#FFB38A","#FFE2B8"], mtn:["#6D5A8E","#55447A","#3C2F5E"], water:["#C98A9C","#7B5B86","#3B3560"], sun:[.2,.3,"#FFD9A0"], lit:.6, star:.25, pag:"#3C2F5E", hz:"#FFE2B8"},
+  day:{sky:["#4AA3E8","#8FD0F5","#CBEBFA","#F4FBFF"], mtn:["#9CC3D8","#6FA3B5","#4D8A8E"], water:["#7FD1D6","#3FA3B0","#1F6F82"], sun:[.78,.16,"#FFF4B8"], lit:1, star:0, pag:"#4D6E86", hz:"#F4FBFF"},
+  dusk:{sky:["#2A1B4E","#8A3E7A","#F0746E","#FFC27A"], mtn:["#7A4A82","#5A3568","#3A2450"], water:["#E58A7A","#9A4A78","#3C2755"], sun:[.82,.3,"#FFB066"], lit:.55, star:.45, pag:"#3A2450", hz:"#FFC27A"},
+  night:{sky:["#0A0A22","#16164A","#2A1F5E","#4A2F6E"], mtn:["#2A2756","#1F1C45","#151336"], water:["#26306A","#141B4A","#0A0F2E"], sun:[.76,.14,"#FFF6D8"], lit:0, star:1, pag:"#12112E", hz:"#4A2F6E"}
+};
+const lgRnd = frng(8801);
+function lgPhase(){ const m = location.search.match(/[?&]gt=(dawn|day|dusk|night)/); if (m) return m[1]; const h = new Date().getHours(); return h >= 5 && h < 8 ? "dawn" : h >= 8 && h < 17 ? "day" : h >= 17 && h < 20 ? "dusk" : "night"; }
+function lgAll(){ return WORDS.filter(w => level(w.id) >= 3 || (S.h5.k||{})[w.id] === 3 || (S.mb[w.id]||{}).g); }
+function lgPos(){ // gullar joyi: koʻl markazidan spiral — birinchi gullar markazda
+  if (LG.pos) return LG.pos; const out = []; for (let i = 0; i < 96; i++) { const a = i * 2.39996, rr = Math.sqrt((i + .6) / 96), j = (lgRnd() - .5) * .08; out.push({nx: .5 + Math.cos(a) * rr * .47 + j, ny: .5 + Math.sin(a) * rr * .46 + j}); }
+  return LG.pos = out;
+}
+function lgOpen(){
+  if (LG.on) return; LG.on = true; LG.ph = lgPhase(); LG.g = gState(); LG.words = lgAll();
+  const v = document.createElement("div"); v.id = "lgz"; v.className = "ph-" + LG.ph;
+  const g = LG.g, dil = dqFor(), F = funNorm(), wd = F.g.wd === isoDay(Date.now());
+  v.innerHTML = `<canvas></canvas>
+    <div class="lg-top"><button class="lg-x" data-lgx="1" aria-label="Yopish">✕</button><div class="lg-ttl"><span class="lg-em">${g.lv[2]}</span><div><b>${dil ? "Dilobarning lotus bogʻi" : "Lotus bogʻi"}</b><small>${g.lv[1]} · ${g.fl} ta gul · ${g.n} soʻz</small></div></div></div>
+    <div class="lg-prog"><i style="width:${Math.round((g.rest / 10) * 100)}%"></i><span>${g.fl < 96 ? `Keyingi gulgacha: ${10 - g.rest} ta soʻz` : "Bogʻ toʻliq gullagan! 🌟"}</span></div>
+    <div class="lg-msg" id="lgMsg"></div>
+    <div class="lg-bot"><button data-lgw="1" class="${wd ? "done" : ""}"><b>💧</b><span>${wd ? "Sugʻorildi" : "Sugʻorish"}</span><em>${wd ? "ertaga yana" : "+15 XP"}</em></button><button data-lgf="1"><b>🐟</b><span>Baliqlar</span><em>ovqat ber</em></button><button data-lgl="1"><b>🏮</b><span>Fonus</span><em>uchir</em></button><button data-lgc="1"><b>🎲</b><span>Omad</span><em>kunlik</em></button></div>
+    <div class="lg-card" id="lgCard" hidden></div>`;
+  document.body.appendChild(v); document.documentElement.classList.add("lg-on");
+  LG.cv = v.querySelector("canvas"); LG.cx = LG.cv.getContext("2d"); lgFit(); lgInit(); LG.last = performance.now(); LG.raf = requestAnimationFrame(lgFrame);
+  v.addEventListener("click", lgClick); window.addEventListener("resize", lgFit);
+  const hello = dil ? ["Dilobar, bogʻing seni kutib oldi 🪷", "Xush kelibsan, Dilobar! Gullaring senga qarab turibdi", "Dilobar, bu yerda hammasi seniki 💗"] : ["Bogʻing seni kutyapti 🪷", "Gullar sendan xursand!", "Bugun yana bitta gul ochamizmi?"];
+  setTimeout(() => lgSay(hello[fday() % hello.length], 4200), 700);
+  if (g.fl > (F.g.seen || 0)) { const nw = g.fl - (F.g.seen || 0); setTimeout(() => { if ((F.g.seen || 0) > 0) { lgSay(`🪷 ${nw} ta yangi lotus ochildi!`, 4500); lgBurst(LG.W / 2, LG.H * .62, 40); } F.g.seen = g.fl; save(); }, 1500); }
+}
+function lgClose(){ const v = $("#lgz"); LG.on = false; cancelAnimationFrame(LG.raf); window.removeEventListener("resize", lgFit); if (v) v.remove(); document.documentElement.classList.remove("lg-on"); }
+function lgFit(){ if (!LG.cv) return; LG.dpr = Math.min(2, window.devicePixelRatio || 1); LG.W = innerWidth; LG.H = innerHeight; LG.cv.width = LG.W * LG.dpr; LG.cv.height = LG.H * LG.dpr; LG.cv.style.width = LG.W + "px"; LG.cv.style.height = LG.H + "px"; LG.hz = LG.H * .33; LG.pt = LG.H * .45; LG.pb = LG.H * .93; }
+function lgInit(){
+  const r = frng(4242); LG.star = Array.from({length: 90}, () => ({x: r(), y: r() * .34, s: r() * 1.3 + .3, p: r() * 6}));
+  LG.cloud = Array.from({length: 6}, (_, i) => ({x: r(), y: .05 + r() * .2, s: .6 + r() * .9, v: .004 + r() * .008}));
+  LG.koi = [[1, "#FF8A3D", "#fff"], [.8, "#F5F0E8", "#FF6B4A"], [.9, "#E8452C", "#FFD8A8"]].map((k, i) => ({x: .3 + i * .2, y: .6 + i * .08, a: r() * 6, sz: k[0], c: k[1], c2: k[2], p: r() * 6, tx: null}));
+  LG.bf = Array.from({length: LG.ph === "day" || LG.ph === "dawn" ? 6 : 0}, (_, i) => ({x: r(), y: .4 + r() * .3, p: r() * 9, c: ["#FF8FB8", "#FFD66B", "#9BE7FF", "#FFB3CF"][i % 4], s: .8 + r() * .6}));
+  LG.ff = Array.from({length: LG.ph === "night" ? 26 : LG.ph === "dusk" ? 14 : 0}, () => ({x: r(), y: .35 + r() * .55, p: r() * 9, s: .6 + r()}));
+  LG.lan = LG.ph === "night" || LG.ph === "dusk" ? Array.from({length: 5}, (_, i) => ({x: .12 + r() * .76, y: .55 + r() * .4, v: .012 + r() * .014, p: r() * 9, c: i % 2 ? "#FF6B8B" : "#FFB347", big: i === 0 && dqFor()})) : [];
+  LG.pet = Array.from({length: 16}, () => ({x: r(), y: r(), v: .02 + r() * .03, p: r() * 9, s: .7 + r()}));
+}
+function lgSay(t, ms){ const m = $("#lgMsg"); if (!m) return; m.textContent = t; m.classList.add("on"); clearTimeout(LG.msgT); LG.msgT = setTimeout(() => m.classList.remove("on"), ms || 3200); }
+function lgBurst(x, y, n){ for (let i = 0; i < (n || 24); i++) { const a = Math.random() * 6.28, s = 60 + Math.random() * 160; LG.dew.push({x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 80, l: 1, c: ["#FFE9A8", "#FFB3CF", "#fff", "#FFD66B"][i % 4], r: 1.5 + Math.random() * 2.5}); } }
+function lgFlowerXY(i){ const p = lgPos()[i], s = .34 + .95 * Math.pow((p.ny), 1.1); const w = LG.W, y = LG.pt + (LG.pb - LG.pt) * p.ny; return {x: w * (.03 + p.nx * .94), y, s: s * Math.min(LG.W / 390, 1.25)}; }
+function lgClick(e){
+  const b = e.target.closest("button, .lg-card"); const cx = LG.cx;
+  if (e.target.closest("[data-lgx]")) { hap("tap"); return lgClose(); }
+  if (e.target.closest("[data-lgcx]")) { $("#lgCard").hidden = true; return; }
+  if (e.target.closest("[data-say]")) return;
+  if (e.target.closest("[data-lgw]")) return lgWater();
+  if (e.target.closest("[data-lgf]")) { hap("tap"); LG.food = {x: LG.W * (.3 + Math.random() * .4), y: LG.pt + (LG.pb - LG.pt) * (.35 + Math.random() * .3), t: 5}; LG.rip.push({x: LG.food.x, y: LG.food.y, r: 4, a: 1}); lgSay("Baliqlar oziq tomon suzyapti 🐟", 2600); return; }
+  if (e.target.closest("[data-lgl]")) { hap("tap"); LG.lan.push({x: .2 + Math.random() * .6, y: .98, v: .02 + Math.random() * .014, p: Math.random() * 9, c: ["#FF6B8B", "#FFB347", "#C084FC"][LG.lan.length % 3], big: false}); lgSay("Fonus osmonga uchdi — orzu qil 🏮", 3000); try { bdSfx("ding"); } catch (_) {} return; }
+  if (e.target.closest("[data-lgc]")) return lgLuck();
+  if (b && b.closest("#lgCard")) return;
+  const rc = LG.cv.getBoundingClientRect(), x = e.clientX - rc.left, y = e.clientY - rc.top; if (y < 110 || y > LG.H - 110) return;
+  // gul bosildimi?
+  let best = -1, bd = 1e9; const max = Math.min(LG.g.fl, 96);
+  for (let i = 0; i < max; i++) { const f = lgFlowerXY(i), d = Math.hypot(f.x - x, (f.y - 22 * f.s) - y); if (d < 34 * f.s + 10 && d < bd) { bd = d; best = i; } }
+  if (best >= 0) return lgFlower(best);
+  if (y > LG.pt) { LG.rip.push({x, y, r: 3, a: 1}, {x, y, r: -6, a: .6}); LG.koi.forEach(k => { k.tx = x / LG.W; k.ty = y / LG.H; k.tt = 3.5; }); hap("tap"); }
+}
+function lgFlower(i){
+  const f = lgFlowerXY(i), gold = i % 10 === 9, ws = LG.words.slice(i * 10, i * 10 + 10); lgBurst(f.x, f.y - 20 * f.s, gold ? 36 : 22); LG.rip.push({x: f.x, y: f.y, r: 3, a: 1}); LG.pulse = {i, t: 0}; hap("ok"); try { bdSfx("ding"); } catch (_) {}
+  const c = $("#lgCard"); c.hidden = false;
+  c.innerHTML = `<button class="lgc-x" data-lgcx="1" aria-label="Yopish">✕</button><div class="lgc-h"><span>${gold ? "🌟" : "🪷"}</span><div><b>${gold ? "Oltin lotus" : "Lotus"} № ${i + 1}</b><small>${gold ? "Har 10-gul — oltin! " : ""}Shu gulda ${ws.length} ta mustahkam soʻz ochilgan</small></div></div>
+    <div class="lgc-w">${ws.map(w => `<button class="lgc-c" data-say="${esc(w.tts || w.hz)}" lang="zh"><b>${esc(w.hz)}</b><i>${esc(w.py)}</i><small lang="uz">${esc(w.uz)}</small></button>`).join("") || `<p class="lgc-e">Soʻzlar roʻyxati tez orada.</p>`}</div>`;
+}
+function lgWater(){
+  const F = funNorm(), today = isoDay(Date.now());
+  if (F.g.wd === today) { lgSay("Bugun bogʻni allaqachon sugʻording 💧 Ertaga yana kel!", 3200); hap("bad"); return; }
+  F.g.wd = today; LG.rain = 4.5; hap("ok"); try { bdSfx("ding"); } catch (_) {} xpAdd(15); save();
+  const btn = document.querySelector("[data-lgw]"); if (btn) { btn.classList.add("done"); btn.querySelector("span").textContent = "Sugʻorildi"; btn.querySelector("em").textContent = "ertaga yana"; }
+  const t = dqFor() ? ["Dilobar, gullar senga rahmat aytyapti 💗 +15 XP", "Bogʻ jonlandi, Dilobar! +15 XP 🪷"] : ["Gullar suvga toʻydi! +15 XP 💧", "Bogʻ jonlandi! +15 XP 🪷"];
+  lgSay(t[fday() % t.length], 4200); LG.pulse = {i: -1, t: 0};
+}
+const LG_LUCK = [["🍀","Bugun omading kelishi mumkin — kartochkalarga bitta qoʻshimcha qaragin."],["🪷","Bir kunda ellik soʻz shart emas. Bugun bor-yoʻgʻi oʻnta — ammo puxta."],["🐟","Xitoyda baliq (鱼, yú) — mo‘l-ko‘lchilik belgisi. Bugun senga ham baraka."],["🏮","Eng qiyin soʻzni bugun birinchi qilib ol — qolgani osonroq tuyuladi."],["🌙","Kech boʻldimi? Uxlashdan oldin bitta soʻzni takrorla — tong u bilan uygʻonasan."],["🌸","Xato qilsang xafa boʻlma: shu xato endi seni hech qachon unutmaydigan qiladi."]];
+function lgLuck(){ const F = funNorm(), i = (fday() + (F.g.lk || 0)) % LG_LUCK.length, l = LG_LUCK[i]; F.g.lk = (F.g.lk || 0) + 1; lgBurst(LG.W / 2, LG.H * .55, 18); hap("tap"); lgSay(l[0] + " " + l[1], 5200); }
+function lgGrad(cx, x0, y0, x1, y1, st){ const g = cx.createLinearGradient(x0, y0, x1, y1); st.forEach((c, i) => g.addColorStop(i / (st.length - 1), c)); return g; }
+function lgGlow(cx, x, y, r, col, a){ const g = cx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, col); g.addColorStop(1, "rgba(255,255,255,0)"); cx.globalAlpha = a; cx.fillStyle = g; cx.beginPath(); cx.arc(x, y, r, 0, 6.3); cx.fill(); cx.globalAlpha = 1; }
+function lgMtn(cx, base, amp, sd, col, W){ cx.fillStyle = col; cx.beginPath(); cx.moveTo(0, base + 2); for (let x = 0; x <= W + 12; x += 12) cx.lineTo(x, base - amp * (.5 + .5 * Math.sin(x * .011 + sd) + .35 * Math.sin(x * .027 + sd * 2) + .15 * Math.sin(x * .07 + sd * 3)) * .6); cx.lineTo(W + 12, base + 2); cx.closePath(); cx.fill(); }
+function lgPagoda(cx, x, by, h, col, lit, t){
+  cx.fillStyle = col; cx.beginPath(); cx.ellipse(x, by + 3, h * .75, h * .13, 0, 0, 6.3); cx.fill();
+  for (let k = 0; k < 4; k++) { const w = h * (.34 - k * .06), bh = h * .14, ty = by - k * h * .22, rh = h * .09;
+    cx.fillStyle = col; cx.fillRect(x - w * .62, ty - bh, w * 1.24, bh);
+    cx.beginPath(); cx.moveTo(x - w * 1.25, ty - bh + 3); cx.quadraticCurveTo(x - w * .55, ty - bh - 1, x, ty - bh - rh); cx.quadraticCurveTo(x + w * .55, ty - bh - 1, x + w * 1.25, ty - bh + 3); cx.quadraticCurveTo(x, ty - bh + 1, x - w * 1.25, ty - bh + 3); cx.fill();
+    if (lit < .75) { cx.fillStyle = `rgba(255,205,120,${(.75 - lit) * 1.1 + .15 * Math.sin(t * 2 + k)})`; cx.fillRect(x - w * .16, ty - bh * .85, w * .32, bh * .6); } }
+  cx.fillStyle = col; cx.fillRect(x - 1, by - h * .88 - h * .1, 2, h * .1);
+}
+function lgPetalP(cx, L, w){ cx.beginPath(); cx.moveTo(0, 0); cx.bezierCurveTo(-w, -L * .25, -w * .9, -L * .8, 0, -L); cx.bezierCurveTo(w * .9, -L * .8, w, -L * .25, 0, 0); cx.closePath(); }
+function lgLotus(cx, x, y, s, o, gold, wl){
+  const U = 38 * s; cx.save(); cx.translate(x, y);
+  cx.fillStyle = "rgba(0,0,0,.16)"; cx.beginPath(); cx.ellipse(0, 3 * s, 42 * s, 11 * s, 0, 0, 6.3); cx.fill();
+  const pg = cx.createRadialGradient(-8 * s, -3 * s, 2, 0, 0, 44 * s); pg.addColorStop(0, "#8EE8AE"); pg.addColorStop(1, "#2C9B66"); cx.fillStyle = pg; cx.beginPath(); cx.ellipse(0, 0, 41 * s, 12.5 * s, 0, 0, 6.3); cx.fill();
+  cx.strokeStyle = "rgba(255,255,255,.22)"; cx.lineWidth = 1; cx.beginPath(); for (let k = 0; k < 6; k++) { const a = k * 1.05; cx.moveTo(0, 0); cx.lineTo(Math.cos(a) * 36 * s, Math.sin(a) * 10 * s); } cx.stroke();
+  cx.translate(0, -4 * s); const col = gold ? [["#FFF3C4", "#FFC93C"], ["#FFF8DC", "#FFD35A"], ["#FFFDF0", "#F5B700"]] : wl > .45 ? [["#EAD5DE", "#C79AB0"], ["#F2E3EA", "#C79AB0"], ["#FAF1F5", "#BC8AA3"]] : [["#FFE3EE", "#FF9CC0"], ["#FFF1F6", "#FF8FB8"], ["#FFFFFF", "#FF6FA3"]];
+  [[9, 156, .84, .3], [7, 118, .96, .34], [5, 70, 1.06, .36], [3, 30, 1.0, .33]].forEach((L, li) => { const c = col[Math.min(li, 2)], len = U * L[2], g = cx.createLinearGradient(0, 0, 0, -len); g.addColorStop(0, c[0]); g.addColorStop(1, c[1]); cx.fillStyle = g; cx.strokeStyle = gold ? "rgba(183,121,31,.45)" : "rgba(230,73,128,.35)"; cx.lineWidth = .7;
+    for (let j = 0; j < L[0]; j++) { const a = (L[0] > 1 ? j / (L[0] - 1) - .5 : 0) * L[1] * o * Math.PI / 180; cx.save(); cx.rotate(a); lgPetalP(cx, len * (.85 + .15 * o), U * L[3] * (.7 + .3 * o)); cx.fill(); cx.stroke(); cx.restore(); } });
+  cx.fillStyle = "#FFD43B"; cx.beginPath(); cx.ellipse(0, -U * .12, 6 * s, 3.4 * s, 0, 0, 6.3); cx.fill(); cx.fillStyle = "#E8A317"; for (let k = 0; k < 6; k++) { cx.beginPath(); cx.arc(Math.cos(k * 1.05) * 4 * s, -U * .12 + Math.sin(k * 1.05) * 1.7 * s, 1 * s, 0, 6.3); cx.fill(); }
+  cx.restore();
+}
+function lgBud(cx, x, y, s, k){ const U = 30 * s * (.55 + k * .45); cx.save(); cx.translate(x, y); cx.fillStyle = "rgba(0,0,0,.14)"; cx.beginPath(); cx.ellipse(0, 3 * s, 34 * s, 9 * s, 0, 0, 6.3); cx.fill(); const pg = cx.createRadialGradient(0, 0, 2, 0, 0, 36 * s); pg.addColorStop(0, "#8EE8AE"); pg.addColorStop(1, "#2C9B66"); cx.fillStyle = pg; cx.beginPath(); cx.ellipse(0, 0, 34 * s, 10 * s, 0, 0, 6.3); cx.fill(); cx.translate(0, -3 * s);
+  [-22, 22, 0].forEach(a => { cx.save(); cx.rotate(a * Math.PI / 180); const g = cx.createLinearGradient(0, 0, 0, -U); g.addColorStop(0, "#FFF1F6"); g.addColorStop(1, "#FF7FB0"); cx.fillStyle = g; lgPetalP(cx, U, U * .26); cx.fill(); cx.restore(); }); cx.restore(); }
+function lgKoi(cx, k, W, H, t){
+  const s = (.5 + .7 * ((k.y * H - LG.hz) / (H - LG.hz))) * k.sz * Math.min(W / 390, 1.3); cx.save(); cx.translate(k.x * W, k.y * H); cx.rotate(k.a); const tail = Math.sin(t * 6 + k.p) * .45;
+  cx.globalAlpha = .9; cx.fillStyle = k.c; cx.beginPath(); cx.moveTo(-16 * s, 0); cx.quadraticCurveTo(-26 * s, -10 * s * Math.sin(tail + .2), -34 * s, -9 * s + tail * 10 * s); cx.quadraticCurveTo(-28 * s, 0, -34 * s, 9 * s + tail * 10 * s); cx.quadraticCurveTo(-26 * s, 10 * s * Math.sin(tail + .2), -16 * s, 0); cx.fill();
+  cx.beginPath(); cx.ellipse(0, 0, 18 * s, 7.5 * s, 0, 0, 6.3); cx.fill(); cx.fillStyle = k.c2; cx.beginPath(); cx.ellipse(-3 * s, -1 * s, 7 * s, 3 * s, .2, 0, 6.3); cx.fill(); cx.beginPath(); cx.ellipse(-3 * s, -9 * s, 5 * s, 2 * s, .5 + tail * .3, 0, 6.3); cx.fill();
+  cx.fillStyle = "#2B1B10"; cx.beginPath(); cx.arc(12 * s, -3 * s, 1.1 * s, 0, 6.3); cx.fill(); cx.globalAlpha = 1; cx.restore();
+}
+function lgFrame(now){
+  if (!LG.on) return; LG.raf = requestAnimationFrame(lgFrame); const dt = Math.min(.05, (now - LG.last) / 1000); LG.last = now; LG.t += dt; if (document.hidden) return;
+  const cx = LG.cx, W = LG.W, H = LG.H, t = LG.t, P = LG_PAL[LG.ph], hz = LG.hz, g = LG.g; cx.setTransform(LG.dpr, 0, 0, LG.dpr, 0, 0);
+  // osmon
+  cx.fillStyle = lgGrad(cx, 0, 0, 0, hz * 1.1, P.sky); cx.fillRect(0, 0, W, H);
+  if (P.star) { cx.fillStyle = "#fff"; LG.star.forEach(s => { cx.globalAlpha = P.star * (.45 + .55 * Math.sin(t * 1.7 + s.p)); cx.beginPath(); cx.arc(s.x * W, s.y * H, s.s, 0, 6.3); cx.fill(); }); cx.globalAlpha = 1; }
+  const sx = P.sun[0] * W, sy = P.sun[1] * H; lgGlow(cx, sx, sy, Math.min(W, H) * .34, P.sun[2], LG.ph === "night" ? .35 : .75); cx.fillStyle = P.sun[2]; cx.beginPath(); cx.arc(sx, sy, Math.min(W, H) * (LG.ph === "night" ? .045 : .055), 0, 6.3); cx.fill();
+  if (LG.ph === "night") { cx.fillStyle = "rgba(160,150,190,.35)"; [[-.012, -.008, .011], [.014, .01, .008], [.005, -.02, .006]].forEach(c => { cx.beginPath(); cx.arc(sx + c[0] * W, sy + c[1] * H, c[2] * W, 0, 6.3); cx.fill(); }); }
+  LG.cloud.forEach(c => { c.x += c.v * dt; if (c.x > 1.3) c.x = -.3; const cxp = c.x * W, cy = c.y * H, r = 22 * c.s * Math.min(W / 390, 1.4); cx.fillStyle = LG.ph === "night" ? "rgba(90,90,150,.22)" : LG.ph === "dusk" ? "rgba(255,170,150,.45)" : "rgba(255,255,255,.72)"; [[0, 0, 1], [1.1, .15, .85], [-1.1, .2, .8], [.5, -.4, .8], [-.5, -.3, .7]].forEach(p => { cx.beginPath(); cx.arc(cxp + p[0] * r, cy + p[1] * r, r * p[2], 0, 6.3); cx.fill(); }); });
+  lgMtn(cx, hz - H * .012, H * .17, 1.3, P.mtn[0], W); lgMtn(cx, hz + H * .004, H * .11, 4.1, P.mtn[1], W);
+  const px = W * .8, pbase = hz + H * .002, ph = H * .16; lgPagoda(cx, px, pbase, ph, P.pag, P.lit, t);
+  lgMtn(cx, hz + H * .02, H * .05, 7.7, P.mtn[2], W);
+  // qirgʻoq daraxtlari
+  cx.fillStyle = P.mtn[2]; for (let i = 0; i < 16; i++) { const x = i * W / 15 + Math.sin(i * 3.1) * 10, hh = H * (.025 + .02 * Math.abs(Math.sin(i * 2.3))); cx.beginPath(); cx.ellipse(x, hz + H * .012, W * .03, hh, 0, Math.PI, 6.3); cx.fill(); }
+  // suv
+  cx.fillStyle = lgGrad(cx, 0, hz, 0, H, P.water); cx.fillRect(0, hz + H * .012, W, H);
+  const mist = lgGrad(cx, 0, hz - H * .03, 0, hz + H * .06, ["rgba(255,255,255,0)", P.hz, "rgba(255,255,255,0)"]); cx.globalAlpha = LG.ph === "night" ? .12 : .3; cx.fillStyle = mist; cx.fillRect(0, hz - H * .03, W, H * .09); cx.globalAlpha = 1;
+  for (let k = 0; k < 24; k++) { const y = hz + (H - hz) * (.04 + k * .04), w = (24 + k * 4) * (.65 + .35 * Math.sin(t * 2 + k)); cx.globalAlpha = (1 - k / 26) * (LG.ph === "night" ? .3 : .35); cx.fillStyle = P.sun[2]; cx.fillRect(sx + Math.sin(t + k) * 5 - w / 2, y, w, 1.8 + k * .08); } cx.globalAlpha = 1;
+  cx.strokeStyle = "rgba(255,255,255,.14)"; cx.lineWidth = 1; cx.beginPath(); for (let i = 0; i < 46; i++) { const f = Math.pow(i / 46, 1.5), y = hz + H * .03 + (H - hz) * .95 * f, x = ((i * 137.5 + t * (6 + f * 12)) % (W + 80)) - 40, l = 14 + f * 46; cx.moveTo(x, y); cx.lineTo(x + l, y); } cx.stroke();
+  // koʻprik
+  const by0 = hz + (LG.pt - hz) * .55, bx1 = W * .56, bh = H * .07, bc = ({dawn: "#A5424F", day: "#C0323B", dusk: "#8A2C48", night: "#4A1A33"})[LG.ph];
+  cx.save(); cx.globalAlpha = .18; cx.translate(0, by0 * 2 + 14); cx.scale(1, -1); cx.strokeStyle = bc; cx.lineWidth = 8; cx.beginPath(); cx.moveTo(-10, by0); cx.quadraticCurveTo(bx1 / 2, by0 - bh * 1.9, bx1, by0); cx.stroke(); cx.restore();
+  cx.strokeStyle = bc; cx.lineWidth = 8; cx.lineCap = "round"; cx.beginPath(); cx.moveTo(-10, by0); cx.quadraticCurveTo(bx1 / 2, by0 - bh * 1.9, bx1, by0); cx.stroke(); cx.strokeStyle = "#E8B84A"; cx.lineWidth = 1.6; cx.beginPath(); cx.moveTo(-10, by0 - 5); cx.quadraticCurveTo(bx1 / 2, by0 - bh * 1.9 - 5, bx1, by0 - 5); cx.stroke();
+  cx.strokeStyle = bc; cx.lineWidth = 2; for (let u = 0; u <= 10; u++) { const q = u / 10, x = (1 - q) * (1 - q) * -10 + 2 * q * (1 - q) * (bx1 / 2) + q * q * bx1, y = (1 - q) * (1 - q) * by0 + 2 * q * (1 - q) * (by0 - bh * 1.9) + q * q * by0; cx.beginPath(); cx.moveTo(x, y - 5); cx.lineTo(x, y - 17); cx.stroke(); }
+  cx.beginPath(); cx.moveTo(-10, by0 - 17); cx.quadraticCurveTo(bx1 / 2, by0 - bh * 1.9 - 17, bx1, by0 - 17); cx.stroke(); cx.lineCap = "butt";
+  // baliqlar
+  LG.koi.forEach(k => { let tx = k.tx, ty = k.ty; if (LG.food && LG.food.t > 0) { tx = LG.food.x / W; ty = LG.food.y / H; } else if (!(k.tt > 0)) { tx = null; } if (k.tt > 0) k.tt -= dt;
+    if (tx != null) { const d = Math.atan2(ty - k.y, tx - k.x), df = Math.atan2(Math.sin(d - k.a), Math.cos(d - k.a)); k.a += df * Math.min(1, dt * 3); } else { k.a += Math.sin(t * .6 + k.p) * dt * 1.1; if (k.x < .1 || k.x > .9 || k.y < hz / H + .06 || k.y > .9) { const d = Math.atan2(.65 - k.y, .5 - k.x), df = Math.atan2(Math.sin(d - k.a), Math.cos(d - k.a)); k.a += df * dt * 2.5; } }
+    const sp = (tx != null ? .12 : .045) * k.sz; k.x += Math.cos(k.a) * sp * dt * (H / W) * 1.0; k.y += Math.sin(k.a) * sp * dt; if (tx != null && Math.hypot((tx - k.x) * W, (ty - k.y) * H) < 14) { k.tx = null; k.tt = 0; if (LG.food && Math.random() < .02) LG.rip.push({x: LG.food.x, y: LG.food.y, r: 2, a: .8}); } lgKoi(cx, k, W, H, t); });
+  if (LG.food && LG.food.t > 0) { LG.food.t -= dt; cx.fillStyle = "#E8C07A"; for (let i = 0; i < 6; i++) { cx.beginPath(); cx.arc(LG.food.x + Math.sin(i * 2 + t) * 8, LG.food.y + Math.cos(i * 3) * 4, 2, 0, 6.3); cx.fill(); } }
+  // gullar
+  const max = Math.min(g.fl, 96), dec = []; const wl = g.wilt || 0; for (let i = 0; i < 28; i++) { const j = Math.min(95, max + 1 + i * 3); dec.push({i: j, dec: true}); }
+  const items = []; for (let i = 0; i < max; i++) items.push({i}); dec.forEach(d => { if (d.i >= max) items.push(d); }); if (g.fl < 96) items.push({i: g.fl, bud: true});
+  items.map(o => Object.assign(o, lgFlowerXY(Math.min(o.i, 95)))).sort((a, b) => a.y - b.y).forEach(o => {
+    if (o.dec) { const pg = cx.createRadialGradient(o.x - 6 * o.s, o.y - 2, 2, o.x, o.y, 34 * o.s); pg.addColorStop(0, "#7ADCA0"); pg.addColorStop(1, "#27885C"); cx.globalAlpha = .9; cx.fillStyle = pg; cx.beginPath(); cx.ellipse(o.x, o.y, 30 * o.s, 9 * o.s, 0, 0, 6.3); cx.fill(); cx.globalAlpha = 1; return; }
+    if (o.bud) { lgBud(cx, o.x, o.y + Math.sin(t + o.i) * 1.2, o.s, g.rest / 10); return; }
+    let sc = 1; if (LG.pulse && (LG.pulse.i === o.i || LG.pulse.i === -1)) sc += Math.max(0, 1 - LG.pulse.t * 1.8) * .28;
+    const open = Math.max(.3, (.82 + .16 * Math.sin(t * .9 + o.i * 1.7)) - wl * .45); lgLotus(cx, o.x, o.y + Math.sin(t * 1.1 + o.i) * 1.4 * o.s, o.s * sc, open, o.i % 10 === 9, wl);
+  });
+  if (LG.pulse) { LG.pulse.t += dt; if (LG.pulse.t > 1.6) LG.pulse = null; }
+  // fasl rangi
+  const tint = ({dawn: "rgba(255,170,150,.08)", day: null, dusk: "rgba(120,50,110,.18)", night: "rgba(10,14,60,.34)"})[LG.ph]; if (tint) { cx.fillStyle = tint; cx.fillRect(0, 0, W, H); }
+  if (LG.ph === "night" || LG.ph === "dusk") for (let i = 0; i < max; i++) { const o = lgFlowerXY(i); lgGlow(cx, o.x, o.y - 24 * o.s, 44 * o.s, i % 10 === 9 ? "#FFE08A" : "#FFB3D2", LG.ph === "night" ? .4 : .22); }
+  // toʻlqinlar
+  for (let i = LG.rip.length - 1; i >= 0; i--) { const r = LG.rip[i]; r.r += 42 * dt; r.a -= .55 * dt; if (r.a <= 0) { LG.rip.splice(i, 1); continue; } if (r.r > 0) { cx.strokeStyle = `rgba(255,255,255,${r.a * .6})`; cx.lineWidth = 1.5; cx.beginPath(); cx.ellipse(r.x, r.y, r.r, r.r * .3, 0, 0, 6.3); cx.stroke(); } }
+  // kapalaklar, tulpor
+  LG.bf.forEach(b => { const x = (b.x + .09 * Math.sin(t * .55 + b.p) + .04 * Math.sin(t * 1.5 + b.p * 2)) * W, y = (b.y + .05 * Math.sin(t * .8 + b.p * 1.3) + .02 * Math.sin(t * 2.1 + b.p)) * H, f = Math.abs(Math.sin(t * 13 + b.p)), z = b.s * Math.min(W / 390, 1.3);
+    cx.save(); cx.translate(x, y); cx.rotate(Math.sin(t + b.p) * .3); cx.fillStyle = b.c; cx.globalAlpha = .92; [[-1, 1], [1, 1]].forEach(([sd]) => { cx.beginPath(); cx.ellipse(sd * 6 * z * (.3 + .7 * f), -3 * z, 6.5 * z * (.25 + .75 * f), 9 * z, sd * .35, 0, 6.3); cx.fill(); cx.beginPath(); cx.ellipse(sd * 4.5 * z * (.3 + .7 * f), 5 * z, 4 * z * (.25 + .75 * f), 6 * z, -sd * .35, 0, 6.3); cx.fill(); }); cx.fillStyle = "#3A2A3E"; cx.fillRect(-1, -8 * z, 2, 16 * z); cx.restore(); });
+  cx.globalCompositeOperation = "lighter"; LG.ff.forEach(f => { const x = (f.x + .05 * Math.sin(t * .4 + f.p) + .02 * Math.sin(t * 1.3 + f.p * 2)) * W, y = (f.y + .035 * Math.sin(t * .5 + f.p * 1.7)) * H; lgGlow(cx, x, y, 9 * f.s, "#FFF3A0", .35 + .6 * Math.max(0, Math.sin(t * 1.8 + f.p))); }); cx.globalCompositeOperation = "source-over";
+  // fonuslar
+  LG.lan.forEach(l => { l.y -= l.v * dt; if (l.y < -.12) { l.y = 1.05; l.x = .1 + Math.random() * .8; } const x = (l.x + .02 * Math.sin(t * .6 + l.p)) * W, y = l.y * H, z = (l.big ? 1.9 : 1) * Math.min(W / 390, 1.3); cx.globalCompositeOperation = "lighter"; lgGlow(cx, x, y, 34 * z, l.c, .5); cx.globalCompositeOperation = "source-over";
+    const gg = cx.createLinearGradient(x, y - 12 * z, x, y + 12 * z); gg.addColorStop(0, "#FFE9B8"); gg.addColorStop(1, l.c); cx.fillStyle = gg; cx.beginPath(); cx.roundRect ? cx.roundRect(x - 9 * z, y - 12 * z, 18 * z, 24 * z, 6 * z) : cx.rect(x - 9 * z, y - 12 * z, 18 * z, 24 * z); cx.fill(); cx.fillStyle = "rgba(120,40,40,.55)"; cx.fillRect(x - 9 * z, y - 12 * z, 18 * z, 2.4 * z); cx.fillRect(x - 9 * z, y + 9.6 * z, 18 * z, 2.4 * z); cx.strokeStyle = l.c; cx.lineWidth = 1.2; cx.beginPath(); cx.moveTo(x, y + 12 * z); cx.lineTo(x, y + 20 * z); cx.stroke(); if (l.big) { cx.fillStyle = "#7A1F3A"; cx.font = `700 ${6.5 * z}px system-ui`; cx.textAlign = "center"; cx.fillText("Dilobar", x, y + 2.5 * z); } });
+  // gul barglari
+  cx.fillStyle = "#FFB3CF"; LG.pet.forEach(p => { p.y += p.v * dt; if (p.y > 1.05) { p.y = -.05; p.x = Math.random(); } const x = (p.x + .06 * Math.sin(t * .7 + p.p)) * W, y = p.y * H; cx.save(); cx.translate(x, y); cx.rotate(t * 1.4 + p.p); cx.globalAlpha = .8; cx.beginPath(); cx.ellipse(0, 0, 4.2 * p.s, 2.1 * p.s, 0, 0, 6.3); cx.fill(); cx.restore(); }); cx.globalAlpha = 1;
+  // yomgʻir
+  if (LG.rain > 0) { LG.rain -= dt; const k = Math.min(1, LG.rain); cx.strokeStyle = `rgba(190,230,255,${.55 * k})`; cx.lineWidth = 1.4; cx.beginPath(); for (let i = 0; i < 90; i++) { const x = (i * 47.3 + t * 30) % W, y = ((t * 520 + i * 131) % (H * 1.05)); cx.moveTo(x, y); cx.lineTo(x - 3, y + 15); } cx.stroke(); if (Math.random() < .6) LG.rip.push({x: Math.random() * W, y: LG.pt + Math.random() * (LG.pb - LG.pt), r: 2, a: .7}); if (Math.random() < .5 && max) { const o = lgFlowerXY((Math.random() * max) | 0); lgBurst(o.x, o.y - 20 * o.s, 2); } }
+  // oldingi reja: majnuntol va sakura
+  const wc = ({dawn: "#7DAE72", day: "#5DBB63", dusk: "#4C7A5A", night: "#1F3D3A"})[LG.ph]; cx.lineCap = "round";
+  cx.strokeStyle = LG.ph === "night" ? "#2A1F2E" : "#6B4A3A"; cx.lineWidth = 6; cx.beginPath(); cx.moveTo(-10, H * .02); cx.quadraticCurveTo(W * .2, H * .0, W * .42, H * .035); cx.stroke();
+  cx.lineWidth = 1.5; for (let i = 0; i < 13; i++) { const q = i / 12, sx0 = -4 + q * W * .42, sy0 = H * (.017 + .02 * Math.sin(q * 3)) + 4, L = H * (.12 + .08 * Math.abs(Math.sin(i * 2.7))), sw = Math.sin(t * .9 + i * .7) * 9; cx.strokeStyle = wc; cx.beginPath(); cx.moveTo(sx0, sy0); for (let j = 1; j <= 9; j++) { const u = j / 9; cx.lineTo(sx0 + sw * u * u + Math.sin(i + u * 3) * 3 * u, sy0 + L * u); } cx.stroke(); cx.fillStyle = wc; for (let j = 2; j <= 9; j += 2) { const u = j / 9; cx.beginPath(); cx.ellipse(sx0 + sw * u * u + Math.sin(i + u * 3) * 3 * u + 2, sy0 + L * u, 3.2, 1.5, .5, 0, 6.3); cx.fill(); } }
+  cx.strokeStyle = LG.ph === "night" ? "#2A1F2E" : "#5E4034"; cx.lineWidth = 5; cx.beginPath(); cx.moveTo(W + 10, H * .05); cx.quadraticCurveTo(W * .82, H * .02, W * .6, H * .1); cx.stroke();
+  for (let i = 0; i < 14; i++) { const q = i / 13, bx = W + 10 - (W * .4) * q, byy = H * .05 - (H * .03) * Math.sin(q * 3) + (H * .05) * q * q + Math.sin(t * .8 + i) * 2; cx.fillStyle = LG.ph === "night" ? "#B85C86" : i % 3 ? "#FFB3CF" : "#FF8FB8"; for (let p = 0; p < 5; p++) { const a = p * 1.2566 + i; cx.beginPath(); cx.arc(bx + Math.cos(a) * 5, byy + Math.sin(a) * 5, 3.4, 0, 6.3); cx.fill(); } cx.fillStyle = "#FFE9A8"; cx.beginPath(); cx.arc(bx, byy, 1.6, 0, 6.3); cx.fill(); }
+  cx.strokeStyle = wc; cx.lineWidth = 2.4; for (let i = 0; i < 9; i++) { const x = i < 5 ? 6 + i * 11 : W - 6 - (i - 5) * 11, h2 = H * (.12 + .05 * Math.abs(Math.sin(i * 3.3))), sw = Math.sin(t * 1.2 + i) * 6; cx.beginPath(); cx.moveTo(x, H + 4); cx.quadraticCurveTo(x + sw * .5, H - h2 * .5, x + sw + (i < 5 ? 8 : -8), H - h2); cx.stroke(); if (i % 3 === 0) { cx.fillStyle = "#7A4A2A"; cx.beginPath(); cx.ellipse(x + sw + (i < 5 ? 8 : -8), H - h2 - 7, 3, 8, 0, 0, 6.3); cx.fill(); } } cx.lineCap = "butt";
+  // uchqunlar
+  cx.globalCompositeOperation = "lighter"; for (let i = LG.dew.length - 1; i >= 0; i--) { const d = LG.dew[i]; d.l -= dt * .9; if (d.l <= 0) { LG.dew.splice(i, 1); continue; } d.vy += 220 * dt; d.x += d.vx * dt; d.y += d.vy * dt; cx.globalAlpha = Math.min(1, d.l * 1.4); cx.fillStyle = d.c; cx.beginPath(); cx.arc(d.x, d.y, d.r, 0, 6.3); cx.fill(); } cx.globalAlpha = 1; cx.globalCompositeOperation = "source-over";
+  const vg = cx.createRadialGradient(W / 2, H * .55, Math.min(W, H) * .3, W / 2, H * .55, Math.max(W, H) * .8); vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,20,.35)"); cx.fillStyle = vg; cx.fillRect(0, 0, W, H);
+}
+
+/* ===== 🧮 MATEMATIKA KURSI (hazil, faqat Dilobar/egasi uchun) ===== */
+const MQ_PRAISE = ["Barakalla! Hisobchi ham sizdan o'rgansa bo'ladi 🧮", "To'g'ri! Sonlar sizdan qo'rqa boshladi 😎", "Ofarin! Bu yerda matematika emas, sehr 🪄", "Ajoyib! Kalkulyator ishsiz qoldi 🎉"];
+const MQ_TEASE = ["Yo'q-yo'q 😅 Sonlar sizni kutib turibdi, yana bir urinib ko'ring!", "Deyarli! (aslida yo'q 🙈) Yana bir marta?", "Hmm... Azizbek buni eshitsa kuladi 😂 Qayta urinib ko'ring!", "Sonlar xafa bo'ldi 🥲 Lekin ular kechirimli, yana urining!"];
+let MQ = null;
+function mqAd(){
+  if (!dqFor()) return "";
+  return `<button class="mq-ad" data-mq="open" aria-label="Matematika kursi"><span class="mq-bg" aria-hidden="true">${["+","−","×","÷","=","7","3","9","5","%"].map((c, i) => `<i style="--x:${(i * 37) % 100}%;--d:${(i % 5) * .7}s;--s:${14 + (i % 4) * 6}px">${c}</i>`).join("")}</span>
+    <span class="mq-tag">🔥 YANGI KURS · FAQAT SIZ UCHUN</span>
+    <b class="mq-t">Boshlang'ich matematika<small>(ko'paytirish jadvali bilan 😈)</small></b>
+    <span class="mq-s">Sonlarni yomon ko'radiganlar uchun maxsus ishlab chiqilgan!</span>
+    <span class="mq-r"><em>★★★★★</em> 1 ta o'quvchi · <s>199 000</s> <b>BEPUL</b></span>
+    <span class="mq-go">Batafsil ›</span></button>`;
+}
+function mqOpen(){
+  if ($("#mqz")) return; MQ = {step:"info", q:0, ok:0, run:0};
+  const v = document.createElement("div"); v.id = "mqz"; document.body.appendChild(v); document.documentElement.classList.add("lg-on"); mqRender();
+}
+function mqClose(){ const v = $("#mqz"); if (v) v.remove(); document.documentElement.classList.remove("lg-on"); MQ = null; }
+function mqQs(){ const r = frng(fhash(isoDay(Date.now()) + "mq")), o = []; while (o.length < 5) { const a = 2 + Math.floor(r() * 8), b = 2 + Math.floor(r() * 8); if (!o.some(q => q.a === a && q.b === b)) { const c = a * b, w = new Set([c]); while (w.size < 4) w.add(c + [-10, -2, -1, 1, 2, 10, a, -a, b][Math.floor(r() * 9)]); o.push({a, b, c, opts: [...w].sort(() => r() - .5)}); } } return o; }
+function mqRender(){
+  const v = $("#mqz"); if (!v || !MQ) return; const x = `<button class="mq-x" data-mq="close" aria-label="Yopish">✕</button>`;
+  if (MQ.step === "info") v.innerHTML = `${x}<div class="mq-sh"><div class="mq-hd">🧮<h2>Boshlang'ich matematika</h2><p>Dilobar 老师 uchun maxsus kurs</p></div>
+    <div class="mq-pl">${[["1-dars", "Sonlar sizga dushman emas", "tanishuv, choy va dilga yaqin bo'lish"], ["2-dars", "2 × 2 = ? (juda qiyin)", "bu yerda hamma yig'laydi"], ["3-dars", "Ko'paytirish jadvali", "9 × 9 ga qadar, nafas rostlab"], ["4-dars", "Qo'shish va ayirish", "do'konda sizni aldamasliklari uchun"], ["Bonus", "Kasrlar: pitsani teng bo'lish", "faqat pitsa bilan o'qitiladi 🍕"]].map(r => `<div><b>${r[0]}</b><span><strong>${r[1]}</strong><small>${r[2]}</small></span></div>`).join("")}</div>
+    <p class="mq-note">📌 O'qituvchi: Azizbek. Natija: kafolatlanmaydi, lekin kulgi kafolatlanadi.</p>
+    <button class="mq-b yes" data-mq="start">Yozilaman! 🚀</button><button class="mq-b no" data-mq="no" style="transform:translate(${MQ.run * 6}px,0)">Yo'q, rahmat</button></div>`;
+  else if (MQ.step === "quiz") { const q = MQ.qs[MQ.q]; v.innerHTML = `${x}<div class="mq-sh"><div class="mq-pr"><i style="width:${MQ.q / MQ.qs.length * 100}%"></i></div><p class="mq-qn">Savol ${MQ.q + 1} / ${MQ.qs.length}</p><div class="mq-q">${q.a} × ${q.b} = ?</div><div class="mq-o">${q.opts.map(o => `<button data-mqa="${o}">${o}</button>`).join("")}</div><p class="mq-fb" id="mqFb">${MQ.fb || "Hozir sonlar bilan oshna bo'lamiz 😉"}</p></div>`; }
+  else v.innerHTML = `${x}<div class="mq-sh mq-end"><div class="mq-cert"><small>SERTIFIKAT</small><b>Dilobar 老师</b><p>Boshlang'ich matematika kursini tugatdi</p><strong>${MQ.ok} / ${MQ.qs.length}</strong><em>${MQ.ok >= 4 ? "Matematika dahosi 🧠" : MQ.ok >= 2 ? "Sonlar bilan yarashdi 🤝" : "Sonlar bilan hali janjal… lekin ular sizni sevadi 💗"}</em><span>— Azizbek, bosh o'qituvchi (va yagona)</span></div>
+    <button class="mq-b yes" data-mq="again">Yana urinib ko'raman</button><button class="mq-b no" data-mq="close">Yopish</button></div>`;
+}
+function mqFab(){ if (!dqFor() || $("#mqFab")) return; const b = document.createElement("button"); b.id = "mqFab"; b.className = "mq-fab"; b.setAttribute("aria-label", "Matematika kursi"); b.innerHTML = `🧮<em>1</em>`; b.addEventListener("click", () => { hap("tap"); mqOpen(); }); document.body.appendChild(b); }
+if (dqFor()) setTimeout(mqFab, 1200);
+const MQ_NOTE = ["Matematika kursiga yozilish ochiq! Joylar cheklangan (1 ta) 🧮", "Sonlar sizni sog'indi 🥺 Kursga qaytasizmi?", "Eslatma: bugun 7 × 8 = ? dars bor 😈", "Azizbek: «Darsga kechikmang!» 📐", "Yangi: kasrlar bo'limi, pitsa bilan 🍕"];
+function mqNote(){
+  if (!dqFor() || $("#mqNote") || $("#mqz")) return; const n = document.createElement("button"); n.id = "mqNote";
+  n.innerHTML = `<span class="mqn-i">🧮</span><span class="mqn-t"><small>Matematika kursi · hozir</small><b>${MQ_NOTE[Math.floor(Math.random() * MQ_NOTE.length)]}</b></span><i class="mqn-x" data-mqnx="1">✕</i>`;
+  n.addEventListener("click", e => { if (e.target.closest("[data-mqnx]")) { n.remove(); return; } n.remove(); hap("tap"); mqOpen(); });
+  document.body.appendChild(n); try { bdSfx("ding"); } catch (_) {} hap("ok"); setTimeout(() => n.classList.add("on"), 30); setTimeout(() => { n.classList.remove("on"); setTimeout(() => n.remove(), 500); }, 9000);
+}
+if (dqFor()) { setTimeout(mqNote, 4500); setInterval(() => { if (!document.hidden) mqNote(); }, 7 * 60 * 1000); }
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-mq],[data-mqa]"); if (!b) return; e.stopPropagation(); const k = b.dataset.mq;
+  if (b.dataset.mqa != null) { if (!MQ || MQ.fb === "…") return; const q = MQ.qs[MQ.q], ok = +b.dataset.mqa === q.c;
+    if (ok) { MQ.ok++; hap("ok"); fConf(50); } else { hap("bad"); }
+    b.classList.add(ok ? "good" : "bad"); const fb = $("#mqFb"); if (fb) fb.textContent = ok ? MQ_PRAISE[fday() % MQ_PRAISE.length] : `${q.a} × ${q.b} = ${q.c}. ${MQ_TEASE[(MQ.q + fday()) % MQ_TEASE.length]}`; MQ.fb = "…";
+    setTimeout(() => { if (!MQ) return; MQ.fb = ""; MQ.q++; if (MQ.q >= MQ.qs.length) { MQ.step = "end"; fConf(120); } mqRender(); }, ok ? 1100 : 2300); return; }
+  hap("tap");
+  if (k === "open") mqOpen(); else if (k === "close") mqClose(); else if (k === "start") { MQ.qs = mqQs(); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; mqRender(); }
+  else if (k === "again") { MQ.qs = mqQs().reverse(); MQ.q = 0; MQ.ok = 0; MQ.step = "quiz"; MQ.fb = ""; mqRender(); }
+  else if (k === "no") { MQ.run++; const nb = $("#mqz .mq-b.no"); if (MQ.run >= 4) { toast("Boldi, boldi, kulgim keldi 😄 Majburlamayman… lekin baribir yozilasiz!"); MQ.run = 0; } else if (nb) { nb.textContent = ["Yo'q, rahmat", "Aniq yo'qmi? 🥺", "Ikkilanyapsiz-ku 😏", "Qochma-ya 😂"][MQ.run % 4]; nb.style.transform = `translate(${(MQ.run % 2 ? 1 : -1) * 70}px,0)`; } }
+}, true);
+
 /* ---------- kunlik sovg'a ---------- */
 const giftToday = () => S.fun.gift.d === isoDay(Date.now());
 function giftRoll(){
@@ -9590,8 +9962,10 @@ function giftRoll(){
   const w = h5.length ? h5[fhash(isoDay(Date.now())) % h5.length] : WORDS[0];
   return {k:"w", id: w.id, n: base + 5};
 }
-function giftOpenNow(){
-  if (giftToday()) return; const r = giftRoll(), F = S.fun;
+function giftOpenNow(pick){
+  if (giftToday()) return; let r = giftRoll(), F = S.fun;
+  if (pick != null) { const q = frng(fhash(isoDay(Date.now()) + ":b" + pick + ":" + ((tgUser() || {}).id || 0)))(); /* 3 quti — har xil baxt */
+    if (pick === 1 && q < .5) r = {k:"xp", n: 45 + Math.round(q * 60)}; else if (pick === 2 && q < .35) r = {k:"xp", n: 60 + Math.round(q * 80), big:1}; }
   F.gift = {d: isoDay(Date.now()), n: (F.gift.n || 0) + 1, r}; xpAdd(r.n, "h5"); save();
 }
 function giftReward(r){
@@ -9723,17 +10097,17 @@ function fhGift(){
   const gt = giftToday(), r = S.fun.gift.r;
   return `<section class="gf-stage${gt ? " opened" : ""}" id="gfStage">
       <div class="gf-rays" aria-hidden="true"></div><div class="gf-spk" aria-hidden="true">${Array.from({length: 12}, (_, i) => `<i style="--a:${i * 30}deg;--d:${(i % 4) * .15}s"></i>`).join("")}</div>
-      ${gt ? "" : `<button class="gf-btn" data-gopen="1" aria-label="Sovgʻani ochish">${GIFT_SVG}</button><p class="gf-tap">Qutini bos! 🎁</p>`}
+      ${gt ? "" : `<div class="gf-three">${[0,1,2].map(i => `<button class="gf-btn" data-gopen="${i}" style="--bi:${i}" aria-label="${i+1}-quti">${GIFT_SVG}<em>${["🍀","⭐","🪷"][i]}</em></button>`).join("")}</div><p class="gf-tap">Bitta qutini tanla — har birida boshqa sovgʻa! 🎁</p>`}
       <div class="gf-card"${gt ? "" : " hidden"}>${gt ? giftReward(r) : ""}</div>
     </section>
     <div class="gf-info"><b>🎁 Sovgʻalar: ${S.fun.gift.n || 0}</b><span>${gt ? `Ertangi sovgʻagacha: ${untilMidnight()}` : "Har kuni bitta sovgʻa — har kuni boshqacha!"}</span></div>
     <div class="gf-kinds"><span>✨ Bonus XP</span><span>📜 成语 hikoya</span><span>🀄 Soʻz-sovgʻa</span><span>🏮 Kun hikmati</span></div>`;
 }
-function giftAnim(btn){
+function giftAnim(btn, pick){
   const st = $("#gfStage"); if (!st || st.classList.contains("shaking")) return;
-  st.classList.add("shaking"); fSnd("drum"); hap("tap");
+  st.querySelectorAll(".gf-btn").forEach(x => { if (x !== btn) x.classList.add("gf-out"); }); st.classList.add("shaking"); fSnd("drum"); hap("tap");
   setTimeout(() => {
-    giftOpenNow(); st.classList.remove("shaking"); st.classList.add("opening"); fSnd("pop"); fBurst(btn); fConf(90);
+    giftOpenNow(pick); st.classList.remove("shaking"); st.classList.add("opening"); fSnd("pop"); fBurst(btn); fConf(90);
     setTimeout(() => { fSnd("open"); st.classList.add("opened"); const c = st.querySelector(".gf-card"); c.innerHTML = giftReward(S.fun.gift.r); c.hidden = false; const tp = st.querySelector(".gf-tap"); if (tp) tp.remove(); hap("ok"); funBadgeCheck(); const inf = document.querySelector(".gf-info"); if (inf) inf.innerHTML = `<b>🎁 Sovgʻalar: ${S.fun.gift.n}</b><span>Ertangi sovgʻagacha: ${untilMidnight()}</span>`; }, 650);
   }, 1350);
 }
@@ -9832,9 +10206,10 @@ function funWire(){
     const g = s => e.target.closest(s); let b;
     if (g("[data-dict]") || g("[data-say]")) return;
     if (g("[data-fback]")) { funBack(); return; }
-    if ((b = g("[data-gopen]"))) { giftAnim(b); return; }
+    if ((b = g("[data-gopen]"))) { giftAnim(b, +b.dataset.gopen); return; }
     if ((b = g("[data-fgf]"))) { const i = +b.dataset.fgf; FN.gf = i < 0 ? null : i; renderFun(); hap("tap"); return; }
     if ((b = g("[data-gf]")) && FN.v === "garden") { FN.gf = +b.dataset.gf; hap("tap"); renderFun(); const sh = document.querySelector(".gd-sheet"); if (sh) sh.scrollIntoView({behavior:"smooth", block:"nearest"}); return; }
+    if ((b = g("[data-fgo=garden]")) && FN.v !== "garden") { hap("ok"); lgOpen(); return; }
     if ((b = g("[data-fgo]"))) { const v = b.dataset.fgo; if ((v === "cyq" || v === "rdq") && FN.v === v) return; funGo(v, {i: b.dataset.i != null ? +b.dataset.i : FN.i}); return; }
     if ((b = g("[data-fswap]"))) { FN.i = +b.dataset.fswap; renderFun(true); return; }
     if ((b = g("[data-fqa]"))) { const k = FN.qi; if (FN.qa[k] != null) return; const j = +b.dataset.fqa, ok = !!FN.q[k].o[j].ok; FN.qa[k] = ok; FN.qp = j; hap(ok ? "ok" : "bad"); renderFun(); return; }
