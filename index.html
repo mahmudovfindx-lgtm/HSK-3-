@@ -4611,6 +4611,7 @@ html.lg-on{overflow:hidden}
 .mq-o{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mq-o button{padding:18px;border-radius:18px;border:0;background:#fff;font-size:24px;font-weight:800;color:#3b2412;box-shadow:0 4px 12px rgba(180,100,30,.18)}
 .mq-o button.good{background:#51CF66;color:#fff}.mq-o button.bad{background:#FF6B6B;color:#fff;animation:mqSh .4s}
 @keyframes mqSh{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.im-sh{font-size:11.5px;opacity:.75;text-align:center;margin:2px 8px 8px;line-height:1.35}
 .mq-fb{text-align:center;min-height:44px;margin-top:18px;font-weight:700;font-size:14px}
 .mq-cert{text-align:center;padding:26px 18px;border-radius:22px;background:#fff;border:3px double #F7A23B;box-shadow:0 10px 28px rgba(180,100,30,.2)}
 .mq-cert small{letter-spacing:.2em;color:#E8590C;font-weight:800}.mq-cert b{display:block;font-size:26px;margin:8px 0}.mq-cert strong{display:block;font-size:44px;color:#E8590C;margin:10px 0 4px}.mq-cert em{display:block;font-style:normal;font-weight:700}.mq-cert span{display:block;margin-top:14px;font-size:12px;color:#8a5a2b}
@@ -4752,6 +4753,46 @@ html.lg-on #msc,html.dqi-on #msc,html.fun-on #msc{display:none}
 .mqa.lk{filter:grayscale(.55) brightness(.88)}.mqa.lk .mqa-big{animation:mqaLk 2.2s ease-in-out infinite}
 @keyframes mqaLk{0%,100%{transform:rotate(0)}10%{transform:rotate(-12deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-6deg)}40%{transform:rotate(0)}}
 .shk{animation:shk .45s}@keyframes shk{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.lg-dw{margin-left:auto;padding:7px 12px;border-radius:99px;background:rgba(20,16,50,.5);border:1px solid rgba(160,220,255,.5);color:#cdeeff;font-size:13px;font-weight:800;pointer-events:none;backdrop-filter:blur(8px)}
+#lgz .lg-bot{grid-template-columns:repeat(5,1fr);gap:6px}#lgz .lg-bot b{font-size:19px}#lgz .lg-bot span{font-size:11px}#lgz .lg-bot em{font-size:9px}
+.lgs-g{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.lgs-i{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:9px 11px;border-radius:14px;border:1px solid #f0d3e3;background:linear-gradient(180deg,#fff,#fff3f9);text-align:left;color:#3A1B33}
+.lgs-i b{font-size:26px}.lgs-i span{font-size:13px;font-weight:800}.lgs-i small{font-size:10.5px;color:#8A5A78}.lgs-i em{font-style:normal;font-size:12px;font-weight:800;color:#0b7ab5;margin-top:3px}.lgs-i.own{opacity:.6}.lgs-i.own em{color:#2f9e44}
+.mqa.s{--bg:linear-gradient(135deg,#3B0B6E,#8E2DE2 45%,#FFB300);--sh:rgba(150,60,220,.5)}.mqa.s .mq-r b{color:#7b2cbf}
+#slz{position:fixed;inset:0;z-index:445;overflow:auto;background:radial-gradient(circle at 50% 0%,#5B1B9C,#1B0838 70%);color:#fff;padding:calc(env(safe-area-inset-top,0px) + 14px) 14px 30px;animation:lgIn .4s ease both}
+#slz .sl-x{position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 12px);width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.35);color:#fff;font-size:16px;z-index:3}
+.sl-ttl{display:flex;align-items:center;gap:10px;margin:6px 50px 12px 0}.sl-ttl span{font-size:30px}.sl-ttl b{font-size:20px}.sl-ttl em{margin-left:auto;font-style:normal;padding:5px 12px;border-radius:99px;background:rgba(255,255,255,.14);font-weight:800}
+.sl-m{position:relative;padding:14px 12px;border-radius:24px;background:linear-gradient(180deg,#FFC93C,#E8590C 60%,#B02A12);box-shadow:0 12px 36px rgba(0,0,0,.5),inset 0 2px 0 rgba(255,255,255,.5)}
+.sl-jp{text-align:center;font-weight:900;font-size:14px;padding:7px;border-radius:12px;background:#3a0a0a;color:#FFE066;letter-spacing:.04em;animation:slBlink 1.4s steps(2) infinite}.sl-jp b{display:block;font-size:11px;font-weight:700;color:#fff}
+@keyframes slBlink{50%{background:#5a1010}}
+.sl-bulbs{display:flex;justify-content:space-between;padding:4px 6px}.sl-bulbs i{width:8px;height:8px;border-radius:50%;background:#fff6a8;box-shadow:0 0 8px #fff35a;animation:slB 1s steps(2) calc(var(--i)*.07s) infinite}@keyframes slB{50%{background:#a8741a;box-shadow:none}}
+.sl-reels{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0;padding:8px;border-radius:16px;background:#2a0a3d}
+.sl-reel{height:228px;overflow:hidden;border-radius:12px;background:linear-gradient(180deg,#bdb4d0,#fff 25%,#fff 75%,#bdb4d0);box-shadow:inset 0 6px 12px rgba(0,0,0,.4),inset 0 -6px 12px rgba(0,0,0,.4)}
+.sl-strip span{display:grid;place-items:center;height:76px;font-size:46px}
+.sl-line{position:absolute;left:4px;right:4px;top:50%;height:3px;margin-top:-1px;background:#ff3b3b;opacity:.7;box-shadow:0 0 8px #f00;pointer-events:none}
+.sl-go{display:block;width:100%;margin:14px 0;padding:16px;border:0;border-radius:18px;font-size:19px;font-weight:900;color:#fff;background:linear-gradient(180deg,#ff5a5a,#c92a2a);box-shadow:0 8px 0 #7a1414,0 14px 26px rgba(0,0,0,.4);animation:slPulse 1.6s ease-in-out infinite}
+.sl-go.off{animation:none;background:#555;box-shadow:0 5px 0 #333;font-size:14px}.sl-go:active{transform:translateY(4px)}@keyframes slPulse{50%{transform:scale(1.03)}}
+.sl-hint{font-size:13px;line-height:1.45;opacity:.9;text-align:center}
+.sl-q{display:grid;gap:8px;margin:6px 0}.sl-c{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}.sl-c span{font-size:28px}.sl-c b{flex:1;font-size:13.5px}.sl-c em{font-style:normal;font-weight:800;font-size:12px;opacity:.9}.sl-c.ok{background:rgba(81,207,102,.25);border-color:#51CF66}
+.sl-prog{position:relative;height:22px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden;margin:10px 0}.sl-prog i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#FFB300,#FF5C8A);transition:width .6s}.sl-prog span{position:relative;display:block;text-align:center;font-size:12px;font-weight:800;line-height:22px}
+.sl-claim{display:block;width:100%;padding:15px;border-radius:16px;border:0;font-size:16px;font-weight:900;background:rgba(255,255,255,.12);color:#cbb8e8}.sl-claim.on{background:linear-gradient(90deg,#FFB300,#FF5C8A);color:#fff;box-shadow:0 0 28px #ff9a3c;animation:slPulse 1s ease-in-out infinite}
+.sl-win{position:fixed;inset:0;z-index:5;display:grid;place-items:center;background:rgba(10,0,30,.85);animation:lgIn .4s both}.sl-wb{text-align:center;padding:30px 24px}.sl-wb small{font-size:22px;font-weight:900;letter-spacing:.1em;color:#FFE066;display:block;animation:slBlink 1s steps(2) infinite}
+.sl-wb b{display:block;font-size:64px;font-weight:900;margin:8px 0;background:linear-gradient(180deg,#FFF4A8,#FFB300 55%,#FF5C8A);-webkit-background-clip:text;background-clip:text;color:transparent;animation:mqZG 1.3s cubic-bezier(.2,1.4,.4,1) both}.sl-wb p{font-size:15px;font-weight:700}.sl-wb button{margin-top:16px;padding:13px 30px;border:0;border-radius:99px;font-size:16px;font-weight:900;background:#fff;color:#7b2cbf}
+
+/* 🌿 TINCH REJIM — HSK 4/5 o'quv bo'limida bezaklar yo'q, ko'zga yengil (2026-12-12) */
+:root.calm .wn-bg,:root.calm .wn-sl,:root.calm .wn-gar,:root.calm .wn-ice,:root.calm .mq-fab,:root.calm #mqNote,:root.calm #msc,:root.calm .tap-sp,:root.calm .bd-fx,:root.calm .bd-bal,:root.calm .wn-au,:root.calm .dq-queen,:root.calm .bd-run,:root.calm .wn-snow{display:none !important}
+:root.calm.bk{--bk-paper:#FAF8F4}
+:root.neon.calm.bk:not(.zq):not(.zz) body{background:var(--bk-paper) !important}
+:root.neon.calm.bk:not(.zq):not(.zz) .wrap{background:transparent !important}
+:root.neon.calm.bk:not(.zq):not(.zz) .dhd{background:var(--bk-g) !important;box-shadow:none !important}
+:root.neon.calm.bk:not(.zq):not(.zz) .b5hd{background:#fff !important;box-shadow:0 1px 0 rgba(0,0,0,.06) !important}
+:root.neon.calm.bk:not(.zq):not(.zz) .b5sec span{font-size:15px !important;padding:5px 12px 4px !important;border-radius:8px !important;box-shadow:none !important;letter-spacing:.02em}
+:root.neon.calm.bk:not(.zq):not(.zz) .b5tabs button[aria-selected="true"]{box-shadow:none !important}
+:root.calm .b5txt li,:root.calm .b5dl,:root.calm .b5g{line-height:1.6}
+
+:root.calm:not(.den) #v-home .en:not(.b5bub .en){display:none !important}
+.den{margin-left:auto;margin-right:8px;border:1.5px solid var(--bk-g,#D6336C);color:var(--bk-g,#D6336C);background:transparent;border-radius:9px;padding:3px 9px;font:800 12px Inter,system-ui,sans-serif}
+.den[aria-pressed="true"]{background:var(--bk-g,#D6336C);color:#fff}
 </style>
 </head>
 <body>
@@ -5223,6 +5264,8 @@ const FX = (() => {
     const cy0 = o.y != null ? o.y : H * .3, cols = o.cols || COLS;
     pts.forEach(p => P.push({k:"t", x:R(0, W), y:H + R(10, 220), tx:p[0], ty:p[1] - oh / 2 + cy0, f:-R(0, 25), hold:o.hold || 150, a:1, s:Math.max(2.2, stp * .7), c:cols[Math.min(cols.length - 1, p[0] / ow * cols.length | 0)]}));
   }
+  const _q = () => document.documentElement.classList.contains("calm");
+  const _b = burst, _r = rocket, _c = confetti; burst = (...a) => { if (!_q()) _b(...a); }; rocket = (...a) => { if (!_q()) _r(...a); }; confetti = (...a) => { if (!_q()) _c(...a); };
   return {burst, rocket, confetti, rain, text, get busy(){ return P.length; }, clear(){ P.length = 0; }};
 })();
 /* ovoz: fayl kerak emas, WebAudio bilan nozik qo'ng'iroqcha */
@@ -5770,7 +5813,6 @@ function bdInit(){
     ["#v-home", "#v-more"].forEach(q => { const el = $(q); if (el) bdObs.observe(el, {childList: true}); });
   }
   if (isBday()){
-    setTimeout(bdSplash, 400);
     if (!bdCakeT){ bdCakeT = setInterval(bdSpawnCake, 7000); }
     // kirishda kichik tabrik (sahna yopiq bo'lsa)
     setTimeout(() => { if (!document.querySelector(".bd-sp")) bdToast(bdNextWish()); }, 2500);
@@ -5779,10 +5821,9 @@ function bdInit(){
 setInterval(() => { const was = document.documentElement.classList.contains("bday"); if (was !== isBday()) bdInit(); }, 30000);
 
 setTimeout(bdInit, 60);
-setTimeout(() => { try { dilIntro(); } catch (_) {} }, 250);
-setTimeout(() => { try { wnIntro(); } catch (_) {} }, 260);
+// 2026-12-14: introlar va kirishdagi reklamalar olib tashlandi (egasi so'radi) — faqat Dilobarga oddiy salom
+setTimeout(() => { try { if (dqFor() && !sessionStorage.getItem("hiD")) { sessionStorage.setItem("hiD", "1"); toast("你好, Dilobar 🪷"); } } catch (_) {} }, 600);
 (function wnNYWait(k){ setTimeout(() => { try { if (document.querySelector(".dqi,.wni,.dqo")) { if (k < 8) wnNYWait(k + 1); return; } wnNYShow(); } catch (_) {} }, k ? 3000 : 5500); })(0);
-setTimeout(() => { try { if (!document.querySelector(".dqi")) dqDaily(); } catch (_) {} }, 1600);
 // maxfiy eshik: logoni 5 marta tez bosish
 (() => { let n = 0, t = 0; document.addEventListener("click", e => { if (!e.target.closest("#logo") || !dqFor()) return; const now = Date.now(); n = now - t < 900 ? n + 1 : 1; t = now; if (n >= 5) { n = 0; dqSecret(); } else hap("tap"); }); })();
 
@@ -5826,6 +5867,8 @@ function renderChips(){
   $("#books").classList.toggle("dbooks", isStu());
   document.documentElement.classList.toggle("h4", P.book==="hsk4");
   document.documentElement.classList.toggle("dilobar", isStu());
+  document.documentElement.classList.toggle("calm", isStu());
+  document.documentElement.classList.toggle("den", P.dEn === true);
   if (typeof bkTheme === "function") bkTheme();
   if (P.book==="hsk5") setTimeout(() => xatPop(), 700); if (typeof xatBanner === "function") xatBanner();
   ["lv1","lv2","lv3"].forEach(c => document.documentElement.classList.toggle(c, !isStu() && "lv"+bk(P.book).lv===c));
@@ -7059,7 +7102,6 @@ function renderDil(){
         <div class="dg-tx"><b>${f>=1 ? "Bugungi maqsad bajarildi" : "Bugungi maqsad"}</b><span>${f>=1 ? "Zoʻr natija!" : `Yana ${goal-done} ta javob`} · ${h5streak()} kun ketma-ket</span>
         <div class="dg-pick">${[10,30,50,100].map(n => `<button data-dgoal="${n}" aria-pressed="${goal===n}">${n}</button>`).join("")}</div></div></section>
       ${h4 ? h4Lessons() : ""}
-      ${funCard()}
       <div class="lgroup">
         ${cur ? lrow("", "play", "#D6336C", "Davom ettirish", `${DMODES[cur.mode]} · ${h5setName(cur.set)} · ${curProg(cur)}`, "", 'data-d="resume"') : ""}
         ${lrow("", "review", "#7048E8", "Kartochkalar", `${h5setName(set)} · ${ws.length} soʻz`, "", 'data-dm="fc"')}
@@ -7167,7 +7209,7 @@ function rB5(v){
   const U = B5.u.find(u => u[0]===L.u) || [L.u,"","",""], p = b5pct(L.n);
   const ws = TBW.filter(w => w.L===BOFF+L.n), kc = kcount(ws), known = kc[3] + kc[2];
   const cnt = {w:ws.length, txt:L.txt.length, dlg:(L.dlg||[]).length, gr:L.gr.length, cmp:L.cmp?L.cmp.q.length:0, ext:L.ext?L.ext.w.length:0, q:p!=null?p+"%":""};
-  const head = `<div class="mtop"><button class="mx" data-d="close" aria-label="Yopish">✕</button><div class="mt"><b>${stuTitle()} · Darslik</b><span>${U[0]}-boʻlim · ${esc(U[2])}</span></div><span class="mc">${L.n} / ${B5.L.length}</span></div>
+  const head = `<div class="mtop"><button class="mx" data-d="close" aria-label="Yopish">✕</button><div class="mt"><b>${stuTitle()} · Darslik</b><span>${U[0]}-boʻlim · ${esc(U[2])}</span></div><button class="den" data-den="1" aria-pressed="${P.dEn === true}" aria-label="Inglizcha tarjima">EN</button><span class="mc">${L.n} / ${B5.L.length}</span></div>
   <section class="b5hd">
     <div class="b5hd-n"><small>第</small><b>${L.n}</b><small>课</small></div>
     <div class="b5hd-t"><div class="b5z" lang="zh">${esc(L.zh)}</div><div class="b5py">${esc(L.py)}</div><div class="b5tr">${esc(L.uz)}</div><div class="b5tr en">${esc(L.en)}</div></div>
@@ -7594,6 +7636,7 @@ $("#v-home").addEventListener("click", e => {
   const mt = t.closest("[data-mt]"); if (mt) { matchTap(+mt.dataset.mt); return; }
   const b5 = t.closest("[data-b5]"); if (b5) { b5open(b5.dataset.b5); return; }
   const b5t = t.closest("[data-b5t]"); if (b5t && DS && DS.mode==="b5") { DS.tab = b5t.dataset.b5t; hap("tap"); renderDil(); const tb = $(".b5tabs"); if (tb && tb.getBoundingClientRect().top < 0) tb.scrollIntoView(); return; }
+  if (t.closest("[data-den]")) { P.dEn = P.dEn !== true; document.documentElement.classList.toggle("den", P.dEn); save(); const y = window.scrollY; renderDil(); window.scrollTo({top:y}); return; }
   const b5o = t.closest("[data-b5o]"); if (b5o) { const o = b5o.dataset.b5o; if (o==="py") P.b5py = P.b5py === false; else P.b5tr = o; save(); const y = window.scrollY; renderDil(); window.scrollTo({top:y}); return; }
   const b5m = t.closest("[data-b5m]"); if (b5m && DS && DS.mode==="b5") { const n = DS.n; S.h5.set = "t" + n; h5start(b5m.dataset.b5m); if (DS && DS.mode !== "b5") { DS.back = n; h5save(); } return; }
   const b5c = t.closest("[data-b5c]"); if (b5c && DS && DS.mode==="b5") { const L = b5L(DS.n), i = +b5c.dataset.b5c, q = L.cmp.q[i]; DS.cq = DS.cq || {}; if (DS.cq[i]) return; DS.cq[i] = b5c.dataset.v; const ok = b5c.dataset.v === q[1]; hap(ok?"ok":"bad"); h5log("b5", ok); if (ok) xpAdd(xpGain("b5", 1), "h5"); const y = window.scrollY; renderDil(); window.scrollTo({top:y}); return; }
@@ -9659,13 +9702,15 @@ $("#v-mock").addEventListener("click", e => {
 /* ================= O'YIN MARKAZI (莲花): lotus bog'i, kunlik sovg'a, nishonlar, 成语, hikoyalar, HSK 5 mock, duel =================
    Holat: S.fun (body/mergeIn → funMerge). Ekran: #fun (to'liq oyna, z 290 — lug'at undan yuqorida). Ochish: data-fun="hub|garden|…". */
 const FUN = (typeof D !== "undefined" && D.fun) || {cy:[], rd:[]};
-function funDef(){ return {kr:{d:"", s:0, b:0, t:{}}, g:{seen:0, wd:"", lk:0}, gift:{d:"", n:0, r:null}, bd:{}, cy:{}, rd:{}, du:{}, fl:{}, ng:"", ch:{}, kl:"", wn:{a:{}, ib:0, ny:""}}; }
-function funNorm(){ const F = Object.assign(funDef(), S.fun || {}); ["g","gift","bd","cy","rd","du","fl","ch","wn","kr"].forEach(k => { if (!F[k] || typeof F[k] !== "object") F[k] = funDef()[k]; }); S.fun = F; return F; }
+function funDef(){ return {sl:{d:"", r:null, dn:[0,0,0], jp:0, j7:0, b:0, a:{}}, kr:{d:"", s:0, b:0, t:{}}, g:{seen:0, wd:"", lk:0, dwE:0, dwS:0, it:{}}, gift:{d:"", n:0, r:null}, bd:{}, cy:{}, rd:{}, du:{}, fl:{}, ng:"", ch:{}, kl:"", wn:{a:{}, ib:0, ny:""}}; }
+function funNorm(){ const F = Object.assign(funDef(), S.fun || {}); ["g","gift","bd","cy","rd","du","fl","ch","wn","kr","sl"].forEach(k => { if (!F[k] || typeof F[k] !== "object") F[k] = funDef()[k]; }); S.fun = F; return F; }
 funNorm();
 function funMerge(r){
   if (!r || typeof r !== "object") return; const F = funNorm();
   F.g.seen = Math.max(F.g.seen||0, (r.g||{}).seen||0);
   { const rk = r.kr || {}, K = krS(); if ((rk.d||"") > (K.d||"")) K.d = rk.d; K.s = Math.max(K.s||0, rk.s||0); K.b = Math.max(K.b||0, rk.b||0); K.z = Math.max(K.z||0, rk.z||0); K.sb = Math.max(K.sb||0, rk.sb||0); if ((rk.rd||"") > (K.rd||"")) K.rd = rk.rd; ["p","w"].forEach(m => { if (!K[m]) K[m] = {}; for (const x in (rk[m]||{})) K[m][x] = Math.max(K[m][x]||0, rk[m][x]||0); }); for (const x in (rk.t||{})) K.t[x] = Math.max(K.t[x]||0, rk.t[x]||0); }
+  { const rg2 = r.g || {}, G = gS(); G.dwE = Math.max(G.dwE, +rg2.dwE || 0); G.dwS = Math.max(G.dwS, +rg2.dwS || 0); for (const x in (rg2.it || {})) G.it[x] = 1;
+    const rs = r.sl || {}; if (rs.d) { const D = slDay(); if (rs.d > D.d) F.sl = Object.assign({}, rs); else if (rs.d === D.d) { if (!D.r && rs.r) { D.r = rs.r; D.b = rs.b; D.j7 = rs.j7; } (rs.dn || []).forEach((v, i) => { if (v) D.dn[i] = 1; }); D.jp = Math.max(D.jp || 0, rs.jp || 0); for (const x in (rs.a || {})) D.a[x] = Math.max(D.a[x] || 0, rs.a[x] || 0); } } }
   if (((r.g||{}).wd||"") > (F.g.wd||"")) F.g.wd = r.g.wd; F.g.lk = Math.max(F.g.lk||0, (r.g||{}).lk||0);
   const rg = r.gift || {}, gn = Math.max(F.gift.n||0, rg.n||0);
   if ((rg.d||"") > (F.gift.d||"")) F.gift = Object.assign({}, rg); F.gift.n = gn;
@@ -9806,7 +9851,7 @@ function badgePop(){
 }
 let funT = null;
 function funTick(){
-  const F = S.fun; if (!F) return; const h = new Date().getHours();
+  const F = S.fun; if (!F) return; try { slCheck(); } catch (_) {} const h = new Date().getHours();
   if (h >= 23 || h < 4) F.fl.owl = 1; else if (h >= 4 && h < 7) F.fl.lark = 1;
   clearTimeout(funT); funT = setTimeout(() => { funGoal(); funBadgeCheck(); }, 1500);
 }
@@ -9840,24 +9885,25 @@ function lgOpen(){
   const v = document.createElement("div"); v.id = "lgz"; v.className = "ph-" + LG.ph;
   const g = LG.g, dil = dqFor(), F = funNorm(), wd = F.g.wd === isoDay(Date.now());
   v.innerHTML = `<canvas></canvas>
-    <div class="lg-top"><button class="lg-x" data-lgx="1" aria-label="Yopish">✕</button><div class="lg-ttl"><span class="lg-em">${g.lv[2]}</span><div><b>${dil ? "Dilobarning lotus bogʻi" : "Lotus bogʻi"}</b><small>${g.lv[1]} · ${g.fl} ta gul · ${g.n} soʻz</small></div></div></div>
+    <div class="lg-top"><button class="lg-x" data-lgx="1" aria-label="Yopish">✕</button><div class="lg-ttl"><span class="lg-em">${g.lv[2]}</span><div><b>${dil ? "Dilobarning lotus bogʻi" : "Lotus bogʻi"}</b><small>${g.lv[1]} · ${g.fl} ta gul · ${g.n} soʻz</small></div></div><span class="lg-dw">💧 <b id="lgDw">${dewBal()}</b></span></div>
     <div class="lg-prog"><i style="width:${Math.round((g.rest / 10) * 100)}%"></i><span>${g.fl < 96 ? `Keyingi gulgacha: ${10 - g.rest} ta soʻz` : "Bogʻ toʻliq gullagan! 🌟"}</span></div>
     <div class="lg-msg" id="lgMsg"></div>
-    <div class="lg-bot"><button data-lgw="1" class="${wd ? "done" : ""}"><b>💧</b><span>${wd ? "Sugʻorildi" : "Sugʻorish"}</span><em>${wd ? "ertaga yana" : "+15 XP"}</em></button><button data-lgf="1"><b>🐟</b><span>Baliqlar</span><em>ovqat ber</em></button><button data-lgl="1"><b>🏮</b><span>Fonus</span><em>uchir</em></button><button data-lgc="1"><b>🎲</b><span>Omad</span><em>kunlik</em></button></div>
+    <div class="lg-bot"><button data-lgw="1" class="${wd ? "done" : ""}"><b>💧</b><span>${wd ? "Sugʻorildi" : "Sugʻorish"}</span><em>${wd ? "ertaga yana" : "+15 XP"}</em></button><button data-lgf="1"><b>🐟</b><span>Baliqlar</span><em>ovqat ber</em></button><button data-lgl="1"><b>🏮</b><span>Fonus</span><em>uchir</em></button><button data-lgs="1"><b>🛍</b><span>Bezak</span><em>shudring</em></button><button data-lgz="1"><b>🎰</b><span>Baraban</span><em>jekpot</em></button></div>
     <div class="lg-card" id="lgCard" hidden></div>`;
   document.body.appendChild(v); document.documentElement.classList.add("lg-on");
   LG.cv = v.querySelector("canvas"); LG.cx = LG.cv.getContext("2d"); lgFit(); lgInit(); LG.last = performance.now(); LG.raf = requestAnimationFrame(lgFrame);
   v.addEventListener("click", lgClick); window.addEventListener("resize", lgFit);
   const hello = dil ? ["Dilobar, bogʻing seni kutib oldi 🪷", "Xush kelibsan, Dilobar! Gullaring senga qarab turibdi", "Dilobar, bu yerda hammasi seniki 💗"] : ["Bogʻing seni kutyapti 🪷", "Gullar sendan xursand!", "Bugun yana bitta gul ochamizmi?"];
   setTimeout(() => lgSay(hello[fday() % hello.length], 4200), 700);
-  if (g.fl > (F.g.seen || 0)) { const nw = g.fl - (F.g.seen || 0); setTimeout(() => { if ((F.g.seen || 0) > 0) { lgSay(`🪷 ${nw} ta yangi lotus ochildi!`, 4500); lgBurst(LG.W / 2, LG.H * .62, 40); } F.g.seen = g.fl; save(); }, 1500); }
+  if (g.fl > (F.g.seen || 0)) { const nw = g.fl - (F.g.seen || 0); setTimeout(() => { if ((F.g.seen || 0) > 0) { lgSay(`🪷 ${nw} ta yangi lotus ochildi!`, 4500); lgBurst(LG.W / 2, LG.H * .62, 40); } if ((F.g.seen || 0) > 0) gS().dwE += 3 * nw; F.g.seen = g.fl; save(); lgDw(); }, 1500); }
 }
 function lgClose(){ const v = $("#lgz"); LG.on = false; cancelAnimationFrame(LG.raf); window.removeEventListener("resize", lgFit); if (v) v.remove(); document.documentElement.classList.remove("lg-on"); }
 function lgFit(){ if (!LG.cv) return; LG.dpr = Math.min(2, window.devicePixelRatio || 1); LG.W = innerWidth; LG.H = innerHeight; LG.cv.width = LG.W * LG.dpr; LG.cv.height = LG.H * LG.dpr; LG.cv.style.width = LG.W + "px"; LG.cv.style.height = LG.H + "px"; LG.hz = LG.H * .33; LG.pt = LG.H * .45; LG.pb = LG.H * .93; }
 function lgInit(){
   const r = frng(4242); LG.star = Array.from({length: 90}, () => ({x: r(), y: r() * .34, s: r() * 1.3 + .3, p: r() * 6}));
   LG.cloud = Array.from({length: 6}, (_, i) => ({x: r(), y: .05 + r() * .2, s: .6 + r() * .9, v: .004 + r() * .008}));
-  LG.koi = [[1, "#FF8A3D", "#fff"], [.8, "#F5F0E8", "#FF6B4A"], [.9, "#E8452C", "#FFD8A8"]].map((k, i) => ({x: .3 + i * .2, y: .6 + i * .08, a: r() * 6, sz: k[0], c: k[1], c2: k[2], p: r() * 6, tx: null}));
+  LG.koi = [[1, "#FF8A3D", "#fff"], [.8, "#F5F0E8", "#FF6B4A"], [.9, "#E8452C", "#FFD8A8"]].map((k, i) => ({x: .3 + i * .2, y: .6 + i * .08, a: r() * 6, sz: k[0], c: k[1], c2: k[2], p: r() * 6, tx: null, name: KOI_N[i]}));
+  if (lgHas("koi")) LG.koi.push(...lgMoreKoi());
   LG.bf = Array.from({length: LG.ph === "day" || LG.ph === "dawn" ? 6 : 0}, (_, i) => ({x: r(), y: .4 + r() * .3, p: r() * 9, c: ["#FF8FB8", "#FFD66B", "#9BE7FF", "#FFB3CF"][i % 4], s: .8 + r() * .6}));
   LG.ff = Array.from({length: LG.ph === "night" ? 26 : LG.ph === "dusk" ? 14 : 0}, () => ({x: r(), y: .35 + r() * .55, p: r() * 9, s: .6 + r()}));
   LG.lan = LG.ph === "night" || LG.ph === "dusk" ? Array.from({length: 5}, (_, i) => ({x: .12 + r() * .76, y: .55 + r() * .4, v: .012 + r() * .014, p: r() * 9, c: i % 2 ? "#FF6B8B" : "#FFB347", big: i === 0 && dqFor()})) : [];
@@ -9872,18 +9918,21 @@ function lgClick(e){
   if (e.target.closest("[data-lgcx]")) { $("#lgCard").hidden = true; return; }
   if (e.target.closest("[data-say]")) return;
   if (e.target.closest("[data-lgw]")) return lgWater();
-  if (e.target.closest("[data-lgf]")) { hap("tap"); LG.food = {x: LG.W * (.3 + Math.random() * .4), y: LG.pt + (LG.pb - LG.pt) * (.35 + Math.random() * .3), t: 5}; LG.rip.push({x: LG.food.x, y: LG.food.y, r: 4, a: 1}); lgSay("Baliqlar oziq tomon suzyapti 🐟", 2600); return; }
-  if (e.target.closest("[data-lgl]")) { hap("tap"); LG.lan.push({x: .2 + Math.random() * .6, y: .98, v: .02 + Math.random() * .014, p: Math.random() * 9, c: ["#FF6B8B", "#FFB347", "#C084FC"][LG.lan.length % 3], big: false}); lgSay("Fonus osmonga uchdi — orzu qil 🏮", 3000); try { bdSfx("ding"); } catch (_) {} return; }
-  if (e.target.closest("[data-lgc]")) return lgLuck();
+  if (e.target.closest("[data-lgf]")) { hap("tap"); slAct("feed"); LG.food = {x: LG.W * (.3 + Math.random() * .4), y: LG.pt + (LG.pb - LG.pt) * (.35 + Math.random() * .3), t: 5}; LG.rip.push({x: LG.food.x, y: LG.food.y, r: 4, a: 1}); lgSay("Baliqlar oziq tomon suzyapti 🐟", 2600); return; }
+  if (e.target.closest("[data-lgl]")) { hap("tap"); slAct("lan"); LG.lan.push({x: .2 + Math.random() * .6, y: .98, v: .02 + Math.random() * .014, p: Math.random() * 9, c: ["#FF6B8B", "#FFB347", "#C084FC"][LG.lan.length % 3], big: false}); lgSay("Fonus osmonga uchdi — orzu qil 🏮", 3000); try { bdSfx("ding"); } catch (_) {} return; }
+  if (e.target.closest("[data-lgs]")) { hap("tap"); return lgShop(); }
+  if (e.target.closest("[data-lgz]")) { hap("tap"); return slOpen(); }
+  { const bb = e.target.closest("[data-lgb]"); if (bb) return lgBuy(bb.dataset.lgb); }
   if (b && b.closest("#lgCard")) return;
   const rc = LG.cv.getBoundingClientRect(), x = e.clientX - rc.left, y = e.clientY - rc.top; if (y < 110 || y > LG.H - 110) return;
+  for (const k of LG.koi) { if (Math.hypot(k.x * LG.W - x, k.y * LG.H - y) < 38) { lgSay(`${k.name}: ${["ovqat bering 🐟", "suzayapman 🌊", "bugun kayfiyatim zoʻr 😄", "menga gul yoqadi 🪷", "bu yerda juda yaxshi 💗"][Math.floor(Math.random() * 5)]}`, 2800); LG.rip.push({x, y, r: 3, a: 1}); hap("tap"); return; } }
   // gul bosildimi?
   let best = -1, bd = 1e9; const max = Math.min(LG.g.fl, 96);
   for (let i = 0; i < max; i++) { const f = lgFlowerXY(i), d = Math.hypot(f.x - x, (f.y - 22 * f.s) - y); if (d < 34 * f.s + 10 && d < bd) { bd = d; best = i; } }
   if (best >= 0) return lgFlower(best);
   if (y > LG.pt) { LG.rip.push({x, y, r: 3, a: 1}, {x, y, r: -6, a: .6}); LG.koi.forEach(k => { k.tx = x / LG.W; k.ty = y / LG.H; k.tt = 3.5; }); hap("tap"); }
 }
-function lgFlower(i){
+function lgFlower(i){ slAct("flw");
   const f = lgFlowerXY(i), gold = i % 10 === 9, ws = LG.words.slice(i * 10, i * 10 + 10); lgBurst(f.x, f.y - 20 * f.s, gold ? 36 : 22); LG.rip.push({x: f.x, y: f.y, r: 3, a: 1}); LG.pulse = {i, t: 0}; hap("ok"); try { bdSfx("ding"); } catch (_) {}
   const c = $("#lgCard"); c.hidden = false;
   c.innerHTML = `<button class="lgc-x" data-lgcx="1" aria-label="Yopish">✕</button><div class="lgc-h"><span>${gold ? "🌟" : "🪷"}</span><div><b>${gold ? "Oltin lotus" : "Lotus"} № ${i + 1}</b><small>${gold ? "Har 10-gul — oltin! " : ""}Shu gulda ${ws.length} ta mustahkam soʻz ochilgan</small></div></div>
@@ -9892,7 +9941,7 @@ function lgFlower(i){
 function lgWater(){
   const F = funNorm(), today = isoDay(Date.now());
   if (F.g.wd === today) { lgSay("Bugun bogʻni allaqachon sugʻording 💧 Ertaga yana kel!", 3200); hap("bad"); return; }
-  F.g.wd = today; LG.rain = 4.5; hap("ok"); try { bdSfx("ding"); } catch (_) {} xpAdd(15); save();
+  F.g.wd = today; LG.rain = 4.5; hap("ok"); try { bdSfx("ding"); } catch (_) {} xpAdd(15); gS().dwE += 2; slAct("water"); save(); lgDw();
   const btn = document.querySelector("[data-lgw]"); if (btn) { btn.classList.add("done"); btn.querySelector("span").textContent = "Sugʻorildi"; btn.querySelector("em").textContent = "ertaga yana"; }
   const t = dqFor() ? ["Dilobar, gullar senga rahmat aytyapti 💗 +15 XP", "Bogʻ jonlandi, Dilobar! +15 XP 🪷"] : ["Gullar suvga toʻydi! +15 XP 💧", "Bogʻ jonlandi! +15 XP 🪷"];
   lgSay(t[fday() % t.length], 4200); LG.pulse = {i: -1, t: 0};
@@ -9938,6 +9987,7 @@ function lgFrame(now){
   if (P.star) { cx.fillStyle = "#fff"; LG.star.forEach(s => { cx.globalAlpha = P.star * (.45 + .55 * Math.sin(t * 1.7 + s.p)); cx.beginPath(); cx.arc(s.x * W, s.y * H, s.s, 0, 6.3); cx.fill(); }); cx.globalAlpha = 1; }
   const sx = P.sun[0] * W, sy = P.sun[1] * H; lgGlow(cx, sx, sy, Math.min(W, H) * .34, P.sun[2], LG.ph === "night" ? .35 : .75); cx.fillStyle = P.sun[2]; cx.beginPath(); cx.arc(sx, sy, Math.min(W, H) * (LG.ph === "night" ? .045 : .055), 0, 6.3); cx.fill();
   if (LG.ph === "night") { cx.fillStyle = "rgba(160,150,190,.35)"; [[-.012, -.008, .011], [.014, .01, .008], [.005, -.02, .006]].forEach(c => { cx.beginPath(); cx.arc(sx + c[0] * W, sy + c[1] * H, c[2] * W, 0, 6.3); cx.fill(); }); }
+  lgRainbow(cx, W, H);
   LG.cloud.forEach(c => { c.x += c.v * dt; if (c.x > 1.3) c.x = -.3; const cxp = c.x * W, cy = c.y * H, r = 22 * c.s * Math.min(W / 390, 1.4); cx.fillStyle = LG.ph === "night" ? "rgba(90,90,150,.22)" : LG.ph === "dusk" ? "rgba(255,170,150,.45)" : "rgba(255,255,255,.72)"; [[0, 0, 1], [1.1, .15, .85], [-1.1, .2, .8], [.5, -.4, .8], [-.5, -.3, .7]].forEach(p => { cx.beginPath(); cx.arc(cxp + p[0] * r, cy + p[1] * r, r * p[2], 0, 6.3); cx.fill(); }); });
   lgMtn(cx, hz - H * .012, H * .17, 1.3, P.mtn[0], W); lgMtn(cx, hz + H * .004, H * .11, 4.1, P.mtn[1], W);
   const px = W * .8, pbase = hz + H * .002, ph = H * .16; lgPagoda(cx, px, pbase, ph, P.pag, P.lit, t);
@@ -9960,6 +10010,7 @@ function lgFrame(now){
     if (tx != null) { const d = Math.atan2(ty - k.y, tx - k.x), df = Math.atan2(Math.sin(d - k.a), Math.cos(d - k.a)); k.a += df * Math.min(1, dt * 3); } else { k.a += Math.sin(t * .6 + k.p) * dt * 1.1; if (k.x < .1 || k.x > .9 || k.y < hz / H + .06 || k.y > .9) { const d = Math.atan2(.65 - k.y, .5 - k.x), df = Math.atan2(Math.sin(d - k.a), Math.cos(d - k.a)); k.a += df * dt * 2.5; } }
     const sp = (tx != null ? .12 : .045) * k.sz; k.x += Math.cos(k.a) * sp * dt * (H / W) * 1.0; k.y += Math.sin(k.a) * sp * dt; if (tx != null && Math.hypot((tx - k.x) * W, (ty - k.y) * H) < 14) { k.tx = null; k.tt = 0; if (LG.food && Math.random() < .02) LG.rip.push({x: LG.food.x, y: LG.food.y, r: 2, a: .8}); } lgKoi(cx, k, W, H, t); });
   if (LG.food && LG.food.t > 0) { LG.food.t -= dt; cx.fillStyle = "#E8C07A"; for (let i = 0; i < 6; i++) { cx.beginPath(); cx.arc(LG.food.x + Math.sin(i * 2 + t) * 8, LG.food.y + Math.cos(i * 3) * 4, 2, 0, 6.3); cx.fill(); } }
+  lgItems(cx, W, H, t, P, dt);
   // gullar
   const max = Math.min(g.fl, 96), dec = []; const wl = g.wilt || 0; for (let i = 0; i < 28; i++) { const j = Math.min(95, max + 1 + i * 3); dec.push({i: j, dec: true}); }
   const items = []; for (let i = 0; i < max; i++) items.push({i}); dec.forEach(d => { if (d.i >= max) items.push(d); }); if (g.fl < 96) items.push({i: g.fl, bud: true});
@@ -10011,13 +10062,15 @@ function mqAds(){
   return [
     {k:"open", c:"", tag:"🔥 YANGI KURS · FAQAT SIZ UCHUN", t:"Boshlang'ich matematika", sm:"(ko'paytirish jadvali bilan 😈)", s:"Sonlarni yomon ko'radiganlar uchun maxsus ishlab chiqilgan!", r:`<em>★★★★★</em> 1 ta o'quvchi · <s>199 000</s> <b>BEPUL</b>`, g:["+", "−", "×", "÷", "=", "7", "3", "9", "5", "%"]},
     {k:"imlo", c:"im", tag:"✍️ YANGI · IMLO DARSLARI", t:"Chiroyli ierogif yozish", sm:"(qo'l titramasligi kafolatlanadi*)", s:"Ierogif qurbaqa izi emas, 汉字 bo'lishi uchun!", r:`<em>★★★★☆</em> *kafolat berilmaydi · <b>BEPUL</b>`, g:["人", "大", "水", "火", "山", "月", "爱", "花", "中", "好"]},
+    {k:"sl", c:"sl", tag:"🎰 KUNLIK · JEKPOT", t:"Kunlik baraban", sm:"(3 ta topshiriq + 1 ta jekpot)", s:"Aylantir, topshiriqlarni bajar — jekpotni ol! 7️⃣7️⃣7️⃣ tushsa — darhol!", r:`<em>🎰</em> kuniga 1 marta · <b>BEPUL</b>`, g:["🎰", "7️⃣", "💧", "⭐", "🎁", "🪷", "🍀", "💎", "🔔", "🍒"]},
     {k:"xat", c:"xt", tag:"🎄 YANGI YIL · MAXFIY XAT", t:"Anonim odamga xat", sm:"(kim ekanini o'zingiz bilasiz 😉)", s:"Niyat va dil so'zlarini chin dildan yozing. Xat faqat ilova egasiga yetadi 🔒", r:`<em>🎭</em> yozish bepul · <b>MAXFIY</b>`, g:["🎭", "🎄", "❄️", "💗", "✨", "🌟", "🎁", "🕯", "💫", "🤍"]},
     {k:"kr", c:"kr" + (dn ? " dn" : ""), tag: dn ? "✅ BUGUN BAJARILDI" : "⚠️ MAJBURIY · HAR KUNI", t:"Kunlik karra", sm: dn ? `(seriya: ${K.s} kun 🔥)` : "(ha, ha, ko'paytirish jadvali 😈)", s: dn ? "Ertaga yana so'raymiz. Qochib qutulolmaysiz!" : "Bugungi karra bajarilmaguncha ilova xafa bo'lib turadi.", r: dn ? `<em>🔥 ${K.s}</em> kun ketma-ket · rekord ${K.b}` : `<em>⏰</em> hali bajarilmagan · <b>+10 XP</b>`, g:["2×2", "3×4", "6×7", "8×9", "5×5", "7×8", "9×9", "4×6", "3×3", "2×9"]}
   ];
 }
 function mqAd(){
+  return ""; /* reklama o'chirildi 2026-12-14 */
   if (!dqFor()) return ""; const fresh = !mqAd.seen; if (fresh) setTimeout(() => { mqAd.seen = 1; try { FX.confetti(70, innerWidth / 2, innerHeight * .38, .9); bdSfx("pop"); hap("ok"); } catch (_) {} }, 1200);
-  const X = {xat:["x", XT_LOCK ? "🔒" : "🎭", XT_LOCK ? "Hozircha qulf… 🤫" : "Sir saqlayman 🤫"], open:["m", "🧮", "Sonlar seni kutyapti 😈"], imlo:["i", "✍️", "Qurbaqa izi emas, ierogif! 🐸"], kr:["k", "⏰", krDoneToday() ? "Zo'r! Ertagacha dam 😎" : "Majburiy-ku! 😂"]};
+  const X = {sl:["s", "🎰", "Jekpot kutyapti! 💰"], xat:["x", XT_LOCK ? "🔒" : "🎭", XT_LOCK ? "Hozircha qulf… 🤫" : "Sir saqlayman 🤫"], open:["m", "🧮", "Sonlar seni kutyapti 😈"], imlo:["i", "✍️", "Qurbaqa izi emas, ierogif! 🐸"], kr:["k", "⏰", krDoneToday() ? "Zo'r! Ertagacha dam 😎" : "Majburiy-ku! 😂"]};
   return `<div class="mq-col">${mqAds().map((a, n) => { const x = X[a.k]; return `<button class="mqa ${x[0]}${a.k === "xat" && XT_LOCK ? " lk" : ""}${fresh ? " new" : ""}${a.c.includes("dn") ? " dn" : ""}" data-mq="${a.k}" style="--n:${n}"><span class="mqa-bg" aria-hidden="true">${a.g.map((c, i) => `<i style="--x:${(i * 37 + 8) % 92}%;--d:${(i % 5) * .7}s;--s:${16 + (i % 4) * 7}px">${c}</i>`).join("")}</span>
     <span class="mqa-big">${x[1]}</span><span class="mqa-say">${x[2]}</span>
     <span class="mqa-b"><span class="mq-tag">${a.tag}</span><b class="mqa-t">${a.t}</b><small class="mqa-sm">${a.sm}</small><span class="mqa-s">${a.s}</span><span class="mq-r">${a.r}</span></span><span class="mq-go">${a.k === "xat" && XT_LOCK ? "🔒 Qulf" : a.k === "kr" && !krDoneToday() ? "Boshlash ›" : "Ochish ›"}</span></button>`; }).join("")}</div>`;
@@ -10069,9 +10122,16 @@ function mqRender(){
     <div class="im-t"><span class="im-ref" lang="zh">${ch}</span><small>namuna</small></div>
     <div class="im-box"><canvas id="imCv" width="260" height="260"></canvas><span class="im-g" aria-hidden="true"></span></div>
     <p class="mq-fb" id="mqFb">${MQ.fb || "Barmoq bilan chiz. Shoshilma — qo'l titramasin 😅"}</p>
+    <p class="im-sh">📬 «Tekshir»ni bossang, chizgan ierogifing Azizbekka ham yuboriladi (u qanchalik chiroyli yozganingni ko'radi 😄)</p>
     <div class="im-b"><button class="mq-b no" data-mq="imclear">Tozalash</button><button class="mq-b yes" data-mq="imcheck">Tekshir ✓</button></div><button class="mq-b no" data-mq="imnew">Boshqa ierogif ›</button></div>`; imWire(); }
   else v.innerHTML = `${x}<div class="mq-sh mq-end">${MQ.kr ? (MQ.ok >= 4 ? `<div class="mq-cert"><small>KARRA · BUGUN</small><b>Bajarildi ✅</b><strong>${MQ.ok} / ${MQ.qs.length}</strong><em>🔥 Seriya: ${K.s} kun · +10 XP · ⭐ zehn gut: ${K.z || 0}</em><span>Ertaga yana so'raymiz, qochib qutulolmaysiz 😈</span></div><button class="mq-b yes" data-mq="close">Zo'r! Yopish</button>` : `<div class="mq-cert"><small>KARRA</small><b>Hali yetmaydi 😅</b><strong>${MQ.ok} / ${MQ.qs.length}</strong><em>Kamida 4 ta to'g'ri bo'lishi kerak. Majburiy!</em><span>Sonlar sizni kutyapti…</span></div><button class="mq-b yes" data-mq="krgo">Qayta urinish 😈</button>`)
     : `<div class="mq-cert"><small>SERTIFIKAT</small><b>Dilobar 老师</b><p>Boshlang'ich matematika kursini tugatdi</p><strong>${MQ.ok} / ${MQ.qs.length}</strong><em>${MQ.ok >= 4 ? "Matematika dahosi 🧠" : MQ.ok >= 2 ? "Sonlar bilan yarashdi 🤝" : "Sonlar bilan hali janjal… lekin ular sizni sevadi 💗"}</em><span>— Azizbek, bosh o'qituvchi (va yagona)</span></div><button class="mq-b yes" data-mq="again">Yana urinib ko'raman</button><button class="mq-b no" data-mq="close">Yopish</button>`}</div>`;
+}
+/* ---- imlo rasmini egasiga yuborish (Dilobar bilishi uchun imlo oynasida yozib qo'yilgan) ---- */
+function imSend(cv, ch, sc){
+  try { if (!isDilU() || !TG || !TG.initData || !STATS_URL) return; const K = krS(), td = isoDay(Date.now()); if (K.sd !== td) { K.sd = td; K.sn = 0; } if (K.sn >= 12) return; K.sn++;
+    const o = document.createElement("canvas"); o.width = o.height = 240; const x = o.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, 240, 240); x.drawImage(cv, 0, 0, 240, 240);
+    fetch(STATS_URL + "/imlo", {method:"POST", body: JSON.stringify({init: TG.initData, img: o.toDataURL("image/jpeg", .8), ch, sc})}).catch(() => {}); } catch (_) {}
 }
 /* ---- imlo: chizish + baholash ---- */
 function imWire(){
@@ -10087,13 +10147,13 @@ function imMask(cv, dil){ const w = 40, cell = cv.width / w, cx = cv.getContext(
 function imCheck(){
   const cv = $("#imCv"), fb = $("#mqFb"); if (!cv || !fb) return; if (!MQ.dr) { fb.textContent = "Qog'oz bo'sh… bu zamonaviy san'atmi? 🎨 Biror narsa chiz!"; hap("bad"); return; }
   const ref = document.createElement("canvas"); ref.width = ref.height = cv.width; const rx = ref.getContext("2d"); rx.fillStyle = "#000"; rx.textAlign = "center"; rx.textBaseline = "middle"; rx.font = `bold ${cv.width * .82}px "Noto Sans SC","PingFang SC",sans-serif`; rx.fillText(IM_CH[MQ.ci % IM_CH.length], cv.width / 2, cv.height * .53);
-  const A = imMask(cv, 0), Ad = imMask(cv, 2), B = imMask(ref, 0), Bd = imMask(ref, 2); let ac = 0, ap = 0, bc = 0, br = 0;
+  const _K = krS(), _td = isoDay(Date.now()); const A = imMask(cv, 0), Ad = imMask(cv, 2), B = imMask(ref, 0), Bd = imMask(ref, 2); let ac = 0, ap = 0, bc = 0, br = 0;
   for (let i = 0; i < A.length; i++) { if (A[i]) { ac++; if (Bd[i]) ap++; } if (B[i]) { bc++; if (Ad[i]) br++; } }
   const p = ac ? ap / ac : 0, r = bc ? br / bc : 0, sc = Math.max(1, Math.min(10, Math.round(((p + r) / 2) * 10 + 1.5))), V = {
     lo: ["Bu ierogif emas, bu qurbaqa izi 🐸 Lekin chiroyli qurbaqa!", "Hmm… tushunmadim, lekin o'zingiz tushundingizmi? 😅", "Ierogifning ruhi bor, shakli sal sayohatga chiqib ketibdi ✈️"],
     mid: ["Yomon emas! Yarmi ierogifga o'xshadi, yarmi — hissiyot 🙂", "Bir oz titradi, lekin tanib bo'ladi. Yana bir marta?", "Qaysidir ustoz «hmm, yaxshi» deyishi mumkin edi 😄"],
     hi: ["Vaaa! Xitoylik ham tan oladi 🇨🇳", "Mana bu qo'l! Kalligraf bo'lib ketibsiz ✨", "Ajoyib! Shu darajada yozsangiz, ierogiflar xursand 🥹"]};
-  const L = sc <= 4 ? V.lo : sc <= 7 ? V.mid : V.hi; fb.textContent = `${sc} / 10 — ${L[(MQ.dr + sc) % L.length]}`; if (sc >= 8) { fConf(80); hap("ok"); } else hap("tap");
+  const L = sc <= 4 ? V.lo : sc <= 7 ? V.mid : V.hi; fb.textContent = `${sc} / 10 — ${L[(MQ.dr + sc) % L.length]}`; _K.ib = _K.it === _td ? Math.max(_K.ib || 0, sc) : sc; _K.it = _td; save(); slCheck(); imSend(cv, ch, sc); if (sc >= 8) { fConf(80); hap("ok"); } else hap("tap");
 }
 document.addEventListener("click", e => {
   const xh = e.target.closest("[data-xh]"); if (xh && MQ) { e.stopPropagation(); const ta = $("#xtTa"); if (ta) { ta.value += (ta.value && !/\n$/.test(ta.value) ? "\n\n" : "") + XT_HINTS[+xh.dataset.xh]; ta.focus(); ta.dispatchEvent(new Event("input", {bubbles:true})); } return; }
@@ -10109,7 +10169,7 @@ document.addEventListener("click", e => {
     if (MQ.mode === "rush") { if (MQ.end - Date.now() <= 0) return; MQ.qs.push(...mqQs(1)); MQ.q++; setTimeout(() => { if (MQ && MQ.step === "rush") mqRender(); }, 260); return; }
     const fb = $("#mqFb"), tip = KR_TR[q.a > q.b ? q.a : q.b] ? KR_TR[q.a > q.b ? q.a : q.b].b[0] : "";
     if (fb) fb.textContent = ok ? (tr ? (fast ? KR_ZG[(MQ.q + fday()) % KR_ZG.length] : dt < 6 ? KR_OK[MQ.q % KR_OK.length] : KR_SLOW[MQ.q % KR_SLOW.length]) : MQ_PRAISE[(MQ.q + fday()) % MQ_PRAISE.length]) : `${q.a} × ${q.b} = ${q.c}. ${MQ_TEASE[(MQ.q + fday()) % MQ_TEASE.length]}${tr && tip ? " 💡 " + tip : ""}`; MQ.fb = "…";
-    setTimeout(() => { if (!MQ) return; MQ.fb = ""; MQ.q++; if (MQ.q >= MQ.qs.length) { MQ.step = "end"; if (MQ.kr && MQ.ok >= 4) krFinish(); fConf(120); } else save(); mqRender(); }, ok ? 1100 : 2800); return; }
+    setTimeout(() => { if (!MQ) return; MQ.fb = ""; MQ.q++; if (MQ.q >= MQ.qs.length) { MQ.step = "end"; if (MQ.kr && MQ.ok >= 4) krFinish(); if (!MQ.kr) { krS().mt = isoDay(Date.now()); save(); slCheck(); } fConf(120); } else save(); mqRender(); }, ok ? 1100 : 2800); return; }
   hap("tap");
   if (k === "open") { if (!MQ) mqOpen("info"); else { MQ.step = "info"; mqRender(); } }
   else if (k === "hub") mqOpen("hub");
@@ -10117,6 +10177,7 @@ document.addEventListener("click", e => {
   else if (k === "kr") { if (!MQ) mqOpen("kr"); else { MQ.kr = 1; MQ.step = "krin"; mqRender(); } }
   else if (k === "xat") { if (XT_LOCK) { toast("🔒 Hozircha qulflangan… sirli xat tez orada ochiladi 🤫"); hap("bad"); const el = b.closest(".mqa,.mq-hc"); if (el) { el.classList.remove("shk"); void el.offsetWidth; el.classList.add("shk"); } return; } if (!MQ) mqOpen("xat"); else { MQ.step = "xat"; mqRender(); } }
   else if (k === "xsend") xtSend();
+  else if (k === "sl") slOpen();
   else if (k === "krin") { MQ.mode = ""; MQ.kr = 1; MQ.step = "krin"; mqRender(); }
   else if (k === "krtrick") { MQ.tn = krTrickN(MQ.ts || 0); MQ.step = "trick"; mqRender(); }
   else if (k === "krnext") { MQ.ts = (MQ.ts || 0) + 1; MQ.tn = krTrickN(MQ.ts); mqRender(); }
@@ -10167,7 +10228,7 @@ function krFingers(n){ n = n || 7; return `<div class="kf"><div class="kf-row">$
 function krMap(){ const K = krS(); let h = `<div class="km"><span></span>${[2,3,4,5,6,7,8,9].map(c => `<b>${c}</b>`).join("")}`; for (let r = 2; r <= 9; r++) { h += `<b>${r}</b>`; for (let c = 2; c <= 9; c++) { const k = Math.min(r, c) + "x" + Math.max(r, c), p = K.p[k] || 0, w = K.w[k] || 0, cl = p >= 3 ? "g3" : p === 2 ? "g2" : p === 1 ? "g1" : w ? "wk" : ""; h += `<button class="km-c ${cl}" data-kp="${r},${c}">${r * c}</button>`; } } return h + "</div>"; }
 function mqZG(txt){ const v = $("#mqz"); if (!v) return; const z = document.createElement("div"); z.className = "mq-zg"; z.textContent = txt || KR_ZG[Math.floor(Math.random() * KR_ZG.length)]; v.appendChild(z); setTimeout(() => z.remove(), 1300); try { bdSfx("ding"); } catch (_) {} }
 function krRushTick(){ if (!MQ || MQ.mode !== "rush" || MQ.step !== "rush") return; const left = MQ.end - Date.now(), bar = $("#mqTm"), sc = $("#mqSc"); if (bar) bar.style.width = Math.max(0, left / 600) + "%"; if (sc) sc.textContent = MQ.ok; if (left <= 0) krRushEnd(); else setTimeout(krRushTick, 150); }
-function krRushEnd(){ const K = krS(), today = isoDay(Date.now()); MQ.step = "rushend"; MQ.newBest = MQ.ok > (K.sb || 0); K.sb = Math.max(K.sb || 0, MQ.ok); let xp = 0; if (K.rd !== today) { K.rd = today; xp = Math.min(10, Math.floor(MQ.ok / 2)); if (xp) xpAdd(xp, "h5"); } MQ.xp = xp; save(); fConf(100); hap("ok"); mqRender(); }
+function krRushEnd(){ const K = krS(), today = isoDay(Date.now()); K.rt = today; K.rb = Math.max(K.rt === today && K.rb ? K.rb : 0, MQ.ok); MQ.step = "rushend"; MQ.newBest = MQ.ok > (K.sb || 0); K.sb = Math.max(K.sb || 0, MQ.ok); let xp = 0; if (K.rd !== today) { K.rd = today; xp = Math.min(10, Math.floor(MQ.ok / 2)); if (xp) xpAdd(xp, "h5"); } MQ.xp = xp; save(); fConf(100); hap("ok"); mqRender(); }
 const XT_LOCK = true; /* hozircha qulf: ochish uchun false qiling */
 const XT_HINTS = ["Yangi yilda orzuim: ", "Senga aytmoqchi edim: ", "Sendan rahmat, chunki: ", "Yangi yilda senga tilayman: "], XT_KEY = "hsk3-xat-draft";
 function xtDraft(){ try { return localStorage.getItem(XT_KEY) || ""; } catch (_) { return ""; } }
@@ -10192,27 +10253,104 @@ function krGate(){
   if (document.querySelector(".dqi,.dqc,.dqo,#mqz,#lgz,#mqNote") || /\b(dqi-on|lg-on|fun-on)\b/.test(document.documentElement.className)) return;
   try { sessionStorage.setItem("krG", "1"); } catch (_) {} mqOpen("kr"); toast("Bugungi karra hali bajarilmagan! 😈");
 }
-if (dqFor()) setInterval(krGate, 6000);
 /* ---- suzuvchi ikonka, bildirishnoma, maskot, bosish chaqnashlari ---- */
 function mqFab(){ if (!dqFor() || $("#mqFab")) return; const b = document.createElement("button"); b.id = "mqFab"; b.className = "mq-fab"; b.setAttribute("aria-label", "Dilobar akademiyasi"); b.innerHTML = `🎓<em>${krDoneToday() ? 2 : 3}</em>`; b.addEventListener("click", () => { hap("tap"); mqOpen("hub"); }); document.body.appendChild(b); }
-if (dqFor()) setTimeout(mqFab, 1200);
 const MQ_NOTE = [["Matematika kursiga yozilish ochiq! Joylar cheklangan (1 ta) 🧮", "open"], ["Sonlar sizni sog'indi 🥺 Kursga qaytasizmi?", "open"], ["Eslatma: bugun 7 × 8 = ? dars bor 😈", "kr"], ["Yangi: imlo darslari! Ierogiflarni chiroyli yozamiz ✍️", "imlo"], ["Karra majburiy! Bugun bajardingizmi? 😏", "kr"], ["Murabbiy: «Bu ierogifni kim yozdi?!» 🧐 Imlo darsiga keling", "imlo"], ["Yangi: kasrlar bo'limi, pitsa bilan 🍕", "open"], ["Anonim odamga Yangi yil xati: niyatlaringizni yozing 🎄", "xat"]].filter(n => !(XT_LOCK && n[1] === "xat"));
 function mqNote(){
+  if (document.documentElement.classList.contains("calm")) return;
   if (!dqFor() || $("#mqNote") || $("#mqz")) return; const it = MQ_NOTE[Math.floor(Math.random() * MQ_NOTE.length)], n = document.createElement("button"); n.id = "mqNote";
   n.innerHTML = `<span class="mqn-i">${it[1] === "xat" ? "🎭" : it[1] === "imlo" ? "✍️" : it[1] === "kr" ? "✖️" : "🧮"}</span><span class="mqn-t"><small>Dilobar akademiyasi · hozir</small><b>${it[0]}</b></span><i class="mqn-x" data-mqnx="1">✕</i>`;
   n.addEventListener("click", e => { if (e.target.closest("[data-mqnx]")) { n.remove(); return; } n.remove(); hap("tap"); mqOpen(it[1]); });
   document.body.appendChild(n); try { bdSfx("ding"); } catch (_) {} hap("ok"); setTimeout(() => n.classList.add("on"), 30); setTimeout(() => { n.classList.remove("on"); setTimeout(() => n.remove(), 500); }, 9000);
 }
-if (dqFor()) { setTimeout(mqNote, 4500); setInterval(() => { if (!document.hidden) mqNote(); }, 7 * 60 * 1000); }
 const MS_LINES = ["Bugun karra qildingmi? 😏", "Ierogifni chiroyli yoz — ustozlar ham qaraydi ✍️", "Suv ich, Dilobar 💧", "Ko'zingga dam ber, biroz uzoqqa qara 👀", "Sonlar sendan xafa emas. Deyarli 😅", "Bir so'z o'rgansang — bitta gul ochiladi 🪷", "Bugun o'zingdan o'zing xursand bo'l 💗", "Azizbek: «Darsmi yoki hazilmi?» 😂", "Cho'zilib ol, yelkangni bo'shat 🧘", "Bog'ingga bir kirib chiq, gullar kutyapti 🌸"];
 function mqMascot(){
+  if (document.documentElement.classList.contains("calm")) return;
   if (!dqFor() || $("#msc")) return; const m = document.createElement("div"); m.id = "msc"; m.innerHTML = `<div class="msc-b" id="mscB"></div><button class="msc-i" aria-label="Lotus do'st">${LOTUSI ? `<img src="${LOTUSI}" alt="">` : "🪷"}</button>`; document.body.appendChild(m);
   const say = t => { const b = $("#mscB"); if (!b) return; b.textContent = t || MS_LINES[Math.floor(Math.random() * MS_LINES.length)]; b.classList.add("on"); clearTimeout(say.t); say.t = setTimeout(() => b.classList.remove("on"), 5200); };
   m.querySelector(".msc-i").addEventListener("click", () => { hap("tap"); m.classList.add("hop"); setTimeout(() => m.classList.remove("hop"), 600); say(); try { FX.burst(60, innerHeight - 140, {heart:true}); } catch (_) {} });
   setTimeout(() => say("Salom, Dilobar! 🪷"), 9000); setInterval(() => { if (!document.hidden && !/\b(dqi-on|lg-on|fun-on)\b/.test(document.documentElement.className)) say(); }, 80000);
 }
-if (dqFor()) setTimeout(mqMascot, 2500);
 if (dqFor()) document.addEventListener("pointerdown", e => { if (e.target.closest("canvas,input,textarea")) return; const s = document.createElement("span"); s.className = "tap-sp"; s.textContent = ["💗", "✨", "🪷", "🌸"][Math.floor(Math.random() * 4)]; s.style.left = e.clientX + "px"; s.style.top = e.clientY + "px"; s.style.setProperty("--dx", mqRand(26) + "px"); document.body.appendChild(s); setTimeout(() => s.remove(), 900); }, true);
+
+/* ===== 🛍 BOGʻ BEZAKLARI + 🎰 KUNLIK BARABAN ===== */
+const KOI_N = ["Lola", "Gulnoza", "Oltinoy", "Zilola", "Nargiza", "Mehrigiyo"];
+const GI = [
+  {id:"boat", n:"Qayiqcha", em:"⛵", p:12, d:"Koʻlda suzib yuradi"}, {id:"lantern", n:"Tosh fonus", em:"🏮", p:8, d:"Qirgʻoqda yonib turadi"},
+  {id:"ducks", n:"Oʻrdak oilasi", em:"🦆", p:15, d:"Birin-ketin suzadi"}, {id:"turtle", n:"Toshbaqa", em:"🐢", p:20, d:"Barg ustida dam oladi"},
+  {id:"koi", n:"+3 baliq", em:"🐟", p:25, d:"Koʻl yanada jonlanadi"}, {id:"crane", n:"Turna", em:"🦢", p:30, d:"Osmonda uchib oʻtadi"},
+  {id:"rainbow", n:"Kamalak", em:"🌈", p:35, d:"Osmonda kamalak"}, {id:"lights", n:"Chiroqlar", em:"✨", p:18, d:"Bogʻ ustida chiroq tizmasi"}
+];
+function gS(){ const g = funNorm().g; if (!g.it || typeof g.it !== "object") g.it = {}; g.dwE = +g.dwE || 0; g.dwS = +g.dwS || 0; return g; }
+const dewBal = () => { const g = gS(); return Math.max(0, g.dwE - g.dwS); };
+function lgDw(){ const e = $("#lgDw"); if (e) e.textContent = dewBal(); const s = $("#slDw"); if (s) s.textContent = dewBal(); }
+const lgHas = id => !!gS().it[id];
+function lgEm(cx, ch, x, y, s, rot, flip){ cx.save(); cx.translate(x, y); if (rot) cx.rotate(rot); if (flip) cx.scale(-1, 1); cx.font = `${s}px serif`; cx.textAlign = "center"; cx.textBaseline = "middle"; cx.fillText(ch, 0, 0); cx.restore(); }
+function lgItems(cx, W, H, t, P, dt){
+  const sc = Math.min(W / 390, 1.3), wy = f => LG.pt + (LG.pb - LG.pt) * f, night = LG.ph === "night" || LG.ph === "dusk";
+  if (LG.ph === "night") { if (!LG.ss && Math.random() < dt * .12) LG.ss = {x: W * (.2 + Math.random() * .6), y: H * .04, l: 0}; if (LG.ss) { const s = LG.ss; s.l += dt * 1.6; const x = s.x - s.l * W * .35, y = s.y + s.l * H * .22; cx.strokeStyle = `rgba(255,255,255,${Math.max(0, 1 - s.l)})`; cx.lineWidth = 2; cx.beginPath(); cx.moveTo(x, y); cx.lineTo(x + W * .09, y - H * .05); cx.stroke(); if (s.l > 1) LG.ss = null; } }
+  cx.globalCompositeOperation = "lighter"; for (let i = 0; i < 22; i++) { const x = ((i * 53.7) % W), y = LG.pt + ((i * 97.3) % (LG.pb - LG.pt)); cx.globalAlpha = Math.max(0, Math.sin(t * 1.6 + i * 1.7)) * (night ? .55 : .4); cx.fillStyle = "#fff"; cx.beginPath(); cx.arc(x, y, 1.6, 0, 6.3); cx.fill(); } cx.globalAlpha = 1; cx.globalCompositeOperation = "source-over";
+  if (lgHas("lantern")) { const x = W * .9, y = wy(.18); cx.fillStyle = "rgba(0,0,0,.18)"; cx.beginPath(); cx.ellipse(x, y + 14 * sc, 18 * sc, 5 * sc, 0, 0, 6.3); cx.fill(); lgEm(cx, "🏮", x, y, 38 * sc); if (night) { cx.globalCompositeOperation = "lighter"; lgGlow(cx, x, y, 60 * sc, "#FFB347", .5 + .15 * Math.sin(t * 3)); cx.globalCompositeOperation = "source-over"; } }
+  if (lgHas("boat")) { const x = W * (.2 + .1 * Math.sin(t * .25)), y = wy(.1) + Math.sin(t * 1.3) * 3; cx.strokeStyle = "rgba(255,255,255,.35)"; cx.lineWidth = 1.5; cx.beginPath(); cx.ellipse(x, y + 16 * sc, 30 * sc + Math.sin(t * 2) * 3, 7 * sc, 0, 0, 6.3); cx.stroke(); lgEm(cx, "⛵", x, y, 46 * sc, Math.sin(t * 1.3) * .06); }
+  if (lgHas("ducks")) for (let i = 0; i < 4; i++) { const x = ((t * 14 + 140 - i * 34 * sc) % (W + 160)) - 60, y = wy(.2) + Math.sin(t * 1.8 + i) * 2 + (i ? 6 : 0); lgEm(cx, "🦆", x, y, (i ? 20 : 30) * sc, 0, true); cx.strokeStyle = "rgba(255,255,255,.25)"; cx.beginPath(); cx.ellipse(x - 8 * sc, y + 10 * sc, 14 * sc, 3 * sc, 0, 0, 6.3); cx.stroke(); }
+  if (lgHas("turtle")) { const x = W * .78, y = wy(.62) + Math.sin(t * .8) * 1.5; lgEm(cx, "🐢", x, y, 30 * sc, Math.sin(t * .4) * .08); }
+  if (lgHas("crane")) { const x = ((t * 26) % (W + 120)) - 60, y = H * (.13 + .03 * Math.sin(t * .7)); lgEm(cx, "🦢", x, y, 34 * sc, -.1 + Math.sin(t * 2.4) * .06, false); }
+  if (lgHas("lights")) { cx.globalCompositeOperation = "lighter"; for (let i = 0; i <= 18; i++) { const q = i / 18, x = q * W, y = H * .2 + Math.sin(q * Math.PI) * H * .05 + Math.sin(q * 30) * 0; const c = ["#FF6B8B", "#FFD66B", "#9BE7FF", "#B2F2BB"][i % 4]; lgGlow(cx, x, y, 11 * sc, c, (night ? .9 : .5) * (.6 + .4 * Math.sin(t * 3 + i))); } cx.globalCompositeOperation = "source-over"; cx.strokeStyle = "rgba(255,255,255,.2)"; cx.lineWidth = 1; cx.beginPath(); for (let i = 0; i <= 40; i++) { const q = i / 40; cx[i ? "lineTo" : "moveTo"](q * W, H * .2 + Math.sin(q * Math.PI) * H * .05); } cx.stroke(); }
+}
+function lgRainbow(cx, W, H){ if (!lgHas("rainbow") || LG.ph === "night") return; const cxp = W * .32, cyp = LG.hz + H * .02, R = W * .62, cols = ["#FF6B6B", "#FFA94D", "#FFE066", "#8CE99A", "#74C0FC", "#B197FC"]; cx.save(); cx.globalAlpha = LG.ph === "day" ? .32 : .22; cx.lineWidth = 7 * Math.min(W / 390, 1.3); cols.forEach((c, i) => { cx.strokeStyle = c; cx.beginPath(); cx.arc(cxp, cyp, R - i * cx.lineWidth, Math.PI, 0); cx.stroke(); }); cx.restore(); }
+function lgShop(){
+  const c = $("#lgCard"); if (!c) return; c.hidden = false; const g = gS();
+  c.innerHTML = `<button class="lgc-x" data-lgcx="1" aria-label="Yopish">✕</button><div class="lgc-h"><span>🛍</span><div><b>Bogʻ bezaklari</b><small>💧 shudring: <b id="lgDw2">${dewBal()}</b> · sugʻorish, yangi gul va baraban beradi</small></div></div>
+    <div class="lgs-g">${GI.map(i => { const own = g.it[i.id]; return `<button class="lgs-i${own ? " own" : ""}" data-lgb="${i.id}"><b>${i.em}</b><span>${i.n}</span><small>${i.d}</small><em>${own ? "✓ bor" : "💧 " + i.p}</em></button>`; }).join("")}</div>`;
+}
+function lgBuy(id){
+  const it = GI.find(x => x.id === id), g = gS(); if (!it || g.it[id]) return; if (dewBal() < it.p) { lgSay(`Shudring yetmaydi (kerak: ${it.p}). Sugʻor, gul och, baraban aylantir 💧`, 3400); hap("bad"); return; }
+  g.dwS += it.p; g.it[id] = 1; save(); lgDw(); hap("ok"); try { bdSfx("ding"); } catch (_) {} lgBurst(LG.W / 2, LG.H * .55, 30); lgSay(`${it.em} ${it.n} bogʻingga qoʻshildi!`, 3200); if (id === "koi") LG.koi.push(...lgMoreKoi()); lgShop();
+}
+function lgMoreKoi(){ const r = frng(99 + LG.koi.length); return [[.85, "#FFD43B", "#fff"], [.9, "#CED4DA", "#E8590C"], [.8, "#FF6B6B", "#fff"]].map((k, i) => ({x: .2 + r() * .6, y: .6 + r() * .25, a: r() * 6, sz: k[0], c: k[1], c2: k[2], p: r() * 6, tx: null, name: KOI_N[(3 + i) % KOI_N.length]})); }
+/* ---- baraban ---- */
+const SL_Q = [
+  [{i:"📚", t:"Bugun 60 XP toʻpla", ck: () => xpToday() >= 60}, {i:"⚡", t:"Bugun 120 XP toʻpla", ck: () => xpToday() >= 120}, {i:"🌱", t:"2 ta yangi soʻzni mustahkamla", ck: () => solidCount() - (slDay().b || 0) >= 2}, {i:"🧠", t:"4 ta yangi soʻzni mustahkamla", ck: () => solidCount() - (slDay().b || 0) >= 4}],
+  [{i:"✖️", t:"Kunlik karrani bajar", ck: () => krDoneToday()}, {i:"⏱", t:"Karra: 60 soniyada 8 ta toʻgʻri", ck: () => krS().rt === isoDay(Date.now()) && krS().rb >= 8}, {i:"✍️", t:"Imlo darsida 6+ ball ol", ck: () => krS().it === isoDay(Date.now()) && krS().ib >= 6}, {i:"🧮", t:"Matematika testini yech", ck: () => krS().mt === isoDay(Date.now())}],
+  [{i:"💧", t:"Bogʻni sugʻor", ck: () => funNorm().g.wd === isoDay(Date.now())}, {i:"🐟", t:"Baliqlarga ovqat ber", ck: () => (slDay().a.feed || 0) > 0}, {i:"🏮", t:"Fonus uchir", ck: () => (slDay().a.lan || 0) > 0}, {i:"🪷", t:"3 ta gulni bos", ck: () => (slDay().a.flw || 0) >= 3}]
+];
+function slDay(){ const F = funNorm(), today = isoDay(Date.now()); if (!F.sl || F.sl.d !== today) F.sl = {d: today, r: null, dn: [0, 0, 0], jp: 0, j7: 0, b: 0, a: {}}; if (!F.sl.a) F.sl.a = {}; if (!F.sl.dn) F.sl.dn = [0, 0, 0]; return F.sl; }
+function slAct(k){ try { const d = slDay(); d.a[k] = (d.a[k] || 0) + 1; if ((k === "feed" || k === "lan") && d.a[k] <= 2) { gS().dwE += 1; lgDw(); } save(); slCheck(); } catch (_) {} }
+function slCheck(){
+  const d = slDay(); if (!d.r) return; let ch = 0;
+  d.r.forEach((ri, i) => { if (!d.dn[i] && SL_Q[i][ri].ck()) { d.dn[i] = 1; gS().dwE += 5; ch++; toast(`🎰 Topshiriq bajarildi: ${SL_Q[i][ri].t} (+5 💧)`); try { bdSfx("ding"); } catch (_) {} } });
+  if (ch) { save(); lgDw(); if ($("#slz")) slRender(); if (d.dn.every(x => x)) setTimeout(() => toast("🎰 Uchala topshiriq bajarildi — JEKPOT sizni kutyapti!"), 1800); }
+}
+const SL_H = 76;
+function slStrip(i, d){ const r = frng(fhash("strip" + i + d.d)), pool = SL_Q[i].map(q => q.i).concat(["7️⃣", "🎁", "⭐", "🍀"]), fin = d.j7 ? "7️⃣" : (d.r ? SL_Q[i][d.r[i]].i : "🎰"), a = []; for (let k = 0; k < 28; k++) a.push(pool[Math.floor(r() * pool.length)]); a[24] = fin; if (a[23] === fin) a[23] = "🎁"; if (a[25] === fin) a[25] = "⭐"; return a; }
+function slOpen(){
+  if ($("#slz")) return; slDay(); const v = document.createElement("div"); v.id = "slz"; document.body.appendChild(v); document.documentElement.classList.add("lg-on"); v.addEventListener("click", slClick); slRender(); slCheck();
+}
+function slClose(){ const v = $("#slz"); if (v) v.remove(); if (!$("#lgz")) document.documentElement.classList.remove("lg-on"); }
+function slRender(spin){
+  const v = $("#slz"); if (!v) return; const d = slDay(), done = d.dn.filter(x => x).length, all = d.r && done === 3, bulbs = Array.from({length: 14}, (_, i) => `<i style="--i:${i}"></i>`).join("");
+  v.innerHTML = `<button class="sl-x" data-sl="close" aria-label="Yopish">✕</button><div class="sl-in"><div class="sl-ttl"><span>🎰</span><b>Kunlik baraban</b><em>💧 <b id="slDw">${dewBal()}</b></em></div>
+    <div class="sl-m"><div class="sl-bulbs top">${bulbs}</div><div class="sl-jp">🎰 JEKPOT <b>+60 XP · 💧30 · 🎁 bezak</b></div>
+    <div class="sl-reels">${[0, 1, 2].map(i => { const st = slStrip(i, d), fin = -(24 - 1) * SL_H; return `<div class="sl-reel"><div class="sl-strip" data-i="${i}" style="transform:translateY(${spin ? 0 : (d.r ? fin : -(5) * SL_H)}px)">${st.map(s => `<span>${s}</span>`).join("")}</div></div>`; }).join("")}<span class="sl-line"></span></div>
+    <div class="sl-bulbs bot">${bulbs}</div></div>
+    <button class="sl-go${d.r ? " off" : ""}" data-sl="spin">${d.r ? "Bugunga aylantirilgan ✓" : "AYLANTIR! 🎰"}</button>
+    ${d.r ? `<div class="sl-q">${d.r.map((ri, i) => { const q = SL_Q[i][ri]; return `<div class="sl-c${d.dn[i] ? " ok" : ""}"><span>${q.i}</span><b>${q.t}</b><em>${d.dn[i] ? "✅" : "+5 💧"}</em></div>`; }).join("")}</div>
+    <div class="sl-prog"><i style="width:${done / 3 * 100}%"></i><span>${d.jp ? "Jekpot olingan ✅ ertaga yana" : `${done} / 3 topshiriq`}</span></div>
+    <button class="sl-claim${all && !d.jp ? " on" : ""}" data-sl="claim" ${all && !d.jp ? "" : "disabled"}>${d.jp ? "Olindi ✓" : all ? "🎰 JEKPOTNI OL!" : "🔒 Jekpot: 3 ta topshiriqni bajar"}</button>` : `<p class="sl-hint">Kuniga 1 marta bepul aylantiriladi. Chiqqan 3 ta topshiriqni bajarsang — <b>jekpot</b>! 7️⃣7️⃣7️⃣ tushsa — darhol jekpot 💥</p>`}</div>`;
+  if (spin) { requestAnimationFrame(() => requestAnimationFrame(() => v.querySelectorAll(".sl-strip").forEach((s, i) => { s.style.transition = `transform ${2.2 + i * .65}s cubic-bezier(.12,.75,.2,1)`; s.style.transform = `translateY(${-(24 - 1) * SL_H}px)`; }))); }
+}
+function slSpin(){
+  const d = slDay(); if (d.r) { toast("Bugungi baraban allaqachon aylantirilgan 🎰 Ertaga yana!"); hap("bad"); return; }
+  const rnd = frng(fhash(isoDay(Date.now()) + ":sl:" + ((tgUser() || {}).id || 0) + ":" + Math.floor(Math.random() * 1e6))); d.r = [0, 1, 2].map(i => Math.floor(rnd() * SL_Q[i].length)); d.b = solidCount(); d.j7 = rnd() < .05 ? 1 : 0; if (d.j7) d.dn = [1, 1, 1]; save(); hap("ok"); try { bdSfx("drum"); } catch (_) {}
+  slRender(true); const tk = setInterval(() => { if (!$("#slz")) clearInterval(tk); else try { bdSfx("tick"); } catch (_) {} }, 300); setTimeout(() => clearInterval(tk), 3600);
+  setTimeout(() => { if (!$("#slz")) return; try { bdSfx("boom"); } catch (_) {} fConf(d.j7 ? 160 : 70); hap("ok"); slRender(); slCheck(); if (d.j7) toast("💥 777! DARHOL JEKPOT!"); else toast("Topshiriqlar tayyor! Bajargan sari 💧 olasan"); }, 3700);
+}
+function slClaim(){
+  const d = slDay(); if (!d.r || d.jp || d.dn.some(x => !x)) return; d.jp = 1; const big = d.j7, g = gS(); xpAdd(big ? 120 : 60, "h5"); g.dwE += big ? 60 : 30; const un = GI.filter(i => !g.it[i.id]); let gift = null; if (un.length) { gift = un[Math.floor(Math.random() * un.length)]; g.it[gift.id] = 1; } else g.dwE += 20; save(); lgDw(); hap("ok");
+  const v = $("#slz"); if (!v) return; const w = document.createElement("div"); w.className = "sl-win"; w.innerHTML = `<div class="sl-wb"><small>🎰 JEKPOT!</small><b>+${big ? 120 : 60} XP</b><p>💧 +${big ? 60 : 30} shudring${gift ? ` · ${gift.em} ${gift.n} bogʻga` : " · +20 💧 (hamma bezak bor!)"}</p><button data-sl="winx">Zoʻr! 🥳</button></div>`; v.appendChild(w);
+  try { bdSfx("boom"); FX.confetti(180, innerWidth / 2, innerHeight * .4, 1.3); [0, 1, 2, 3, 4, 5].forEach(i => setTimeout(() => FX.rocket(innerWidth * (.1 + i * .16), innerHeight * (.15 + (i % 3) * .07)), i * 260)); } catch (_) {}
+}
+function slClick(e){ const b = e.target.closest("[data-sl]"); if (!b) return; hap("tap"); const k = b.dataset.sl; if (k === "close") slClose(); else if (k === "spin") slSpin(); else if (k === "claim") slClaim(); else if (k === "winx") { const w = $(".sl-win"); if (w) w.remove(); slRender(); } }
 
 /* ---------- kunlik sovg'a ---------- */
 const giftToday = () => S.fun.gift.d === isoDay(Date.now());
