@@ -11301,7 +11301,7 @@ function funBack(){
 function funClose(){ const el = $("#fun"); if (!el || el.hidden) return false; clearInterval(duTimer); el.hidden = true; el.innerHTML = ""; FN = null; document.documentElement.classList.remove("fun-on"); renderTabs(); renderView(); return true; }
 
 /* ===== 莲花 · 3D SAHNALAR: lotus3d.html (../lotus3d, lotus3d.py yigʻadi) iframe ichida. Holat P.l3 = {f: ochilgan gullar, d: oxirgi kun, s: sandiq sanogʻi boshi, c: olingan sovgʻalar} ===== */
-const L3V = "32c9e81d";
+const L3V = "41e2f875";
 function l3S(){ const o = P.l3 && typeof P.l3 === "object" ? P.l3 : (P.l3 = {}); o.f = o.f || 0; o.c = o.c || 0; return o; }
 function l3Flowers(){ const o = l3S(), k = isoDay(Date.now()); if (o.d !== k) { o.f = o.f ? Math.min(12, o.f + 1) : 3; o.d = k; save(); } return o.f; }
 function l3Days(){ const o = l3S(), from = o.s || 0; return Math.min(7, new Set(S.days.filter(d => { const a = d.split("-"); return +new Date(+a[0], a[1] - 1, +a[2]) >= from; })).size); }
@@ -11497,7 +11497,7 @@ funWire();
 /* Kirish kartalari: Dilobar "Bugun" va bosh sahifa uchun */
 function gxPrev(){ const g = gState(), o = l3S(), d = l3Days(), nw = o.d !== isoDay(Date.now());
   return `<div class="gxp"><button data-gd="gar"><img class="bg" src="${A3("garden")}" alt=""><em>${gxi("coin")}${dewBal()}</em><span class="tx"><b>Lotus bogʻi</b><small>${g.fl ? `${g.fl} ta lotus ochilgan, yangisigacha ${10 - g.rest} ta soʻz` : `Birinchi lotusgacha ${10 - g.rest} ta soʻz. Bogʻingni bezat`}</small></span></button>
-    <button data-l3="1"><img class="bg" src="${A3("olam")}" alt=""><em>${gxi("spark")}${nw ? "Yangi lotus" : d >= 7 ? "Sandiq tayyor" : `Sandiq: ${7 - d} kun`}</em><span class="tx"><b>Sehrli olam</b><small>Tirik kitob, tilla siyoh, musiqa qutisi va yana uchta sahna</small></span></button></div>`; }
+    <button data-l3="1"><img class="bg" src="${A3("olam")}" alt=""><em>${gxi("spark")}${nw ? "Yangi lotus" : d >= 7 ? "Sandiq tayyor" : `Sandiq: ${7 - d} kun`}</em><span class="tx"><b>Sehrli olam</b><small>Tirik kitob, tilla siyoh, tilaklar qutichasi va yana uchta sahna</small></span></button></div>`; }
 /* Dilobar uchun: har kuni bitta lotus va uning soʻzi */
 const DKL = [["月光莲","Oydin lotus","Sokin kecha oyni yorqin qiladi. Shoshilmang."],["胭脂莲","Gulgun lotus","Tabassumingiz bugun kimningdir kunini yoritadi."],["金莲","Tilla lotus","Har kungi kichik mehnat oltinga aylanadi."],["雪莲","Qorli lotus","Eng sovuq togʻda ham gul ochiladi."],["琉璃莲","Billur lotus","Koʻnglingiz billurdek tiniq boʻlsin."],["朝霞莲","Tong shafagʻi","Yangi tong, toza varaq. Bemalol boshlang."],["翡翠莲","Nefrit lotus","Xotirjamlik ham kuch. Bir nafas oling."],["星河莲","Somon yoʻli lotusi","Ichingizda butun boshli yulduzlar bor."],["火莲","Olov lotusi","Ishtiyoqingiz soʻnmasin, yoʻl ochiq."],["紫烟莲","Binafsha tutun","Hamma narsani hoziroq bilish shart emas."],["墨莲","Siyoh lotus","Bitta ieroglif ham bugungi gʻalaba."],["并蒂莲","Qoʻsh lotus","Yaqinlar yonida har gul ikki barobar chiroyli."]];
 function dklCard(){ if (!dqFor()) return ""; const i = fday() % 12, q = DKL[i]; return `<button class="dkl" data-l3="1" data-l3s="book"><img src="${A3("k_" + i)}" alt=""><small>Dilobar, bugungi lotusingiz</small><b><span lang="zh" style="display:inline;font-size:inherit">${q[0]}</span> · ${q[1]}</b><span>${q[2]}</span></button>`; }
